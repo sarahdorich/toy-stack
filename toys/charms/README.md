@@ -1,10 +1,10 @@
-# Mini Dinosaur & Animal Ornaments
+# Charms
 
-![Seven small flat ornaments, a triceratops, raptor, long-neck dinosaur, shark, penguin, mushroom and candy cane](finished.jpg)
+![Seven small flat charms, a triceratops, raptor, long-neck dinosaur, shark, penguin, mushroom and candy cane](finished.jpg)
 
 *This is a 3D render, not a photo.*
 
-Seven little ornaments to hang on a tree or a gift. There's a triceratops, a raptor, a long-neck dinosaur, a shark, a penguin, a mushroom and a candy cane.
+Little charms to hang on a tree or a gift. So far there's a triceratops, a raptor, a long-neck dinosaur, a shark, a penguin, a mushroom and a candy cane.
 
 Printed and tested at home. I'm not sharing the files for this one yet.
 
@@ -51,10 +51,10 @@ More in [printing tips](../../docs/printing-tips.md).
 
 ## How to hang it
 
-Thread thin ribbon or string through the loop. The hole is about 3 mm wide. Give the ornament a gentle tug before you hang it up.
+Thread thin ribbon or string through the loop. The hole is about 3 mm wide. Give the charm a gentle tug before you hang it up.
 
 ## Safety
 
-Not for children under 3. These are small parts and a choking hazard, so hang them where little ones can't reach. They're ornaments, not necklaces, so don't put one on a cord around a neck. This is a home design and hasn't been safety tested. Check each print for loose or sharp bits, and throw it away if a piece cracks.
+Not for children under 3. These are small parts and a choking hazard, so hang them where little ones can't reach. They're for hanging up, not for wearing, so don't put one on a cord around a neck. This is a home design and hasn't been safety tested. Check each print for loose or sharp bits, and throw it away if a piece cracks.
 
 Not affiliated with Toybox. Pictures and text are shared under [CC BY-NC 4.0](../../LICENSE).

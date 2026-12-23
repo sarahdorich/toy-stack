@@ -77,7 +77,7 @@ CI doesn't render. It's slow, and I want to look at each picture anyway.
 
 Git ignores the STLs for held toys, so they aren't in this repo's history and a fresh clone won't have them. They're in `toys/` on my computer, and `git clean -x` or `-X` would delete them all.
 
-The backup is a separate private repo that never goes public. Its `backup.sh` copies the held STLs over and pushes them, and its README says how to get them back. It doesn't run by itself, so run it after adding or changing a held toy.
+The backup is a separate private repo that never goes public. Its `backup.sh` copies the held STLs over and pushes them, and its README says how to get them back. My editable design sources and print notes live there too. It doesn't run by itself, so run it after adding or changing a held toy.
 
 ## Sharing a toy that's being held
 

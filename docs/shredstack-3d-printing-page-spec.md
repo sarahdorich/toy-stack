@@ -61,7 +61,7 @@ const TOY_IDS = [
   "monster-treasure-chest",
   "sleeping-cat-treasure-box",
   "dinosaur-volcano-treasure-box",
-  "mini-dinosaur-and-animal-ornaments",
+  "charms",
   "clip-and-build-house-fort-kit",
 ];
 ```

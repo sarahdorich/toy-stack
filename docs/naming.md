@@ -12,6 +12,8 @@ Names are how people find these toys on Toybox, so they matter as much as the fi
 6. **Keep it to about 6 words.** Extra search words go in the description.
 7. **Part files say what the part is:** `raptor-lid.stl`, not `7b.stl`. Toybox shows part names on the toy's page, so kids see them too.
 
+Charms is the one exception. It's a collection I'll keep adding to, so the name stays broad and the description and tags say what's in it.
+
 Folder and file names are lowercase with dashes.
 
 ## How Toybox search works

@@ -30,7 +30,7 @@ GROUP = {
     "sleeping-cat-treasure-box": (78, 10),
     "axolotl-treasure-box": (153, 10),
     "shark-treasure-box": (233, 10),
-    "mini-dinosaur-and-animal-ornaments": (0, -85),
+    "charms": (0, -85),
 }
 
 
