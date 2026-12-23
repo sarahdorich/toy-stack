@@ -1,0 +1,34 @@
+name: Clip & Build House/Fort Construction Kit
+printed: false
+paid: true
+angle: -35
+alt: Tan house with a blue roof, held together with pink clips
+
+# what goes on the Toybox listing
+description: >-
+  A building kit of square tiles that clip together, with no glue. Build a house, a dollhouse, a fort or anything you like, then take it apart and start over. Print the test clips first to check the fit.
+tags: [building, construction, house, dollhouse, fort, kit, blocks, playset]
+toybox_url:
+
+parts:
+  - {file: test-clips/straight-clip-test.stl, color: "#e85d75"}
+  - {file: test-clips/corner-clip-test.stl, color: "#e85d75"}
+  - {file: clips/straight-clip-18-pack.stl, color: "#e85d75", plate: true}
+  - {file: clips/corner-clip-9-pack.stl, color: "#e85d75", plate: true}
+  - {file: clips/roof-peak-clip-4-pack.stl, color: "#e85d75", plate: true}
+  - {file: walls/plain-wall-10-pack.stl, color: "#e6d3a3"}
+  - {file: walls/plain-wall-6-pack.stl, color: "#e6d3a3"}
+  - {file: walls/plain-wall.stl, color: "#e6d3a3"}
+  - {file: walls/window-wall.stl, color: "#e6d3a3"}
+  - {file: walls/heart-window-wall.stl, color: "#e6d3a3"}
+  - {file: walls/door-wall.stl, color: "#e6d3a3"}
+  - {file: roof/gable-side.stl, color: "#ffc43d"}
+  - {file: roof/gable-center.stl, color: "#ffc43d"}
+  - {file: roof/roof-tile.stl, color: "#3d6ee0"}
+  - {file: floor/floor-tile.stl, color: "#e6d3a3"}
+
+finished:
+  - {file: assembled/walls.stl, color: "#e6d3a3"}
+  - {file: assembled/gables.stl, color: "#ffc43d"}
+  - {file: assembled/roof.stl, color: "#3d6ee0"}
+  - {file: assembled/clips.stl, color: "#e85d75"}

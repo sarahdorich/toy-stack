@@ -1,0 +1,10 @@
+# Test clips
+
+Print these two first. Push a wall tile into each slot. You want a firm thumb push to get it in, and then you should be able to lift the tile by the clip without it sliding out. If it won't go in or falls out, stop here and [tell me about it](https://github.com/sarahdorich/toy-stack/issues/new?template=print-report.yml).
+
+| | File | How many | Size |
+|---|---|---|---|
+| <img src="straight-clip-test.jpg" width="160" alt="Straight clip test"> | `straight-clip-test.stl` | 1 | 18 x 5.7 x 20 mm |
+| <img src="corner-clip-test.jpg" width="160" alt="Corner clip test"> | `corner-clip-test.stl` | 1 | 14 x 14 x 20 mm |
+
+Pictures are 3D renders. Back to [the whole kit](../README.md).
