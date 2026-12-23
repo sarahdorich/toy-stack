@@ -1,0 +1,116 @@
+# How this repo works
+
+This is a living document. It says what `toy-stack` is, the decisions behind it and what's left to do. If a change makes something here wrong, fix it in the same PR.
+
+Last checked against the repo: Dec 23, 2026.
+
+## What it's for
+
+A home for the toys I design and print on our Toybox. It has two readers:
+
+1. **A parent or a Toybox reviewer.** They want to see the toy, know if it prints well and grab the files.
+2. **Another engineer.** They should find it tidy and easy to follow.
+
+It should look like one person's well-kept project. Small, clear, no ceremony.
+
+## Decisions
+
+| Decision | Why |
+|---|---|
+| The repo lives at `sarahdorich/toy-stack`, my personal account | It's a personal project, and a personal GitHub plan costs less than an org one |
+| It stays private until I say it's ready, then goes public | Git history is permanent, so I want to look it over first |
+| Shark, axolotl and mushroom house are shared. The other toys have pictures and a README, but no STLs in git | A shared file can't be taken back. A held one can be shared any time |
+| Designs are CC BY-NC 4.0 and scripts are MIT | Print, share and remix with credit, but don't sell |
+| `toy.yml` and the pictures here are the only copy | shredstack.net reads them from this repo, so nothing has to be kept in sync |
+| The two dinosaur volcanoes are one toy with two lids | The volcano file was the same in both |
+| The house kit uses the wall packs with thicker bars | They print well. A version with thinner bars is still being tested |
+| `floor-tile.stl` and `plain-wall.stl` are the same tile | A parent looking for the floor should find it in `floor/` |
+| No Git LFS | The biggest file is under 7 MB, and plain files are easier to download |
+
+## Layout
+
+    toys/<toy>/
+      README.md       what it is, parts, how to print it, what I learned
+      toy.yml         the facts: name, status, listing, parts, picture setup
+      finished.jpg    the finished toy
+      parts/          each STL has a picture with the same name
+      fit-test/       small test pieces, when a toy needs them
+    docs/
+      spec.md         this file
+      naming.md       naming rules and how Toybox search works
+      printing-tips.md
+      all-toys.jpg    group picture, also the GitHub social preview (1280 x 640)
+    scripts/
+      render.py       makes the pictures
+      check.py        checks everything before it goes in
+
+The house kit is bigger, so it has `test-clips/`, `clips/`, `walls/`, `roof/` and `floor/` instead of `parts/`, each with a short README. Its `assembled/` folder is only used for the finished picture.
+
+## toy.yml
+
+| Field | What it means |
+|---|---|
+| `name` | Store name. Follows [naming.md](naming.md) |
+| `printed` | `true` only if I printed it and it worked |
+| `paid` | `true` keeps the STLs out of git. It covers any toy I haven't decided to share |
+| `angle` | Camera angle for the pictures |
+| `alt` | Describes the finished picture for people who can't see it |
+| `description`, `tags`, `toybox_url` | What goes on the Toybox listing. Add the URL once it's live |
+| `parts` | Every printable file, with its color. `plate: true` means several pieces in one file |
+| `finished` | What's in the finished picture and where each piece sits, in mm |
+
+This is where a toy's status lives. The main README repeats it for people reading on GitHub.
+
+## Pictures
+
+`render.py` uses Blender. Every picture gets the same background and light, with the same margin around the toy, and I look at each one before it goes in. The toy should be easy to recognize at 250 px wide, with no text on it. Renders are always labeled as renders. Real photos will replace them in the READMEs as I take them, with location data stripped first.
+
+CI doesn't render. It's slow, and I want to look at each picture anyway.
+
+## Sharing a toy that's being held
+
+1. Set `paid: false` in its `toy.yml`.
+2. Delete its line in `.gitignore`.
+3. Add its files to the main README table and its own parts table.
+4. Run `check.py` and open a PR.
+
+There's no undo once it's public.
+
+## Automation
+
+| File | When it runs | What it does |
+|---|---|---|
+| `check.yml` | Every PR and every push to `main` | Runs `check.py`: solid files that fit a 70 x 80 x 90 mm printer, pictures, listings, file names, and no STLs for held toys. In CI it can't see the held toys' STLs, so run it at home too |
+| `claude-review.yml` | PRs from this repo | One short review comment, using `.github/review-instructions.md`. Needs an `ANTHROPIC_API_KEY` secret |
+| `release.yml` | A tag like `shark-treasure-box-v1.0` | Zips the STLs and README into a release. Fails if the toy isn't printed, or is held |
+| `dependabot.yml` | Monthly | Updates the GitHub Actions |
+
+## How shredstack.net uses this repo
+
+The [3D printing page](shredstack-3d-printing-page-spec.md) on my site shows these toys without keeping its own copies. It reads two things per toy from `main`:
+
+    https://raw.githubusercontent.com/sarahdorich/toy-stack/main/toys/<toy>/toy.yml
+    https://raw.githubusercontent.com/sarahdorich/toy-stack/main/toys/<toy>/finished.jpg
+
+Those links only work once this repo is public. After that, renaming a toy's folder, moving `finished.jpg` or renaming a field in `toy.yml` breaks the site, so change both together.
+
+## What's next
+
+- [ ] Finish printing a whole house, then set `printed: true` on the kit
+- [ ] Decide whether the thinner wall bars snap apart cleanly. If they do, use only those packs and update the kit README
+- [ ] Swap in photos of real prints
+- [ ] Add the `ANTHROPIC_API_KEY` secret
+- [ ] Go public (list below)
+- [ ] Tag the first releases: shark, axolotl and mushroom house
+- [ ] Build the page on shredstack.net
+
+### Before it goes public
+
+- [ ] Check the whole git history for held STLs, names, paths from my computer and photo location data
+- [ ] Look at the README on a phone and in dark mode
+- [ ] Turn on secret scanning, which is free on public repos
+- [ ] Upload `docs/all-toys.jpg` as the social preview, and pin the repo on my profile
+
+## Not doing
+
+Git LFS, Docker, pre-commit, a Python package, a docs site, unit tests for the two scripts, a code of conduct, a changelog (releases cover it), a Makefile, or anything that uploads to Toybox or collects data from it.

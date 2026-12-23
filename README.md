@@ -1,2 +1,48 @@
-# toy-stack
-3D printed toys I design, print and post to the Toybox community.
+# Toy Stack
+
+3D-printable toys, treasure boxes and building kits I design for our Toybox and other small printers. No supports needed.
+
+![Eight treasure boxes lined up in front of a clip-together house with a blue roof](docs/all-toys.jpg)
+
+*Pictures in this repo are 3D renders, not photos.*
+
+[![checks](https://github.com/sarahdorich/toy-stack/actions/workflows/check.yml/badge.svg)](https://github.com/sarahdorich/toy-stack/actions/workflows/check.yml)
+
+## The toys
+
+**To download a toy, click each of its files next to "download".** You don't need a GitHub account.
+
+| | Toy |
+|---|---|
+| <img src="toys/shark-treasure-box/finished.jpg" width="150" alt="Blue shark box with its mouth open, showing rounded teeth"> | **[Shark Treasure Box](toys/shark-treasure-box/)**<br>A shark that opens up to hide your treasure.<br>Printed and tested, download: [jaw](https://github.com/sarahdorich/toy-stack/raw/main/toys/shark-treasure-box/parts/jaw.stl), [lid](https://github.com/sarahdorich/toy-stack/raw/main/toys/shark-treasure-box/parts/lid.stl) |
+| <img src="toys/axolotl-treasure-box/finished.jpg" width="150" alt="Pink axolotl box with feathery gills and a small smile"> | **[Axolotl Treasure Box](toys/axolotl-treasure-box/)**<br>A smiling axolotl whose head lifts off.<br>Printed and tested, download: [body](https://github.com/sarahdorich/toy-stack/raw/main/toys/axolotl-treasure-box/parts/body.stl), [head lid](https://github.com/sarahdorich/toy-stack/raw/main/toys/axolotl-treasure-box/parts/head-lid.stl) |
+| <img src="toys/mushroom-house-treasure-box/finished.jpg" width="150" alt="Cream mushroom house with an arched door and a spotted red roof"> | **[Mushroom House Treasure Box](toys/mushroom-house-treasure-box/)**<br>A tiny fairy house with a roof that lifts off.<br>Printed and tested, download: [house](https://github.com/sarahdorich/toy-stack/raw/main/toys/mushroom-house-treasure-box/parts/house.stl), [roof lid](https://github.com/sarahdorich/toy-stack/raw/main/toys/mushroom-house-treasure-box/parts/roof-lid.stl) |
+| <img src="toys/secret-compartment-puzzle-box/finished.jpg" width="150" alt="Dark blue box with a yellow gem lid slid partly open"> | **[Secret Compartment Puzzle Box](toys/secret-compartment-puzzle-box/)**<br>A sliding lid, and a hidden spot under a false floor.<br>Printed and tested, files not shared yet |
+| <img src="toys/dragon-egg-treasure-box/finished.jpg" width="150" alt="Teal dragon egg, open, with a purple baby dragon inside"> | **[Dragon Egg Treasure Box with Baby Dragon](toys/dragon-egg-treasure-box/)**<br>A scaly egg with a baby dragon inside.<br>Printed and tested, files not shared yet |
+| <img src="toys/monster-treasure-chest/finished.jpg" width="150" alt="Orange monster leaning over the lid of a brown treasure chest"> | **[Monster Treasure Chest](toys/monster-treasure-chest/)**<br>A friendly little monster guards the chest.<br>Printed and tested, files not shared yet |
+| <img src="toys/sleeping-cat-treasure-box/finished.jpg" width="150" alt="Gray cat curled up asleep on a round tan basket"> | **[Sleeping Cat Treasure Box](toys/sleeping-cat-treasure-box/)**<br>A cat asleep on a basket with room for treasure.<br>Printed and tested, files not shared yet |
+| <img src="toys/dinosaur-volcano-treasure-box/finished.jpg" width="150" alt="Two brown volcano boxes, one topped with an orange triceratops and one with a green raptor"> | **[Dinosaur Volcano Treasure Box](toys/dinosaur-volcano-treasure-box/)**<br>A volcano with two lids, a triceratops and a raptor.<br>Printed and tested, files not shared yet |
+| <img src="toys/clip-and-build-house-fort-kit/finished.jpg" width="150" alt="Tan house with a blue roof, held together with pink clips"> | **[Clip & Build House/Fort Construction Kit](toys/clip-and-build-house-fort-kit/)**<br>Square tiles that clip together, with no glue.<br>In progress, files not shared yet |
+
+## How to print one
+
+1. Download every file for the toy you want. Each one is an STL, the kind of file 3D printers use.
+2. Open the Toybox app and import the first file at 100% size. Keep the direction it loads in.
+3. Set **Support** to **None**. The app can turn supports on by itself, and they can fill in the slot under a lid.
+4. Print the bottom first, in one color. Then print the lid and try them together.
+
+Each toy has its own page with sizes and steps for putting it together. There's more in [printing tips](docs/printing-tips.md). If you print one, [tell me how it went](https://github.com/sarahdorich/toy-stack/issues/new?template=print-report.yml)!
+
+## Safety
+
+Not for children under 3. Small parts are a choking hazard. These are home designs and haven't been safety tested. Check each print for loose or sharp bits, and throw it away if a piece cracks.
+
+## How I make these
+
+I come up with the ideas, design them with help from Claude, then print and test them at home with my kids. When a lid doesn't fit, I print a small test ring, change one number and try again. A [short script](scripts/check.py) checks that every file is solid and fits the printer, and [another one](scripts/render.py) makes the pictures in Blender.
+
+## License
+
+The designs are [CC BY-NC 4.0](LICENSE): print them, share them and remix them with credit, but please don't sell them. The scripts are [MIT](scripts/LICENSE).
+
+Not affiliated with Toybox. More of my projects are at [shredstack.net](https://www.shredstack.net).

@@ -1,0 +1,44 @@
+# Toy Stack
+
+3D-printable toys I design for our Toybox, with pictures, printing steps and the STL files for the ones I share. Parents come here to grab a toy, and engineers come to look around.
+
+`docs/spec.md` says how the repo works and why. When a change makes it wrong, fix it in the same PR.
+
+## Names
+
+Stop and check the name before adding any toy. Full rules are in `docs/naming.md`.
+
+- Subject first, then type: "Shark Treasure Box". About 6 words.
+- As general as it can be without losing a search word. Words a kid or parent would type.
+- No brands, characters, family names, inside jokes, dates, versions or "final".
+- Part files say what the part is: `raptor-lid.stl`. Lowercase with dashes.
+- The description uses the search words that didn't fit. 5 to 8 single-word tags, only true ones.
+
+## Adding a toy
+
+1. Settle the name, and ask me whether I'm sharing it. If I haven't decided, it's `paid: true`.
+2. If it's `paid: true`, add its line to `.gitignore` before copying anything in.
+3. Copy the STLs in under their new names and write `toy.yml`.
+4. Run `python scripts/render.py toys/<toy>` and open every picture. Redo any that are washed out, cut off or taken from a bad side.
+5. Write the README, add the row to the main table, and add the toy to `GROUP` in `render.py` for the group picture.
+6. Run `python scripts/check.py`.
+
+`render.py` needs Python 3.13. My original design files live in a separate folder outside this repo. Ask me where if you don't know. They're read-only: copy from there, never move, rename or edit anything.
+
+## Never
+
+- Never commit an STL for a `paid: true` toy. Git history is permanent.
+- Never set `printed: true` or call something tested unless I said it printed well.
+- Never let a render pass for a photo.
+
+## Privacy
+
+This repo is meant to be public. No kids' names, ages, faces or school. "My kids" is fine. Nothing about neighbors, gifts or who a box was made for. No paths from my computer or private links. Strip location data from photos.
+
+## Voice
+
+First person, warm and direct. Plain words, short sentences, an exclamation mark now and then. No sales talk, emoji headings, em dashes or closing summaries. Don't make up stories, print times or facts about my family. Leave `[SARAH: what's needed]` instead and tell me about it.
+
+## Keep it simple
+
+Plain functions, one docstring per script, no classes or frameworks. A script over about 150 lines is doing too much. Branches are `sd-short-topic-YYYYMMDD`. Commits are small and plain, like "add shark treasure box".
