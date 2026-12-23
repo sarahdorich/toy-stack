@@ -1,6 +1,7 @@
 .DS_Store
 __pycache__/
 .venv/
+scratch/
 
 # STLs for toys I'm not sharing yet. They stay on my computer so render.py can use them.
 # To share one: set paid: false in its toy.yml and delete its line here.
