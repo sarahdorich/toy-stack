@@ -8,7 +8,7 @@ This is the most helpful thing you can do! Open an [I printed this](https://gith
 
 1. Read [docs/naming.md](docs/naming.md) and check the name first.
 2. Make a folder in `toys/` and put the STLs in `parts/`.
-3. Write a `toy.yml`. Copy one from another toy and change it.
+3. Write a `toy.yml`. Copy one from another toy and change it. [Uploading a toy to Toybox](docs/toybox-upload.md) explains the listing fields.
 4. Make the pictures with `python scripts/render.py toys/your-toy`, then open every one and look at it.
 5. Write the README and add a row to the table in the main one.
 6. Run `python scripts/check.py`.

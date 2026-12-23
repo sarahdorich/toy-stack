@@ -6,10 +6,11 @@ This is a small repo of 3D-printable toys. Two people read it: a parent who want
 
 1. **Naming and search.** Do new or changed names, descriptions and tags follow `docs/naming.md`? Subject then type, words a kid or parent would type, no brands, about 6 words (7 is fine if each one earns its place). Are both words of each likely search phrase in the listing?
 2. **Truth.** Does the README match `toy.yml` and the files? Check counts, sizes and printed status. If a PR changes `printed` to true, ask Sarah to confirm.
-3. **Privacy and safety.** No kids' names, ages, faces or school. Nothing about neighbors, a real gift or who something was made for. "Gift" as a search word is fine. No paths from anyone's computer and no private links. The safety note is in every toy's main README. The house kit's part folders link back to it, so they don't need their own.
-4. **Voice.** Does it sound like a person or a brochure? Plain words, short sentences, no sales talk, no em dashes.
-5. **Paid toys.** If `paid: true`, no STL should be in git, in this commit or an earlier one on the branch.
-6. **The spec.** If the PR changes how the repo works, does `docs/spec.md` still match?
+3. **Toybox listing.** Toybox needs a title, models, description, special instructions, original source and license. For each new or changed toy, does `toy.yml` have them all, and do they follow "Toybox listing" in `CLAUDE.md`? `check.py` makes sure they're filled in, so look at whether they're good. Could a parent print the toy and put it together from `special_instructions` alone? Do the steps match the README and the parts? If the shark's listing changed, does the example in `docs/toybox-upload.md` still match?
+4. **Privacy and safety.** No kids' names, ages, faces or school. Nothing about neighbors, a real gift or who something was made for. "Gift" as a search word is fine. No paths from anyone's computer and no private links. The safety note is in every toy's main README. The house kit's part folders link back to it, so they don't need their own.
+5. **Voice.** Does it sound like a person or a brochure? Plain words, short sentences, no sales talk, no em dashes.
+6. **Paid toys.** If `paid: true`, no STL should be in git, in this commit or an earlier one on the branch.
+7. **The spec.** If the PR changes how the repo works, does `docs/spec.md` still match?
 
 Only report things worth fixing. Before you report one, open the file and make sure it's true. If the repo already explains it, leave it out.
 

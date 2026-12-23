@@ -18,7 +18,7 @@ Stop and check the name before adding any toy. Full rules are in `docs/naming.md
 
 1. Settle the name, and ask me whether I'm sharing it. If I haven't decided, it's `paid: true`.
 2. If it's `paid: true`, add its line to `.gitignore` before copying anything in.
-3. Put the STLs in `toys/<toy>/parts/` under their new names and write `toy.yml`.
+3. Put the STLs in `toys/<toy>/parts/` under their new names and write `toy.yml`, with every field in "Toybox listing" below.
 4. Run `python scripts/render.py toys/<toy>` and open every picture. Redo any that are washed out, cut off or taken from a bad side.
 5. Write the README, add the row to the main table, and add the toy to `GROUP` in `render.py` for the group picture.
 6. Run `python scripts/check.py`.
@@ -31,6 +31,16 @@ Stop and check the name before adding any toy. Full rules are in `docs/naming.md
 This repo is the source of truth. I upload to Toybox from `toys/`, so new designs and new versions go straight in here. When a part changes, replace the file, render it again and update the README. Don't keep old versions next to it.
 
 Git ignores the STLs for `paid: true` toys. They're on my computer and in the private backup repo, nowhere else. Never delete, move or replace one without asking me, and never run `git clean` with `-x` or `-X`.
+
+## Toybox listing
+
+Toybox won't take a toy without these, so every `toy.yml` has all of them, even for a toy I'm holding. If you change a toy's parts or how it goes together, update them. I upload by hand with `docs/toybox-upload.md`.
+
+- **Title** is `name` and **models** are `parts`.
+- **`description`** sells the toy: what it is, what's fun about it, and the search words. Printing steps don't go here.
+- **`special_instructions`** is how to print it and put it together, in short sentences that match the README. Always say "100% size", "Support set to None", what to print first, how it fits together, and "Not for children under 3".
+- **`original_source`** is `My own design, https://www.shredstack.net`. If any of it started from someone else's design, stop and ask me.
+- **`license`** is `CC BY-NC 4.0` when `paid: false` and `All Rights Reserved` when `paid: true`.
 
 ## Never
 

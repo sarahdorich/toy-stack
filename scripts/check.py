@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 BED = {"wide": 70, "deep": 80, "tall": 90}  # x, y, z of the Toybox in mm
 SLACK = 0.01
 NEEDED = ["README.md", "toy.yml", "finished.jpg"]
+LICENSE = {False: "CC BY-NC 4.0", True: "All Rights Reserved"}  # by paid
 
 
 def check_mesh(stl, plate):
@@ -44,6 +45,16 @@ def check_listing(toy):
     for key in ("printed", "paid"):
         if not isinstance(toy.get(key), bool):
             yield f"{key} should be true or false"
+    # the Toybox form needs these too, see docs/toybox-upload.md
+    steps = str(toy.get("special_instructions") or "")
+    for words in ("100% size", "Support set to None", "Not for children under 3"):
+        if words not in steps:
+            yield f"special_instructions should say '{words}'"
+    if not toy.get("original_source"):
+        yield "no original_source"
+    license = LICENSE.get(toy.get("paid"))
+    if license and toy.get("license") != license:
+        yield f"license should be {license} when paid is {str(toy['paid']).lower()}"
     tags = toy.get("tags") or []
     if not 5 <= len(tags) <= 8:
         yield f"{len(tags)} tags, there should be 5 to 8"
@@ -101,9 +112,10 @@ def main():
         if path.name not in ("README.md", ".DS_Store") and not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*(\.[a-z]+)?", path.name):
             problems.append((path, "names should be lowercase with dashes"))
 
-    for readme in [ROOT / "README.md", *sorted((ROOT / "toys").rglob("README.md"))]:
-        if "[SARAH:" in readme.read_text():
-            problems.append((readme, "still has a [SARAH: ] note"))
+    toy_files = [*(ROOT / "toys").rglob("README.md"), *(ROOT / "toys").rglob("toy.yml")]
+    for path in [ROOT / "README.md", *sorted(toy_files)]:
+        if "[SARAH:" in path.read_text():
+            problems.append((path, "still has a [SARAH: ] note"))
 
     for path, problem in problems:
         print(f"{path.relative_to(ROOT)}: {problem}")

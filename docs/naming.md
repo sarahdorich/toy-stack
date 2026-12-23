@@ -30,6 +30,8 @@ I tried this by hand on the live catalog on Dec 23, 2026, signed out. Toybox doe
 2. A description of one to three short sentences, using the words people search for that didn't fit in the name
 3. 5 to 8 single-word tags. Only true ones. No brand names, and nothing added just because it's popular.
 
+Toybox also asks for special instructions, an original source and a license. Those are in [uploading a toy to Toybox](toybox-upload.md).
+
 ## Before you settle on a name
 
 Write down three options and the search words each one covers, then pick. Search the winner on [make.toys/toys](https://www.make.toys/toys) by hand and look at what comes up. Don't write a script for that. Toybox's terms don't allow automated tools that collect data from its pages.

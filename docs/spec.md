@@ -20,7 +20,8 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
 | The repo lives at `sarahdorich/toy-stack`, my personal account | It's a personal project, and a personal GitHub plan costs less than an org one |
 | It stays private until I say it's ready, then goes public | Git history is permanent, so I want to look it over first |
 | Shark, axolotl and mushroom house are shared. The other toys have pictures and a README, but no STLs in git | A shared file can't be taken back. A held one can be shared any time |
-| Designs are CC BY-NC 4.0 and scripts are MIT | Print, share and remix with credit, but don't sell |
+| Designs I share are CC BY-NC 4.0 and scripts are MIT | Print, share and remix with credit, but don't sell |
+| A toy I'm holding is All Rights Reserved | I can open it up later, but I can't take a Creative Commons license back |
 | This repo is the source of truth for the designs. I upload to Toybox from `toys/` | One place to look, so I never print an old version |
 | `toy.yml` and the pictures here are the only copy | shredstack.net reads them from this repo, so nothing has to be kept in sync |
 | The two dinosaur volcanoes are one toy with two lids | The volcano file was the same in both |
@@ -40,6 +41,7 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
       spec.md         this file
       naming.md       naming rules and how Toybox search works
       printing-tips.md
+      toybox-upload.md  how to fill in the Toybox form, with an example
       all-toys.jpg    group picture, also the GitHub social preview (1280 x 640)
     scripts/
       render.py       makes the pictures
@@ -56,7 +58,10 @@ The house kit is bigger, so it has `test-clips/`, `clips/`, `walls/`, `roof/` an
 | `paid` | `true` keeps the STLs out of git. It covers any toy I haven't decided to share |
 | `angle`, `tilt` | Camera angle for the pictures, and how far it looks down. Flat toys need more tilt |
 | `alt` | Describes the finished picture for people who can't see it |
-| `description`, `tags`, `toybox_url` | What goes on the Toybox listing. Add the URL once it's live |
+| `description`, `tags`, `special_instructions` | What goes on the Toybox listing |
+| `original_source` | Where the design came from. Toybox asks for it |
+| `license` | `CC BY-NC 4.0` if `paid` is `false`, `All Rights Reserved` if it's `true` |
+| `toybox_url` | Add it once the toy is live |
 | `parts` | Every printable file, with its color. `plate: true` means several pieces in one file |
 | `finished` | What's in the finished picture and where each piece sits, in mm |
 
@@ -76,7 +81,7 @@ The backup is a separate private repo that never goes public. Its `backup.sh` co
 
 ## Sharing a toy that's being held
 
-1. Set `paid: false` in its `toy.yml`.
+1. Set `paid: false` and `license: CC BY-NC 4.0` in its `toy.yml`.
 2. Delete its line in `.gitignore`.
 3. Add download links to the main README table and its own parts table, and take out the lines that say the files aren't shared.
 4. Run `check.py`.
@@ -118,6 +123,7 @@ Those links only work once this repo is public. After that, renaming a toy's fol
 - [ ] Finish printing a whole house, then set `printed: true` on the kit
 - [ ] Finish printing the dragon egg and the sleeping cat, then set `printed: true` on each
 - [ ] Decide whether the thinner wall bars snap apart cleanly. If they do, keep only those packs and update the kit README
+- [ ] Upload the first toy to Toybox with [the runbook](toybox-upload.md), and add the form's exact license choices to it
 - [ ] Swap in photos of real prints
 - [ ] Go public (list below)
 - [ ] Tag the first releases: shark, axolotl and mushroom house
