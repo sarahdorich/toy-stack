@@ -1,0 +1,19 @@
+name: Axolotl Treasure Box
+printed: true
+paid: false
+angle: 35
+alt: Pink axolotl box with feathery gills and a small smile
+
+# what goes on the Toybox listing
+description: >-
+  A smiling axolotl with a secret: its head lifts off and there's room for treasure inside. A cute trinket box for hair ties, beads and tiny finds.
+tags: [axolotl, treasure, box, trinket, animal, cute, container]
+toybox_url:
+
+parts:
+  - {file: parts/body.stl, color: "#ef8fb0"}
+  - {file: parts/head-lid.stl, color: "#ef8fb0"}
+
+finished:
+  - {file: parts/body.stl, color: "#ef8fb0"}
+  - {file: parts/head-lid.stl, color: "#ef8fb0", at: [0, -6.36, 20]}
