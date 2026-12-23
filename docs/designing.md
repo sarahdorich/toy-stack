@@ -20,6 +20,7 @@ This is a living document. When a print fails, or a fit surprises me, add a row 
 - One color per print. If a toy needs two colors, it needs two parts.
 - No supports. Keep slopes at 45 degrees or steeper, and keep flat ceilings to about 5 mm.
 - Each part is one solid, watertight piece, flat on the bed, saved in the direction it prints.
+- Save it as an STL. Use a 3MF only if one piece has more than one color, or parts have to stay in an exact position together. [STL or 3MF?](file-formats.md) has the reasons, and what to change before adding the first one.
 - Use steps of 0.2 mm for flat toys. That's one layer.
 - If two toys share a joint, use the same numbers. Then one fix works for all of them.
 

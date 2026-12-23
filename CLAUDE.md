@@ -21,6 +21,7 @@ Read `docs/designing.md` first, every time. It has the joint numbers that work, 
 - Start from its numbers. If a joint isn't in there, make a small test piece before the full part.
 - Don't use one kind of joint's numbers for another. That's how the first shark got stuck shut.
 - If a joint changes, check every other toy that uses it.
+- Save parts as STL. `docs/file-formats.md` has the research and the two reasons to use a 3MF. Read it before adding one, because `.gitignore` and the scripts only know about STLs.
 - When I tell you how a print went, good or bad, update the numbers and the lessons log in the same change. Say "likely" when we haven't proved the cause.
 - If a part changes after I printed it, ask me if `printed: true` is still right.
 - If a file that worked stops working, read `docs/printer-problems.md` before touching the design.

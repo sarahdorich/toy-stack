@@ -28,6 +28,7 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
 | The house kit uses the wall packs with thicker bars | They print well. The `thin-bar` packs are in `walls/` too, but they're still being tested |
 | `floor-tile.stl` and `plain-wall.stl` are the same tile | A parent looking for the floor should find it in `floor/` |
 | What I learn goes in `docs/designing.md`, with one row in its log for each surprise | A toy's README is for the person printing it. The numbers and mistakes need one home, so the next design starts from them |
+| Every part is an STL, not a 3MF, unless it needs several colors in one piece or parts held in position | 3MF wouldn't make these toys print any better. What I checked is in [file-formats.md](file-formats.md) |
 | No Git LFS | The biggest file is under 7 MB, and plain files are easier to download |
 
 ## Layout
@@ -42,6 +43,7 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
       spec.md         this file
       naming.md       naming rules and how Toybox search works
       designing.md    joint numbers, safety checks and the lessons log. Read before designing
+      file-formats.md  why the parts are STLs, and when to use a 3MF
       printing-tips.md  the short version for anyone printing a toy
       printer-problems.md  what to check when a print goes wrong
       my-printer.md   facts about my Toybox, what to send support, and repairs
