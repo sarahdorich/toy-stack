@@ -18,6 +18,9 @@ parts:
   - {file: clips/roof-peak-clip-4-pack.stl, color: "#e85d75", plate: true}
   - {file: walls/plain-wall-10-pack.stl, color: "#e6d3a3"}
   - {file: walls/plain-wall-6-pack.stl, color: "#e6d3a3"}
+  - {file: walls/thin-bar-plain-wall-2-pack.stl, color: "#e6d3a3"}
+  - {file: walls/thin-bar-plain-wall-6-pack.stl, color: "#e6d3a3"}
+  - {file: walls/thin-bar-plain-wall-10-pack.stl, color: "#e6d3a3"}
   - {file: walls/plain-wall.stl, color: "#e6d3a3"}
   - {file: walls/window-wall.stl, color: "#e6d3a3"}
   - {file: walls/heart-window-wall.stl, color: "#e6d3a3"}

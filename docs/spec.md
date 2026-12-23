@@ -23,7 +23,7 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
 | Designs are CC BY-NC 4.0 and scripts are MIT | Print, share and remix with credit, but don't sell |
 | `toy.yml` and the pictures here are the only copy | shredstack.net reads them from this repo, so nothing has to be kept in sync |
 | The two dinosaur volcanoes are one toy with two lids | The volcano file was the same in both |
-| The house kit uses the wall packs with thicker bars | They print well. A version with thinner bars is still being tested |
+| The house kit uses the wall packs with thicker bars | They print well. The `thin-bar` packs are in `walls/` too, but they're still being tested |
 | `floor-tile.stl` and `plain-wall.stl` are the same tile | A parent looking for the floor should find it in `floor/` |
 | No Git LFS | The biggest file is under 7 MB, and plain files are easier to download |
 
@@ -110,7 +110,7 @@ Those links only work once this repo is public. After that, renaming a toy's fol
 
 - [ ] Finish printing a whole house, then set `printed: true` on the kit
 - [ ] Finish printing the dragon egg and the sleeping cat, then set `printed: true` on each
-- [ ] Decide whether the thinner wall bars snap apart cleanly. If they do, use only those packs and update the kit README
+- [ ] Decide whether the thinner wall bars snap apart cleanly. If they do, keep only those packs and update the kit README
 - [ ] Swap in photos of real prints
 - [ ] Go public (list below)
 - [ ] Tag the first releases: shark, axolotl and mushroom house

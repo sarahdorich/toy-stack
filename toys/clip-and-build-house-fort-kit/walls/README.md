@@ -13,4 +13,14 @@ The packs print standing up, joined by small bars. The bars are too thick to pul
 | <img src="heart-window-wall.jpg" width="160" alt="Heart window wall"> | `heart-window-wall.stl` | 1 | 64 x 64 x 2.5 mm |
 | <img src="door-wall.jpg" width="160" alt="Door wall"> | `door-wall.stl` | 1 | 64 x 64 x 2.5 mm |
 
+## Still testing
+
+These packs have thinner bars that should snap off by hand. The tiles are the same. I'm still testing them, so use the packs above for now. If you try these, print the 2-pack first.
+
+| | File | How many | Size |
+|---|---|---|---|
+| <img src="thin-bar-plain-wall-2-pack.jpg" width="160" alt="Thin bar plain wall 2 pack"> | `thin-bar-plain-wall-2-pack.stl` | 1 to test | 64 x 9 x 64 mm |
+| <img src="thin-bar-plain-wall-6-pack.jpg" width="160" alt="Thin bar plain wall 6 pack"> | `thin-bar-plain-wall-6-pack.stl` | instead of the 6-pack above | 64 x 35 x 64 mm |
+| <img src="thin-bar-plain-wall-10-pack.jpg" width="160" alt="Thin bar plain wall 10 pack"> | `thin-bar-plain-wall-10-pack.stl` | instead of the 10-pack above | 64 x 61 x 64 mm |
+
 Pictures are 3D renders. Back to [the whole kit](../README.md).

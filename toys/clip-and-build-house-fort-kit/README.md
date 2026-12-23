@@ -35,6 +35,8 @@ More in [printing tips](../../docs/printing-tips.md).
 
 ## How to put it together
 
+Printing the floor? [Put it together first](floor/), then build the walls on top of it.
+
 1. **Front and back walls:** 4 tiles wide and 2 tall. The door goes in the bottom row. Put the windows wherever you want.
 2. **End walls:** 3 tiles wide and 2 tall.
 3. Put one straight clip in the middle of every edge where two tiles meet.
