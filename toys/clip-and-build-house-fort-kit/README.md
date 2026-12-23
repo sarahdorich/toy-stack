@@ -26,7 +26,7 @@ Start with the test clips. The clip slot was tuned on my printer, and 0.05 mm ch
 
 ## How to print it
 
-1. Import each file at 100% size and keep the direction it loads in. The only ones you turn are two of the side gables.
+1. Import each file at 100% size and keep the direction it loads in. The only ones you turn are two of the four side gables, which get flipped upside down.
 2. Set **Support** to **None**. The Toybox app can turn supports on by itself.
 3. Use one color per print.
 4. Try the test clips on a wall tile before you print anything else.

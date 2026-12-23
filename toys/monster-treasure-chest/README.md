@@ -17,7 +17,7 @@ Printed and tested at home. I'm not sharing the files for this one yet.
 
 ### Fit test
 
-These two rings should press together with your thumbs, sit flat and pull apart.
+These two rings are only for checking the fit. They aren't part of the chest. They should press together with your thumbs, sit flat and pull apart.
 
 | | File | How many | Size |
 |---|---|---|---|
