@@ -14,13 +14,13 @@ The finished house is about 10.8 x 8.2 inches at the walls and 7.7 inches to the
 
 | Step | Folder | How many prints |
 |---|---|---|
-| 1 | [test-clips](test-clips/) | 1 straight, 1 corner |
+| 1 | [test-clips](test-clips/) | 1 straight, 1 corner, and 1 `plain-wall.stl` from [walls](walls/) to try them on |
 | 2 | [clips](clips/) | 4 straight packs, 1 corner pack, 1 roof peak pack |
 | 3 | [walls](walls/) | 1 ten-pack and 2 six-packs of plain walls, 5 windows, 1 heart window, 1 door |
 | 4 | [roof](roof/) | 4 side gables, 2 center gables, 20 roof tiles |
-| 5 | [floor](floor/) | 12 tiles, only if you want a floor |
+| 5 | [floor](floor/) | Only if you want a floor: 12 tiles, plus 1 more straight clip pack and 2 more corner clip packs |
 
-That makes 28 wall tiles, 6 gable pieces, 20 roof tiles and 81 clips (70 straight, 8 corner, 3 roof peak), plus a few spares. Each folder has a picture of every part.
+Without the floor, the house uses 28 wall tiles, 6 gable pieces, 20 roof tiles and 81 clips (70 straight, 8 corner, 3 roof peak). The packs also give you 1 spare plain wall and a few spare clips. Each folder has a picture of every part.
 
 Start with the test clips. The clip slot was tuned on my printer, and 0.05 mm changed how it fit.
 

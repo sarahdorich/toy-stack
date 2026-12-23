@@ -35,7 +35,9 @@ jobs:
           PY
           )
           cd toys
-          zip -r "../$TAG.zip" "$toy" -i '*.stl' '*/README.md' -x '*/assembled/*'
+          # links to the rest of the repo don't work from a zip, so point them at GitHub
+          sed -i "s|](../../|](https://github.com/$GITHUB_REPOSITORY/blob/main/|g" "$toy/README.md"
+          zip -r "../$TAG.zip" "$toy" -i '*.stl' '*.jpg' '*/README.md' -x '*/assembled/*'
           cd ..
           gh release create "$TAG" "$TAG.zip" --title "$name ${TAG##*-}" \
             --notes "Download the zip, unzip it, and open the README for printing steps. Not for children under 3: small parts are a choking hazard."

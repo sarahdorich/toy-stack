@@ -1,6 +1,6 @@
 # Test clips
 
-Print these two first. Push a wall tile into each slot. You want a firm thumb push to get it in, and then you should be able to lift the tile by the clip without it sliding out. If it won't go in or falls out, stop here and [tell me about it](https://github.com/sarahdorich/toy-stack/issues/new?template=print-report.yml).
+Print these two first, plus one `plain-wall.stl` from [walls](../walls/). Push the wall tile into each slot. You want a firm thumb push to get it in, and then you should be able to lift the tile by the clip without it sliding out. If it won't go in or falls out, stop here and [tell me about it](https://github.com/sarahdorich/toy-stack/issues/new?template=print-report.yml).
 
 | | File | How many | Size |
 |---|---|---|---|

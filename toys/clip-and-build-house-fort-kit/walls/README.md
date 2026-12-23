@@ -8,7 +8,7 @@ The packs print standing up, joined by small bars. The bars are too thick to pul
 |---|---|---|---|
 | <img src="plain-wall-10-pack.jpg" width="160" alt="Plain wall 10 pack"> | `plain-wall-10-pack.stl` | 1 | 64 x 61 x 64 mm |
 | <img src="plain-wall-6-pack.jpg" width="160" alt="Plain wall 6 pack"> | `plain-wall-6-pack.stl` | 2 | 64 x 35 x 64 mm |
-| <img src="plain-wall.jpg" width="160" alt="Plain wall"> | `plain-wall.stl` | only if a pack fails | 64 x 64 x 2.5 mm |
+| <img src="plain-wall.jpg" width="160" alt="Plain wall"> | `plain-wall.stl` | 1 to try the test clips, more if a pack fails | 64 x 64 x 2.5 mm |
 | <img src="window-wall.jpg" width="160" alt="Window wall"> | `window-wall.stl` | 5 | 64 x 64 x 2.5 mm |
 | <img src="heart-window-wall.jpg" width="160" alt="Heart window wall"> | `heart-window-wall.stl` | 1 | 64 x 64 x 2.5 mm |
 | <img src="door-wall.jpg" width="160" alt="Door wall"> | `door-wall.stl` | 1 | 64 x 64 x 2.5 mm |
