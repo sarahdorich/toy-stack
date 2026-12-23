@@ -109,6 +109,7 @@ Those links only work once this repo is public. After that, renaming a toy's fol
 ## What's next
 
 - [ ] Finish printing a whole house, then set `printed: true` on the kit
+- [ ] Finish printing the dragon egg and the sleeping cat, then set `printed: true` on each
 - [ ] Decide whether the thinner wall bars snap apart cleanly. If they do, use only those packs and update the kit README
 - [ ] Swap in photos of real prints
 - [ ] Go public (list below)

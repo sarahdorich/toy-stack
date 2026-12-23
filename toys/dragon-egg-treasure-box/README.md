@@ -1,4 +1,4 @@
-# Dragon Egg Treasure Box with Baby Dragon
+# Dragon Egg Treasure Box
 
 ![Teal dragon egg, open, with a purple baby dragon inside](finished.jpg)
 
@@ -6,7 +6,7 @@
 
 A scaly egg with a baby dragon inside! Take the dragon out and the egg is a treasure box.
 
-Printed and tested at home. I'm not sharing the files for this one yet.
+**In progress.** I haven't finished printing this one yet, and I'm not sharing the files yet.
 
 ## Parts
 
@@ -31,7 +31,7 @@ Stand the dragon in the bottom half, then push the top straight down onto the ri
 
 ## What I learned
 
-The ring is the same one that worked on the shark, so you don't need a test print.
+The ring is the same one that worked on the shark. I still need to check the fit on this one.
 
 ## Safety
 

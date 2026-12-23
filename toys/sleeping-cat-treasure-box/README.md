@@ -6,7 +6,7 @@
 
 A cat curled up asleep on a basket. Lift the cat off and there's a treasure box underneath. Shhh, don't wake it!
 
-Printed and tested at home. I'm not sharing the files for this one yet.
+**In progress.** I haven't finished printing this one yet, and I'm not sharing the files yet.
 
 ## Parts
 
@@ -30,7 +30,7 @@ Push the cat straight down onto the ring on the basket. Lift it straight up to o
 
 ## What I learned
 
-The ring is the same one that worked on the shark, so you don't need a test print.
+The ring is the same one that worked on the shark. I still need to check the fit on this one.
 
 ## Safety
 
