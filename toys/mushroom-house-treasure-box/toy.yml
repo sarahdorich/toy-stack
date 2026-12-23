@@ -1,0 +1,19 @@
+name: Mushroom House Treasure Box
+printed: true
+paid: false
+angle: 35
+alt: Cream mushroom house with an arched door and a spotted red roof
+
+# what goes on the Toybox listing
+description: >-
+  A tiny mushroom house with a roof that lifts off. Use it as a fairy house, a cottage for small toys, or a box for treasure.
+tags: [mushroom, house, fairy, cottage, treasure, box, garden]
+toybox_url:
+
+parts:
+  - {file: parts/house.stl, color: "#e8dcc0"}
+  - {file: parts/roof-lid.stl, color: "#d6453f"}
+
+finished:
+  - {file: parts/house.stl, color: "#e8dcc0"}
+  - {file: parts/roof-lid.stl, color: "#d6453f", at: [0.32, 0.23, 40]}
