@@ -32,6 +32,14 @@ body:
         - It didn't print well enough to tell
     validations:
       required: true
+  - type: dropdown
+    id: support
+    attributes:
+      label: Was Support set to None?
+      options:
+        - "Yes"
+        - "No"
+        - Not sure
   - type: textarea
     id: notes
     attributes:

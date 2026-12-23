@@ -27,6 +27,7 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
 | The two dinosaur volcanoes are one toy with two lids | The volcano file was the same in both |
 | The house kit uses the wall packs with thicker bars | They print well. The `thin-bar` packs are in `walls/` too, but they're still being tested |
 | `floor-tile.stl` and `plain-wall.stl` are the same tile | A parent looking for the floor should find it in `floor/` |
+| What I learn goes in `docs/designing.md`, with one row in its log for each surprise | A toy's README is for the person printing it. The numbers and mistakes need one home, so the next design starts from them |
 | No Git LFS | The biggest file is under 7 MB, and plain files are easier to download |
 
 ## Layout
@@ -40,7 +41,9 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
     docs/
       spec.md         this file
       naming.md       naming rules and how Toybox search works
-      printing-tips.md
+      designing.md    joint numbers, safety checks and the lessons log. Read before designing
+      printing-tips.md  the short version for anyone printing a toy
+      printer-problems.md  what to check when a print goes wrong
       toybox-upload.md  how to fill in the Toybox form, with an example
       all-toys.jpg    group picture, also the GitHub social preview (1280 x 640)
     scripts/
@@ -118,8 +121,19 @@ The [3D printing page](shredstack-3d-printing-page-spec.md) on my site shows the
 
 Those links only work once this repo is public. After that, renaming a toy's folder, moving `finished.jpg` or renaming a field in `toy.yml` breaks the site, so change both together.
 
+## Keeping the lessons current
+
+| When this happens | Update this |
+|---|---|
+| A fit is right, too tight or too loose | The numbers in [designing.md](designing.md), and a row in its log if it was a surprise |
+| A number changes that people printing a toy would use | [printing-tips.md](printing-tips.md) too |
+| The printer or the app causes trouble | [printer-problems.md](printer-problems.md), and a row in the log |
+| It only matters for one toy | "What I learned" in that toy's README |
+
 ## What's next
 
+- [ ] Get the printer fixed, then write down what it was in [printer-problems.md](printer-problems.md)
+- [ ] Confirm the newest version of each of these printed well, since they changed after the first print: the looser volcano, the mushroom roof with the open hole, and the looser false floor
 - [ ] Finish printing a whole house, then set `printed: true` on the kit
 - [ ] Finish printing the dragon egg and the sleeping cat, then set `printed: true` on each
 - [ ] Decide whether the thinner wall bars snap apart cleanly. If they do, keep only those packs and update the kit README

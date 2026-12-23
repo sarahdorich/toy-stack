@@ -32,7 +32,7 @@ Push the head straight down onto the ring on the body. Lift it straight up to op
 
 ## What I learned
 
-The ring is the same one that worked on the shark, so you don't need a test print.
+The ring is the same one that worked on the shark, so you don't need a test print. Mine came out a little snug.
 
 The gills and feet stick out. Give each one a gentle tug before you hand it to a kid.
 

@@ -39,7 +39,7 @@ Push the lid straight down onto the ring on the chest. Lift it straight up to op
 
 ## What I learned
 
-This is the only push-on lid with straight sides and corners. The others are all round or oval, so this one got its own test pieces.
+This is the only push-on lid with straight sides and corners. The others are all round or oval, so this one got its own test pieces. It came out great, just a little snug.
 
 ## Safety
 

@@ -31,7 +31,7 @@ Stand the dragon in the bottom half, then push the top straight down onto the ri
 
 ## What I learned
 
-The ring is the same one that worked on the shark. I still need to check the fit on this one.
+The ring is the same one that worked on the shark. I still need to check the fit on this one. The top is hollow, so only the outside of the ring holds it, and it might feel a little looser.
 
 ## Safety
 

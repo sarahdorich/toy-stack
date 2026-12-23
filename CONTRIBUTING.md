@@ -6,7 +6,7 @@ This is the most helpful thing you can do! Open an [I printed this](https://gith
 
 ## Add or change a toy
 
-1. Read [docs/naming.md](docs/naming.md) and check the name first.
+1. Read [docs/naming.md](docs/naming.md) and check the name first, then [docs/designing.md](docs/designing.md) for sizes, gaps and safety.
 2. Make a folder in `toys/` and put the STLs in `parts/`.
 3. Write a `toy.yml`. Copy one from another toy and change it. [Uploading a toy to Toybox](docs/toybox-upload.md) explains the listing fields.
 4. Make the pictures with `python scripts/render.py toys/your-toy`, then open every one and look at it.
