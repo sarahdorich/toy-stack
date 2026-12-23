@@ -1,0 +1,42 @@
+name: Charms
+printed: true
+paid: true
+angle: 0
+tilt: 62
+alt: Seven small flat charms, a triceratops, raptor, long-neck dinosaur, shark, penguin, mushroom and candy cane
+
+# what goes on the Toybox listing
+description: >-
+  Little charms to hang on a Christmas tree or a gift: a triceratops, a raptor, a long-neck dinosaur, a shark, a penguin, a mushroom and a candy cane. Print one, or a whole sheet at once.
+tags: [charm, christmas, dinosaur, shark, penguin, mushroom, tree, holiday]
+special_instructions: >-
+  Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. They print flat, with the details facing up. Try a single one before a whole sheet. Thread thin ribbon or string through the loop. Hang them up, but not on a cord around a neck. Not for children under 3, small parts.
+original_source: My own design, https://www.shredstack.net
+license: All Rights Reserved
+toybox_url:
+
+parts:
+  - {file: parts/triceratops.stl, color: "#e2572b"}
+  - {file: parts/raptor.stl, color: "#7fae3e"}
+  - {file: parts/long-neck-dinosaur.stl, color: "#8a5cc2"}
+  - {file: parts/shark.stl, color: "#4d86b8"}
+  - {file: parts/penguin.stl, color: "#3a4f8f"}
+  - {file: parts/mushroom.stl, color: "#d6453f"}
+  - {file: parts/candy-cane.stl, color: "#e85d75"}
+  - {file: parts/mixed-6-pack.stl, color: "#3f9c8f", plate: true}
+  - {file: parts/triceratops-5-pack.stl, color: "#e2572b", plate: true}
+  - {file: parts/raptor-6-pack.stl, color: "#7fae3e", plate: true}
+  - {file: parts/long-neck-dinosaur-7-pack.stl, color: "#8a5cc2", plate: true}
+  - {file: parts/shark-6-pack.stl, color: "#4d86b8", plate: true}
+  - {file: parts/penguin-7-pack.stl, color: "#3a4f8f", plate: true}
+  - {file: parts/mushroom-6-pack.stl, color: "#d6453f", plate: true}
+  - {file: parts/candy-cane-6-pack.stl, color: "#e85d75", plate: true}
+
+finished:
+  - {file: parts/triceratops.stl, color: "#e2572b", at: [-51, 18, 0]}
+  - {file: parts/raptor.stl, color: "#7fae3e", at: [-17, 18, 0]}
+  - {file: parts/long-neck-dinosaur.stl, color: "#8a5cc2", at: [17, 18, 0]}
+  - {file: parts/shark.stl, color: "#4d86b8", at: [51, 18, 0]}
+  - {file: parts/penguin.stl, color: "#3a4f8f", at: [-31, -18, 0]}
+  - {file: parts/mushroom.stl, color: "#d6453f", at: [0, -18, 0]}
+  - {file: parts/candy-cane.stl, color: "#e85d75", at: [28, -18, 0]}

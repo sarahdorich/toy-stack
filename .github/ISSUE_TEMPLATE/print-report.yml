@@ -1,0 +1,39 @@
+name: I printed this
+description: Tell me how a toy came out
+title: "Print report: "
+body:
+  - type: input
+    id: toy
+    attributes:
+      label: Which toy?
+      placeholder: Shark Treasure Box
+    validations:
+      required: true
+  - type: input
+    id: printer
+    attributes:
+      label: Which printer?
+      placeholder: Toybox Alpha Two
+    validations:
+      required: true
+  - type: input
+    id: filament
+    attributes:
+      label: Filament
+      placeholder: Toybox PLA, blue
+  - type: dropdown
+    id: fit
+    attributes:
+      label: How did the lid or clips fit?
+      options:
+        - Just right
+        - Too tight
+        - Too loose
+        - It didn't print well enough to tell
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Photo and anything else
+      description: Drag a photo in here if you have one. This is public, so please leave kids' faces and names out.

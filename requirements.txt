@@ -1,0 +1,7 @@
+# check.py
+trimesh
+scipy
+networkx
+pyyaml
+# render.py (needs Python 3.13)
+bpy

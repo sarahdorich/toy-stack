@@ -1,0 +1,92 @@
+name: ai review
+
+# The repo variable AI_REVIEWER picks who reviews: "openai" or "anthropic".
+# Each one needs its own secret, OPENAI_API_KEY or ANTHROPIC_API_KEY.
+#
+# "Suggest fixes" goes with the model. Only say yes for one that's as good as Claude Opus
+# or better. With no, the review just describes each problem.
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ai-review-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  review:
+    # PRs from this repo only. Forks don't get the API key.
+    if: >-
+      github.event.pull_request.draft == false &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.actor != 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pull-requests: read
+    env:
+      PROMPT: |
+        Review this pull request: git diff origin/${{ github.base_ref }}...HEAD
+        Follow .github/review-instructions.md. Don't open STL files, they're too big to read.
+        Your final answer is the review itself, as markdown, in the layout that file gives.
+        Start with the bold first line, with no title above it. Don't post it yourself.
+    outputs:
+      review: ${{ steps.openai.outputs.final-message || fromJSON(steps.anthropic.outputs.structured_output || '{}').review }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: ${{ vars.AI_REVIEWER == 'anthropic' }}
+
+      - name: Review with Claude
+        id: anthropic
+        if: vars.AI_REVIEWER == 'anthropic'
+        uses: anthropics/claude-code-action@v1
+        with:
+          github_token: ${{ github.token }}
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          claude_args: >-
+            --model claude-sonnet-5-6
+            --max-turns 25
+            --permission-mode default
+            --allowedTools "Read,Grep,Glob,Bash(git diff:*),Bash(git log:*),Bash(git ls-files:*)"
+            --json-schema '{"type":"object","properties":{"review":{"type":"string"}},"required":["review"]}'
+          prompt: |
+            ${{ env.PROMPT }}
+            Suggest fixes: no
+
+      # keep this step last, OpenAI's security notes ask for it
+      - name: Review with OpenAI
+        id: openai
+        if: vars.AI_REVIEWER == 'openai'
+        uses: openai/codex-action@v1
+        with:
+          openai-api-key: ${{ secrets.OPENAI_API_KEY }}
+          model: gpt-6.2-sol
+          permission-profile: ":read-only"
+          prompt: |
+            ${{ env.PROMPT }}
+            Suggest fixes: no
+
+  comment:
+    needs: review
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+    steps:
+      # edits the last comment on later pushes, so there's only ever one
+      - name: Post the comment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          REVIEW: ${{ needs.review.outputs.review }}
+        run: |
+          : "${REVIEW:?no review. Is AI_REVIEWER set to openai or anthropic?}"
+          printf '## AI review\n\n%s\n' "$REVIEW" |
+            gh pr comment ${{ github.event.pull_request.number }} --edit-last --create-if-none --body-file -
