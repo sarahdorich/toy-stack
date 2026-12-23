@@ -81,9 +81,18 @@ There's no undo once it's public.
 | File | When it runs | What it does |
 |---|---|---|
 | `check.yml` | Every PR and every push to `main` | Runs `check.py`: solid files that fit a 70 x 80 x 90 mm printer, pictures, listings, file names, and no STLs for held toys. In CI it can't see the held toys' STLs, so run it at home too |
-| `claude-review.yml` | PRs from this repo | One short review comment, using `.github/review-instructions.md`. Needs an `ANTHROPIC_API_KEY` secret |
+| `ai-review.yml` | PRs from this repo | One short review comment, using `.github/review-instructions.md`. From OpenAI or Claude, whichever `AI_REVIEWER` says (below) |
 | `release.yml` | A tag like `shark-treasure-box-v1.0` | Zips the STLs and README into a release. Fails if the toy isn't printed, or is held |
 | `dependabot.yml` | Monthly | Updates the GitHub Actions |
+
+### Switching the reviewer
+
+The repo variable `AI_REVIEWER` picks who writes the reviews. It's set to `openai` now. To change it:
+
+    gh variable set AI_REVIEWER --body anthropic
+    gh variable set AI_REVIEWER --body openai
+
+Each one needs its own secret: `OPENAI_API_KEY` or `ANTHROPIC_API_KEY`. The model names are in `ai-review.yml`.
 
 ## How shredstack.net uses this repo
 
@@ -99,7 +108,7 @@ Those links only work once this repo is public. After that, renaming a toy's fol
 - [ ] Finish printing a whole house, then set `printed: true` on the kit
 - [ ] Decide whether the thinner wall bars snap apart cleanly. If they do, use only those packs and update the kit README
 - [ ] Swap in photos of real prints
-- [ ] Add the `ANTHROPIC_API_KEY` secret
+- [ ] Add the `OPENAI_API_KEY` secret
 - [ ] Go public (list below)
 - [ ] Tag the first releases: shark, axolotl and mushroom house
 - [ ] Build the page on shredstack.net
