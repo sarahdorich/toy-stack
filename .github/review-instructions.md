@@ -10,7 +10,8 @@ This is a small repo of 3D-printable toys. Two people read it: a parent who want
 4. **Privacy and safety.** No kids' names, ages, faces or school. Nothing about neighbors, a real gift or who something was made for. "Gift" as a search word is fine. No paths from anyone's computer and no private links. The safety note is in every toy's main README. The house kit's part folders link back to it, so they don't need their own.
 5. **Voice.** Does it sound like a person or a brochure? Plain words, short sentences, no sales talk, no em dashes.
 6. **Paid toys.** If `paid: true`, no STL should be in git, in this commit or an earlier one on the branch.
-7. **The spec.** If the PR changes how the repo works, does `docs/spec.md` still match?
+7. **Lessons.** If a joint, gap or part changed, do `docs/designing.md` and the toy's README match it? If the PR says a print failed or a fit was off, is there a row in the lessons log?
+8. **The spec.** If the PR changes how the repo works, does `docs/spec.md` still match?
 
 Only report things worth fixing. Before you report one, open the file and make sure it's true. If the repo already explains it, leave it out.
 

@@ -7,6 +7,7 @@ How I get a toy from this repo onto Toybox. Everything the form asks for is alre
 - [ ] `toy.yml` says `printed: true`
 - [ ] `toy.yml` says `paid: false`. If it says `true`, read [Toys I'm holding](#toys-im-holding) first
 - [ ] `python scripts/check.py` has no problems for this toy
+- [ ] The files I printed are the same ones in `parts/`. If a part changed after that, print it again first
 
 ## Fill in the form
 
@@ -28,6 +29,8 @@ Read it all once more, then submit. Toybox looks at every toy before it goes up,
 ## After it's live
 
 Paste the toy's Toybox link into `toybox_url` in its `toy.yml` and commit it.
+
+If a part changes later, the listing still has the old file. Update it on Toybox too.
 
 ## Original source
 
