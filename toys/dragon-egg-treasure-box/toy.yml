@@ -1,0 +1,21 @@
+name: Dragon Egg Treasure Box with Baby Dragon
+printed: true
+paid: true
+angle: 35
+alt: Teal dragon egg, open, with a purple baby dragon inside
+
+# what goes on the Toybox listing
+description: >-
+  Open the scaly dragon egg to find a baby dragon inside! Take the dragon out and the egg is a treasure box.
+tags: [dragon, egg, baby, treasure, box, fantasy, surprise]
+toybox_url:
+
+parts:
+  - {file: parts/egg-bottom.stl, color: "#3f9c8f"}
+  - {file: parts/egg-top.stl, color: "#3f9c8f"}
+  - {file: parts/baby-dragon.stl, color: "#8a5cc2"}
+
+finished:
+  - {file: parts/egg-bottom.stl, color: "#3f9c8f"}
+  - {file: parts/baby-dragon.stl, color: "#8a5cc2", at: [0, 0, 2.4]}
+  - {file: parts/egg-top.stl, color: "#3f9c8f", at: [0, 0, 62]}
