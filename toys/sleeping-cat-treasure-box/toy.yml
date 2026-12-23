@@ -1,0 +1,19 @@
+name: Sleeping Cat Treasure Box
+printed: true
+paid: true
+angle: 35
+alt: Gray cat curled up asleep on a round tan basket
+
+# what goes on the Toybox listing
+description: >-
+  A cat curled up asleep on a basket. Lift the cat off and there's a treasure box underneath. Shhh, don't wake it!
+tags: [cat, kitten, treasure, box, animal, basket, trinket]
+toybox_url:
+
+parts:
+  - {file: parts/basket.stl, color: "#c79a5b"}
+  - {file: parts/cat-lid.stl, color: "#8d8f9b"}
+
+finished:
+  - {file: parts/basket.stl, color: "#c79a5b"}
+  - {file: parts/cat-lid.stl, color: "#8d8f9b", at: [0, 0, 22]}
