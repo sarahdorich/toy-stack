@@ -35,8 +35,12 @@ jobs:
           PY
           )
           cd toys
-          # links to the rest of the repo don't work from a zip, so point them at GitHub
-          sed -i "s|](../../|](https://github.com/$GITHUB_REPOSITORY/blob/main/|g" "$toy/README.md"
+          # part links open the files in this zip, and the rest go to GitHub as it was at this tag
+          sed -i \
+            -e "s|](https://github.com/$GITHUB_REPOSITORY/raw/main/toys/$toy/|](|g" \
+            -e "s|](../../|](https://github.com/$GITHUB_REPOSITORY/blob/$TAG/|g" \
+            -e "s|^Click a file name to download it\.|The files are in this folder.|" \
+            "$toy/README.md"
           zip -r "../$TAG.zip" "$toy" -i '*.stl' '*.jpg' '*/README.md' -x '*/assembled/*'
           cd ..
           gh release create "$TAG" "$TAG.zip" --title "$name ${TAG##*-}" \

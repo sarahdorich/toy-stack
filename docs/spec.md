@@ -83,7 +83,7 @@ There's no undo once it's public.
 |---|---|---|
 | `check.yml` | Every PR and every push to `main` | Runs `check.py`: solid files that fit a 70 x 80 x 90 mm printer, pictures, listings, file names, and no STLs for held toys. In CI it can't see the held toys' STLs, so run it at home too |
 | `ai-review.yml` | PRs from this repo | One short review comment: blockers first, then a summary, then the issues. The checks and layout are in `.github/review-instructions.md`. From OpenAI or Claude, whichever `AI_REVIEWER` says (below) |
-| `release.yml` | A tag like `shark-treasure-box-v1.0` | Zips the STLs, pictures and README into a release. Fails if the toy isn't printed, or is held |
+| `release.yml` | A tag like `shark-treasure-box-v1.0` | Zips the STLs, pictures and README into a release. The README's part links open the files in the zip, not the latest ones. Fails if the toy isn't printed, or is held |
 | `dependabot.yml` | Monthly | Updates the GitHub Actions |
 
 ### Switching the reviewer
