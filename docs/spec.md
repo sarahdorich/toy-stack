@@ -44,6 +44,8 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
       designing.md    joint numbers, safety checks and the lessons log. Read before designing
       printing-tips.md  the short version for anyone printing a toy
       printer-problems.md  what to check when a print goes wrong
+      my-printer.md   facts about my Toybox, what to send support, and repairs
+      printer-photos/  real photos of printer problems
       toybox-upload.md  how to fill in the Toybox form, with an example
       all-toys.jpg    group picture, also the GitHub social preview (1280 x 640)
     scripts/
@@ -127,12 +129,13 @@ Those links only work once this repo is public. After that, renaming a toy's fol
 |---|---|
 | A fit is right, too tight or too loose | The numbers in [designing.md](designing.md), and a row in its log if it was a surprise |
 | A number changes that people printing a toy would use | [printing-tips.md](printing-tips.md) too |
-| The printer or the app causes trouble | [printer-problems.md](printer-problems.md), and a row in the log |
+| The printer or the app causes trouble | [printer-problems.md](printer-problems.md), and a row in the log. Photos go in `docs/printer-photos/`, with location data and anything about my kids taken out |
+| The printer gets fixed, updated or replaced | [my-printer.md](my-printer.md). Leave the serial number out |
 | It only matters for one toy | "What I learned" in that toy's README |
 
 ## What's next
 
-- [ ] Get the printer fixed, then write down what it was in [printer-problems.md](printer-problems.md)
+- [ ] Get the printer fixed, then write down what it was in [printer-problems.md](printer-problems.md) and [my-printer.md](my-printer.md)
 - [ ] Confirm the newest version of each of these printed well, since they changed after the first print: the looser volcano, the mushroom roof with the open hole, and the looser false floor
 - [ ] Finish printing a whole house, then set `printed: true` on the kit
 - [ ] Finish printing the dragon egg and the sleeping cat, then set `printed: true` on each

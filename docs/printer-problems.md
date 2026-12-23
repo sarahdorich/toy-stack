@@ -1,6 +1,6 @@
 # Printer problems
 
-What to check when a print goes wrong. This is from my own Toybox Alpha, so it isn't a repair guide. [Toybox's help pages](https://maketoys.zendesk.com/hc/en-us) come first, and so does support@toybox.com.
+What to check when a print goes wrong. This is from [my own Toybox Alpha 2](my-printer.md), so it isn't a repair guide. [Toybox's help pages](https://maketoys.zendesk.com/hc/en-us) come first, and so does support@toybox.com.
 
 ## Is it the file or the printer?
 
@@ -45,15 +45,21 @@ With the printer off and cool, look up under the cover. The metal tip should sti
 - You smell burning or see smoke
 - A wire looks bare or melted
 
-Let it cool all the way. **Don't pull, cut or heat plastic that's near the wires.** Take photos and email Toybox with the printer model, the filament and what happened. The nozzle gets very hot, so this is a job for a grown-up.
+Let it cool all the way. **Don't pull, cut or heat plastic that's near the wires.** Take photos and email Toybox. [What to send](my-printer.md#what-to-send-toybox) has the list. The nozzle gets very hot, so this is a job for a grown-up.
 
 ## What happened to mine
 
 **Dec 23, 2026. Not solved yet.**
 
 - A shark jaw came out stringy, and its ring split off. The same file had printed perfectly the day before with the same Toybox filament.
+
+  ![Photo of a light blue shark jaw with loose strings crossing the bowl, and its ring split off](printer-photos/stringy-shark-jaw.jpg)
+
 - A long-neck dinosaur charm printed right after that. It held together, but the top was rough, with gaps between the lines.
 - Under the cover there was blue on both sides of the metal block, against the wires and up inside. It's the same color as the filament. The tip itself was clean.
+
+  ![Photo looking up under the print head cover, with blue on both sides of the metal block and a clean brass tip](printer-photos/blue-around-print-head.jpg)
+
 - My best guess is that plastic leaked inside, so less of it came out of the tip. It could also be torn blue insulation, so I'm not pulling on it.
 - I stopped printing until I hear from Toybox.
 
