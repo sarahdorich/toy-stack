@@ -53,7 +53,7 @@ The house kit is bigger, so it has `test-clips/`, `clips/`, `walls/`, `roof/` an
 | `name` | Store name. Follows [naming.md](naming.md) |
 | `printed` | `true` only if I printed it and it worked |
 | `paid` | `true` keeps the STLs out of git. It covers any toy I haven't decided to share |
-| `angle` | Camera angle for the pictures |
+| `angle`, `tilt` | Camera angle for the pictures, and how far it looks down. Flat toys need more tilt |
 | `alt` | Describes the finished picture for people who can't see it |
 | `description`, `tags`, `toybox_url` | What goes on the Toybox listing. Add the URL once it's live |
 | `parts` | Every printable file, with its color. `plate: true` means several pieces in one file |

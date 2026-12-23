@@ -12,7 +12,7 @@ Read `CLAUDE.md` first and follow it. Branch: `sd-3d-printing-YYYYMMDD`.
 
 ## Need from me first
 
-- Which toys to show, and in what order. Default: all nine, in the order of the `toy-stack` README. The house/fort kit is labeled "In progress" until its `toy.yml` says `printed: true`
+- Which toys to show, and in what order. Default: all ten, in the order of the `toy-stack` README. A toy is labeled "In progress" until its `toy.yml` says `printed: true`
 - Toybox links, if any are live yet
 - A photo of a real print, if I have one
 
@@ -61,6 +61,7 @@ const TOY_IDS = [
   "monster-treasure-chest",
   "sleeping-cat-treasure-box",
   "dinosaur-volcano-treasure-box",
+  "mini-dinosaur-and-animal-ornaments",
   "clip-and-build-house-fort-kit",
 ];
 ```

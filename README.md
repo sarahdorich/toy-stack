@@ -2,7 +2,7 @@
 
 3D-printable toys, treasure boxes and building kits I design for our Toybox and other small printers. No supports needed.
 
-![Eight treasure boxes lined up in front of a clip-together house with a blue roof](docs/all-toys.jpg)
+![Treasure boxes and seven little ornaments in front of a clip-together house with a blue roof](docs/all-toys.jpg)
 
 *Pictures in this repo are 3D renders, not photos.*
 
@@ -22,6 +22,7 @@
 | <img src="toys/monster-treasure-chest/finished.jpg" width="150" alt="Orange monster leaning over the lid of a brown treasure chest"> | **[Monster Treasure Chest](toys/monster-treasure-chest/)**<br>A friendly little monster guards the chest.<br>Printed and tested, files not shared yet |
 | <img src="toys/sleeping-cat-treasure-box/finished.jpg" width="150" alt="Gray cat curled up asleep on a round tan basket"> | **[Sleeping Cat Treasure Box](toys/sleeping-cat-treasure-box/)**<br>A cat asleep on a basket with room for treasure.<br>In progress, files not shared yet |
 | <img src="toys/dinosaur-volcano-treasure-box/finished.jpg" width="150" alt="Two brown volcano boxes, one topped with an orange triceratops and one with a green raptor"> | **[Dinosaur Volcano Treasure Box](toys/dinosaur-volcano-treasure-box/)**<br>A volcano with two lids, a triceratops and a raptor.<br>Printed and tested, files not shared yet |
+| <img src="toys/mini-dinosaur-and-animal-ornaments/finished.jpg" width="150" alt="Seven small flat ornaments, with dinosaurs, a shark, a penguin, a mushroom and a candy cane"> | **[Mini Dinosaur & Animal Ornaments](toys/mini-dinosaur-and-animal-ornaments/)**<br>Seven little ornaments to hang on a tree.<br>Printed and tested, files not shared yet |
 | <img src="toys/clip-and-build-house-fort-kit/finished.jpg" width="150" alt="Tan house with a blue roof, held together with pink clips"> | **[Clip & Build House/Fort Construction Kit](toys/clip-and-build-house-fort-kit/)**<br>Square tiles that clip together, with no glue.<br>In progress, files not shared yet |
 
 ## How to print one

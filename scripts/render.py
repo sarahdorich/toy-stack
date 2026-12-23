@@ -30,6 +30,7 @@ GROUP = {
     "sleeping-cat-treasure-box": (78, 10),
     "axolotl-treasure-box": (153, 10),
     "shark-treasure-box": (233, 10),
+    "mini-dinosaur-and-animal-ornaments": (0, -85),
 }
 
 
@@ -148,7 +149,7 @@ def render_toy(folder):
     # each part, the way it sits on the printer
     for part in toy["parts"]:
         stl = folder / part["file"]
-        render([(stl, part["color"])], stl.with_suffix(".jpg"), part.get("angle", angle))
+        render([(stl, part["color"])], stl.with_suffix(".jpg"), part.get("angle", angle), tilt)
 
     render(finished_parts(folder), folder / "finished.jpg", angle, tilt)
 
