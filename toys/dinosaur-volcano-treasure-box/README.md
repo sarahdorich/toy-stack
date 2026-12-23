@@ -33,7 +33,7 @@ Push either dinosaur straight down onto the ring at the top of the volcano. Lift
 
 Both lids fit the same volcano, so you can print one and swap dinosaurs, or print two like the picture.
 
-The ring is the same one that worked on the shark, so you don't need a test print.
+The ring started out the same as the shark's, but it was too tight here. This volcano has three small ridges on the ring instead of six.
 
 ## Safety
 

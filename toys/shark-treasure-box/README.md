@@ -32,7 +32,7 @@ Push the lid straight down onto the ring on the jaw. It doesn't screw on. Pull i
 
 ## What I learned
 
-I printed four test rings with slightly different gaps before I got this lid right. The second loosest one won, and now every push-on lid in this repo uses it.
+I printed four test rings with slightly different gaps before I got this lid right. The second loosest one won, and now every push-on lid in this repo starts from it.
 
 The lid is 70 mm long, so it only fits with that side along the 80 mm side of the bed. It loads that way. Don't turn it.
 
