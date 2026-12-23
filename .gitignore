@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+.venv/
+
+# STLs for toys I'm not sharing yet. They stay on my computer so render.py can use them.
+# To share one: set paid: false in its toy.yml and delete its line here.
+toys/clip-and-build-house-fort-kit/**/*.stl
+toys/dinosaur-volcano-treasure-box/**/*.stl
+toys/dragon-egg-treasure-box/**/*.stl
+toys/monster-treasure-chest/**/*.stl
+toys/secret-compartment-puzzle-box/**/*.stl
+toys/sleeping-cat-treasure-box/**/*.stl
