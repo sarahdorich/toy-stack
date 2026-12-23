@@ -2,6 +2,9 @@ name: ai review
 
 # The repo variable AI_REVIEWER picks who reviews: "openai" or "anthropic".
 # Each one needs its own secret, OPENAI_API_KEY or ANTHROPIC_API_KEY.
+#
+# "Suggest fixes" goes with the model. Only say yes for one that's as good as Claude Opus
+# or better. With no, the review just describes each problem.
 
 on:
   pull_request:
@@ -30,7 +33,8 @@ jobs:
       PROMPT: |
         Review this pull request: git diff origin/${{ github.base_ref }}...HEAD
         Follow .github/review-instructions.md. Don't open STL files, they're too big to read.
-        Your final answer is the review itself, as markdown. Don't post it yourself.
+        Your final answer is the review itself, as markdown, in the layout that file gives.
+        Start with the bold first line, with no title above it. Don't post it yourself.
     outputs:
       review: ${{ steps.openai.outputs.final-message || fromJSON(steps.anthropic.outputs.structured_output || '{}').review }}
     steps:
@@ -53,7 +57,9 @@ jobs:
             --permission-mode default
             --allowedTools "Read,Grep,Glob,Bash(git diff:*),Bash(git log:*),Bash(git ls-files:*)"
             --json-schema '{"type":"object","properties":{"review":{"type":"string"}},"required":["review"]}'
-          prompt: ${{ env.PROMPT }}
+          prompt: |
+            ${{ env.PROMPT }}
+            Suggest fixes: no
 
       # keep this step last, OpenAI's security notes ask for it
       - name: Review with OpenAI
@@ -64,7 +70,9 @@ jobs:
           openai-api-key: ${{ secrets.OPENAI_API_KEY }}
           model: gpt-6.2-sol
           permission-profile: ":read-only"
-          prompt: ${{ env.PROMPT }}
+          prompt: |
+            ${{ env.PROMPT }}
+            Suggest fixes: no
 
   comment:
     needs: review

@@ -71,8 +71,9 @@ CI doesn't render. It's slow, and I want to look at each picture anyway.
 
 1. Set `paid: false` in its `toy.yml`.
 2. Delete its line in `.gitignore`.
-3. Add its files to the main README table and its own parts table.
-4. Run `check.py` and open a PR.
+3. Add download links to the main README table and its own parts table, and take out the lines that say the files aren't shared.
+4. Run `check.py`.
+5. Commit its STLs along with those changes and open a PR. They're already in the toy's folder, git was just ignoring them.
 
 There's no undo once it's public.
 
@@ -81,8 +82,8 @@ There's no undo once it's public.
 | File | When it runs | What it does |
 |---|---|---|
 | `check.yml` | Every PR and every push to `main` | Runs `check.py`: solid files that fit a 70 x 80 x 90 mm printer, pictures, listings, file names, and no STLs for held toys. In CI it can't see the held toys' STLs, so run it at home too |
-| `ai-review.yml` | PRs from this repo | One short review comment, using `.github/review-instructions.md`. From OpenAI or Claude, whichever `AI_REVIEWER` says (below) |
-| `release.yml` | A tag like `shark-treasure-box-v1.0` | Zips the STLs and README into a release. Fails if the toy isn't printed, or is held |
+| `ai-review.yml` | PRs from this repo | One short review comment: blockers first, then a summary, then the issues. The checks and layout are in `.github/review-instructions.md`. From OpenAI or Claude, whichever `AI_REVIEWER` says (below) |
+| `release.yml` | A tag like `shark-treasure-box-v1.0` | Zips the STLs, pictures and README into a release. Fails if the toy isn't printed, or is held |
 | `dependabot.yml` | Monthly | Updates the GitHub Actions |
 
 ### Switching the reviewer
@@ -93,6 +94,8 @@ The repo variable `AI_REVIEWER` picks who writes the reviews. It's set to `opena
     gh variable set AI_REVIEWER --body openai
 
 Each one needs its own secret: `OPENAI_API_KEY` or `ANTHROPIC_API_KEY`. The model names are in `ai-review.yml`.
+
+Next to each model is a "Suggest fixes" line. It's `no` unless the model is as good as Claude Opus or better. With `no`, the review only describes the problems, and I use Opus to work out which ones are real and how to fix them. Check that line whenever you change a model.
 
 ## How shredstack.net uses this repo
 
@@ -108,7 +111,6 @@ Those links only work once this repo is public. After that, renaming a toy's fol
 - [ ] Finish printing a whole house, then set `printed: true` on the kit
 - [ ] Decide whether the thinner wall bars snap apart cleanly. If they do, use only those packs and update the kit README
 - [ ] Swap in photos of real prints
-- [ ] Add the `OPENAI_API_KEY` secret
 - [ ] Go public (list below)
 - [ ] Tag the first releases: shark, axolotl and mushroom house
 - [ ] Build the page on shredstack.net
