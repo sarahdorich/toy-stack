@@ -21,6 +21,7 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
 | It stays private until I say it's ready, then goes public | Git history is permanent, so I want to look it over first |
 | Shark, axolotl and mushroom house are shared. The other toys have pictures and a README, but no STLs in git | A shared file can't be taken back. A held one can be shared any time |
 | Designs are CC BY-NC 4.0 and scripts are MIT | Print, share and remix with credit, but don't sell |
+| This repo is the source of truth for the designs. I upload to Toybox from `toys/` | One place to look, so I never print an old version |
 | `toy.yml` and the pictures here are the only copy | shredstack.net reads them from this repo, so nothing has to be kept in sync |
 | The two dinosaur volcanoes are one toy with two lids | The volcano file was the same in both |
 | The house kit uses the wall packs with thicker bars | They print well. The `thin-bar` packs are in `walls/` too, but they're still being tested |
@@ -66,6 +67,12 @@ This is where a toy's status lives. The main README repeats it for people readin
 `render.py` uses Blender. Every picture gets the same background and light, with the same margin around the toy, and I look at each one before it goes in. The toy should be easy to recognize at 250 px wide, with no text on it. Renders are always labeled as renders. Real photos will replace them in the READMEs as I take them, with location data stripped first.
 
 CI doesn't render. It's slow, and I want to look at each picture anyway.
+
+## Where the held STLs are
+
+Git ignores the STLs for held toys, so they aren't in this repo's history and a fresh clone won't have them. They're in `toys/` on my computer, and `git clean -x` or `-X` would delete them all.
+
+The backup is a separate private repo that never goes public. Its `backup.sh` copies the held STLs over and pushes them, and its README says how to get them back. It doesn't run by itself, so run it after adding or changing a held toy.
 
 ## Sharing a toy that's being held
 

@@ -3,7 +3,8 @@ __pycache__/
 .venv/
 scratch/
 
-# STLs for toys I'm not sharing yet. They stay on my computer so render.py can use them.
+# STLs for toys I'm not sharing yet. Git can't bring them back, but there's a private backup.
+# Never run git clean with -x or -X here. It deletes them.
 # To share one: set paid: false in its toy.yml and delete its line here.
 toys/clip-and-build-house-fort-kit/**/*.stl
 toys/dinosaur-volcano-treasure-box/**/*.stl
