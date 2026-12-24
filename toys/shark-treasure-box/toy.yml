@@ -12,6 +12,7 @@ special_instructions: >-
   Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. Print the jaw first, then the lid. Push the lid straight down onto the jaw. It doesn't screw on. Pull it straight up to open. Not for children under 3, small parts.
 original_source: My own design, https://www.shredstack.net
 license: CC BY-NC 4.0
+toybox_pending_url: https://www.make.toys/creator-portal/add-toy?pendingId=osEicMc6xY2zSPYfF
 toybox_url:
 
 parts:

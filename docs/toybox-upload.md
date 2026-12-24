@@ -26,9 +26,13 @@ If it asks for tags, use `tags`. If it asks for a picture, use a photo of a real
 
 Read it all once more, then submit. Toybox looks at every toy before it goes up, and tells you why if it says no.
 
+## After you submit
+
+Copy the link from the address bar into `toybox_pending_url` in the toy's `toy.yml`. It ends in `?pendingId=` and an ID. I haven't found a page on Toybox that lists the toys I've submitted, so this is how I get back to one to check on it.
+
 ## After it's live
 
-Paste the toy's Toybox link into `toybox_url` in its `toy.yml` and commit it.
+Paste the toy's store link into `toybox_url` in its `toy.yml`, clear `toybox_pending_url` and commit it.
 
 If a part changes later, the listing still has the old file. Update it on Toybox too.
 
