@@ -33,6 +33,7 @@ GROUP = {
     "charms": (0, -85),
     "finger-skateboard-half-pipe-ramp": (170, -85),
     "mini-barbell-weight-plates": (-170, -85),
+    "jumping-cat": (-98, -88),
 }
 
 

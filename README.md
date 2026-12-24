@@ -2,7 +2,7 @@
 
 3D-printable toys, treasure boxes and building kits I design for our Toybox and other small printers. No supports needed.
 
-![Treasure boxes, a mini barbell, seven little charms and a finger skateboard on a half pipe, in front of a clip-together house with a blue roof](docs/all-toys.jpg)
+![Treasure boxes, a mini barbell, a jumping cat, seven little charms and a finger skateboard on a half pipe, in front of a clip-together house with a blue roof](docs/all-toys.jpg)
 
 *Pictures in this repo are 3D renders, not photos.*
 
