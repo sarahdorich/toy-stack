@@ -31,7 +31,9 @@ Two of these help when something breaks. If the printer won't connect, make sure
 
 ## What to send Toybox
 
-Email support@toybox.com with:
+Got a question for Toybox? Email support@toybox.com. They're quick! I wrote to them on Dec 23, 2026 and heard back the same day.
+
+If something is broken, include:
 
 - The model, the `2409` date and the serial number from the label
 - Which filament, and if it has printed well before
@@ -44,4 +46,4 @@ Newest first. The full story of each one is in [printer problems](printer-proble
 
 | Date | What went wrong | What fixed it |
 |---|---|---|
-| Dec 23, 2026 | Stringy prints, and blue around the metal block | Not solved yet |
+| Dec 23, 2026 | Stringy prints, and blue around the metal block | Not solved yet. Toybox said to [clean the print head](cleaning-the-print-head.md) |

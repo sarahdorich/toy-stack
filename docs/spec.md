@@ -46,6 +46,7 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
       file-formats.md  why the parts are STLs, and when to use a 3MF
       printing-tips.md  the short version for anyone printing a toy
       printer-problems.md  what to check when a print goes wrong
+      cleaning-the-print-head.md  Toybox's steps for plastic stuck around the nozzle
       my-printer.md   facts about my Toybox, what to send support, and repairs
       printer-photos/  real photos of printer problems
       toybox-upload.md  how to fill in the Toybox form, with an example
@@ -139,7 +140,7 @@ Those links only work once this repo is public. After that, renaming a toy's fol
 
 ## What's next
 
-- [ ] Get the printer fixed, then write down what it was in [printer-problems.md](printer-problems.md) and [my-printer.md](my-printer.md)
+- [ ] Get the printer fixed with [Toybox's steps](cleaning-the-print-head.md), then write down how it went there, in [printer-problems.md](printer-problems.md) and in [my-printer.md](my-printer.md)
 - [ ] Confirm the newest version of each of these printed well, since they changed after the first print: the looser volcano, the mushroom roof with the open hole, and the looser false floor
 - [ ] Finish printing a whole house, then set `printed: true` on the kit
 - [ ] Finish printing the dragon egg and the sleeping cat, then set `printed: true` on each
