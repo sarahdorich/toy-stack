@@ -1,6 +1,6 @@
 # Printer problems
 
-What to check when a print goes wrong. This is from [my own Toybox Alpha 2](my-printer.md), so it isn't a repair guide. [Toybox's help pages](https://maketoys.zendesk.com/hc/en-us) come first, and so does support@toybox.com.
+What to check when a print goes wrong. This is from [my own Toybox Alpha 2](my-printer.md), so it isn't a repair guide. [Toybox's help pages](https://maketoys.zendesk.com/hc/en-us) come first. If you're stuck, email support@toybox.com. They answered me the same day!
 
 ## Is it the file or the printer?
 
