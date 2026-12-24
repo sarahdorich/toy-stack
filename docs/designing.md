@@ -127,6 +127,21 @@ Not printed yet. It's a split ring with five small pads, so only the pads touch 
 
 On paper it takes about 17 to 22 N to push on and 4 to 8 N to pull off. If the printer runs tight, the ring could stretch far enough to crack after a few uses, so the test piece comes first.
 
+### Springy tail that flicks
+
+Not printed yet. These are my starting numbers from the [jumping cat](../toys/jumping-cat/). You press the end of the tail down to the table and let your finger slip off.
+
+| | Size |
+|---|---|
+| Tail | 1.2 mm thick, about 22 mm long, 6.6 mm wide at the body and 5 mm at its narrowest |
+| Tip | 2 mm thick and 7 mm wide. The extra weight helps it jump |
+| How far the tip can go down | 3.4 mm, then the table stops it |
+| Gap beside the tail | 1.2 mm, with round ends so it doesn't crack there |
+| Body | 1.2 mm thick, with a 1 mm rib under each side so the tail does the bending |
+| Back feet | Touch the table 0.7 mm past the tip of the tail, or a push tips the toy over |
+
+On paper it takes about 3 N to press, bends the plastic about 1.3% and jumps about 3 cm. Print it flat, so the layers run along the tail. If it cracks, make the tail longer before you make it thicker.
+
 ### Bars that snap off
 
 Bars of 1.2 x 1.0 mm between parts printed solid and had to be cut. The new ones are 0.8 x 0.6 mm and narrow to 0.45 x 0.4 mm right where they meet the part. They're still being tested.
@@ -177,6 +192,10 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 24, 2026 | Jumping cat | The tail stuck out past the back feet, so pushing on it would have tipped the cat over. Caught before printing | A push behind the last foot lifts the front | Back feet reach past the spot you push |
+| Dec 24, 2026 | Jumping cat | The first drawing was about 16 minutes on paper, and I wanted 9 or less. Caught before printing | A 1.8 mm body and four chunky feet | Thin the body to 1.2 mm and add ribs. On a small flat toy the solid layers take most of the time |
+| Dec 24, 2026 | Reindeer bowl and plate | The plate filled the bed lying flat, so the bowl wouldn't fit with it. Caught before printing | One bed is only 70 x 80 mm | Stand a flat piece on a wide, straight edge behind the other one. Not printed yet, so watch that it stays put |
+| Dec 24, 2026 | Reindeer bowl and plate | The bowl's antlers could have snapped into small pieces. Caught before printing | 7 to 8 mm thick with 20 mm of antler above, pushed across the layers | About 10 mm at the bottom of an antler |
 | Dec 24, 2026 | Mini barbell | Star clips stretched too far to last. Caught before printing | The ring was too stiff, and it touched the bar all the way around | Thin ring with small pads, so it bends gently |
 | Dec 24, 2026 | Mini barbell | Solid clips would have come loose. Caught before printing | The bar has a flat side, so a round ring only grips at some angles | Split the ring so it springs onto the bar |
 | Dec 24, 2026 | Mini barbell | The bar could have snapped and left a sharp end. Caught before printing | 6 to 8 mm was too thin in the middle | 10 mm in the middle, and print it lying flat |

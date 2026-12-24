@@ -26,6 +26,8 @@
 | <img src="toys/clip-and-build-house-fort-kit/finished.jpg" width="150" alt="Tan house with a blue roof, held together with pink clips"> | **[Clip & Build House/Fort Construction Kit](toys/clip-and-build-house-fort-kit/)**<br>Square tiles that clip together, with no glue.<br>In progress, files not shared yet |
 | <img src="toys/finger-skateboard-half-pipe-ramp/finished.jpg" width="150" alt="Teal finger skateboard with yellow wheels, sitting in an orange half pipe"> | **[Finger Skateboard & Half Pipe Ramp](toys/finger-skateboard-half-pipe-ramp/)**<br>A fingerboard with wheels that roll, and a ramp to ride it on.<br>In progress, files not shared yet |
 | <img src="toys/mini-barbell-weight-plates/finished.jpg" width="150" alt="Gray barbell with red and blue weight plates and green star clips, with two yellow plates in front"> | **[Mini Barbell & Weight Plates](toys/mini-barbell-weight-plates/)**<br>A little barbell with plates you can swap.<br>In progress, files not shared yet |
+| <img src="toys/reindeer-food-bowl-and-carrot-plate/finished.jpg" width="150" alt="Brown bowl with a smiling reindeer peeking over the back, next to a matching plate"> | **[Reindeer Food Bowl & Carrot Plate](toys/reindeer-food-bowl-and-carrot-plate/)**<br>A bowl and plate to leave out for Santa's reindeer.<br>In progress, files not shared yet |
+| <img src="toys/jumping-cat/finished.jpg" width="150" alt="Small flat orange cat on four short legs, with a face, whiskers and a long tail down the middle"> | **[Jumping Cat](toys/jumping-cat/)**<br>Flick its tail and watch the kitty jump.<br>In progress, files not shared yet |
 
 ## How to print one
 

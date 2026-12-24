@@ -1,0 +1,26 @@
+name: Reindeer Food Bowl & Carrot Plate
+printed: false
+paid: true
+angle: 12
+tilt: 38
+alt: Brown bowl with a smiling reindeer peeking over the back, next to a matching plate with a reindeer head at the top
+
+# what goes on the Toybox listing
+description: >-
+  A bowl and plate to leave out for Santa's reindeer on Christmas Eve! A smiling reindeer peeks over each one, with a heart in the middle. Fill the bowl with oats or reindeer food, and put baby carrots on the plate. Both print at the same time.
+tags: [reindeer, christmas, santa, bowl, plate, carrot, holiday, antlers]
+special_instructions: >-
+  Print at 100% size, in the direction it loads, with Support set to None. Use one color. The bowl and plate print together in one file, and the plate prints standing up. Start with a clean bed, watch the first few layers stick, and stop the print if the plate wobbles. There is nothing to put together. Dry oats and cold carrots only. No hot food, microwave or dishwasher, and keep it away from candles and the fireplace. It isn't food safe, so don't eat from it. Not for children under 3, small parts if an antler breaks.
+original_source: My own design, https://www.shredstack.net
+license: All Rights Reserved
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/bowl-and-plate.stl, color: "#a8703c", plate: true}
+  - {file: parts/bowl.stl, color: "#a8703c"}
+  - {file: parts/plate.stl, color: "#a8703c"}
+
+finished:
+  - {file: parts/bowl.stl, color: "#a8703c", at: [36, 48, 0]}
+  - {file: parts/plate.stl, color: "#a8703c", at: [-36, 0, 7.94], rotate: [-90, 0, 0]}
