@@ -2,7 +2,7 @@
 
 3D-printable toys, treasure boxes and building kits I design for our Toybox and other small printers. No supports needed.
 
-![Treasure boxes, seven little charms and a finger skateboard on a half pipe, in front of a clip-together house with a blue roof](docs/all-toys.jpg)
+![Treasure boxes, a mini barbell, seven little charms and a finger skateboard on a half pipe, in front of a clip-together house with a blue roof](docs/all-toys.jpg)
 
 *Pictures in this repo are 3D renders, not photos.*
 
@@ -25,6 +25,7 @@
 | <img src="toys/charms/finished.jpg" width="150" alt="Seven small flat charms, with dinosaurs, a shark, a penguin, a mushroom and a candy cane"> | **[Charms](toys/charms/)**<br>Little charms to hang up, with dinosaurs, a shark, a penguin and more.<br>Printed and tested, files not shared yet |
 | <img src="toys/clip-and-build-house-fort-kit/finished.jpg" width="150" alt="Tan house with a blue roof, held together with pink clips"> | **[Clip & Build House/Fort Construction Kit](toys/clip-and-build-house-fort-kit/)**<br>Square tiles that clip together, with no glue.<br>In progress, files not shared yet |
 | <img src="toys/finger-skateboard-half-pipe-ramp/finished.jpg" width="150" alt="Teal finger skateboard with yellow wheels, sitting in an orange half pipe"> | **[Finger Skateboard & Half Pipe Ramp](toys/finger-skateboard-half-pipe-ramp/)**<br>A fingerboard with wheels that roll, and a ramp to ride it on.<br>In progress, files not shared yet |
+| <img src="toys/mini-barbell-weight-plates/finished.jpg" width="150" alt="Gray barbell with red and blue weight plates and green star clips, with two yellow plates in front"> | **[Mini Barbell & Weight Plates](toys/mini-barbell-weight-plates/)**<br>A little barbell with plates you can swap.<br>In progress, files not shared yet |
 
 ## How to print one
 

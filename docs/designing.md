@@ -104,6 +104,29 @@ Solid legs worked out to over 200 N to push the axle in, far too stiff for a per
 
 Not printed yet. It has 0.35 mm on each side, borrowed from the sliding lid, so it needs its own test piece.
 
+### Weight plate that slides on a bar
+
+Not printed yet. These are my starting numbers from the [mini barbell](../toys/mini-barbell-weight-plates/). The other gym toys will use the same plates, so they need the same numbers.
+
+| | Size |
+|---|---|
+| End of the bar | 8 mm across, with a flat side for printing |
+| Hole in the plate | 8.7 mm, so 0.35 mm on each side. The test piece also has 8.5 and 8.9 |
+| Middle of the bar | 10 mm across |
+
+### Springy clip on a bar
+
+Not printed yet. It's a split ring with five small pads, so only the pads touch the 8 mm bar.
+
+| | Size |
+|---|---|
+| Gap between the pads | 7.85 mm. The test piece also has 7.75 and 7.95 |
+| Ring | 1.4 mm thick |
+| Pads | 1.6 mm tall |
+| Split | 3 mm |
+
+On paper it takes about 17 to 22 N to push on and 4 to 8 N to pull off. If the printer runs tight, the ring could stretch far enough to crack after a few uses, so the test piece comes first.
+
 ### Bars that snap off
 
 Bars of 1.2 x 1.0 mm between parts printed solid and had to be cut. The new ones are 0.8 x 0.6 mm and narrow to 0.45 x 0.4 mm right where they meet the part. They're still being tested.
@@ -154,6 +177,9 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 24, 2026 | Mini barbell | Star clips stretched too far to last. Caught before printing | The ring was too stiff, and it touched the bar all the way around | Thin ring with small pads, so it bends gently |
+| Dec 24, 2026 | Mini barbell | Solid clips would have come loose. Caught before printing | The bar has a flat side, so a round ring only grips at some angles | Split the ring so it springs onto the bar |
+| Dec 24, 2026 | Mini barbell | The bar could have snapped and left a sharp end. Caught before printing | 6 to 8 mm was too thin in the middle | 10 mm in the middle, and print it lying flat |
 | Dec 24, 2026 | Finger skateboard | Wheel clips were much too stiff. Caught before printing | Short, solid legs with no room to bend | Work out the push first. Make snap legs thin and give them a slit to bend into |
 | Dec 23, 2026 | Shark | A second jaw came out full of strings, and the ring split off the bowl. The first one was perfect | Likely the printer not pushing out enough plastic. Same file, same filament | Suspect the printer when a file that worked stops working. See [printer problems](printer-problems.md) |
 | Dec 23, 2026 | Volcano | Lids were really hard to get on and off | A small ring is stiffer than a big one, and it had the same 6 ridges | Looser gap and 3 ridges on small rings |

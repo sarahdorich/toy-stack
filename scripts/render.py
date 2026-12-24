@@ -32,6 +32,7 @@ GROUP = {
     "shark-treasure-box": (233, 10),
     "charms": (0, -85),
     "finger-skateboard-half-pipe-ramp": (170, -85),
+    "mini-barbell-weight-plates": (-170, -85),
 }
 
 
