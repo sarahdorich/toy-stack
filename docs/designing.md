@@ -51,7 +51,21 @@ How it felt on each toy:
 | Shark | Just right. The test ring told me before I printed the whole jaw |
 | Axolotl, monster chest | Good, a little snug |
 | Volcano | Really hard to get on and off. Its ring is only 34 mm across, and a small ring doesn't flex |
-| Dragon egg, sleeping cat | Not checked yet |
+| Sleeping cat | Much too tight. I couldn't get the lid all the way on. The basket has a new ring now, not printed yet |
+| Dragon egg | Not checked yet. It's round too, so read the next part before printing it |
+
+**Round lids need a smooth ring.** An oval or square lid only goes on one or two ways, so the ridges on the ring and the ridges in the lid always miss each other. A round lid can go on at any turn. Then the lid's ridges miss their dips, and at the worst turn all six hit the ridges on the ring and overlap by 0.2 mm. So on a round box, only one side gets ridges.
+
+The sleeping cat's basket has a smooth ring now, with no ridges and no dips. The six ridges in the lid do the holding. Not printed yet.
+
+| | Size |
+|---|---|
+| Gap between the ring and the lid's ridges | 0.15 mm. The test rings also have 0.22 and 0.08 |
+| Gap outside the ring, between the ridges | 0.35 mm |
+| Gap inside the ring | 0.40 mm |
+| Wider foot of the ring | 0.4 mm tall, so it stays inside the wide part of the slot |
+
+The dragon egg and the volcano are round and still have ridges on both sides.
 
 **Small rings need a looser fit.** The volcano in this repo now has 0.38 mm outside, 0.42 mm inside, and 3 ridges that stop 0.08 mm short of the lid. [SARAH: have you printed this looser volcano? If you have, say how it fit]
 
@@ -192,6 +206,7 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 24, 2026 | Sleeping cat | The lid was much too tight and wouldn't go all the way on | Likely the ridges. The lid is round, so the ridges on the ring and in the lid only miss each other at some turns. The shark is an oval, so it never had this problem | Smooth ring on round boxes, with ridges only in the lid. Check the fit at every turn, not just one |
 | Dec 24, 2026 | Jumping cat | The tail stuck out past the back feet, so pushing on it would have tipped the cat over. Caught before printing | A push behind the last foot lifts the front | Back feet reach past the spot you push |
 | Dec 24, 2026 | Jumping cat | The first drawing was about 16 minutes on paper, and I wanted 9 or less. Caught before printing | A 1.8 mm body and four chunky feet | Thin the body to 1.2 mm and add ribs. On a small flat toy the solid layers take most of the time |
 | Dec 24, 2026 | Reindeer bowl and plate | The plate filled the bed lying flat, so the bowl wouldn't fit with it. Caught before printing | One bed is only 70 x 80 mm | Stand a flat piece on a wide, straight edge behind the other one. Not printed yet, so watch that it stays put |
