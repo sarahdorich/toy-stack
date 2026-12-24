@@ -30,18 +30,21 @@ These are my own rules, not Toybox's:
 - Pull gently. If a piece doesn't come away easily, leave it.
 - If you smell burning or see smoke, unplug it.
 
-## Toybox's steps
+## The steps
 
-1. Take off the plastic cover around the print head so you can reach. Toybox calls it the shroud. The instructions are in [their gear clicking article](https://maketoys.zendesk.com/hc/en-us/articles/53845258339988-Gear-Clicking-My-nozzle-is-moving-but-no-Printer-Food-is-coming-out).
-2. Unplug the printer.
+These are Toybox's steps, with a few gaps filled in. The parts marked *(mine)* weren't in their email.
+
+1. Unplug the printer and let it cool all the way. *(Cooling first is mine. Toybox said to unplug it, but not that it comes before the cover.)*
+2. Take off the plastic cover around the print head so you can reach. Toybox calls it the shroud. The instructions are in [their gear clicking article](https://maketoys.zendesk.com/hc/en-us/articles/53845258339988-Gear-Clicking-My-nozzle-is-moving-but-no-Printer-Food-is-coming-out).
 3. Push the print tray down with your hands.
-4. Plug the printer back in.
-5. Press the gear on the screen, then the button that says "food". This heats the nozzle, which softens the plastic.
-6. Wait for the insert and remove buttons to turn white.
-7. Pull the plastic off the nozzle with the pliers. Get as much as you can.
-8. Put the print bed back on the tray.
-
-Before the cover goes back on, unplug the printer and let it cool. Then print one charm before anything big.
+4. If the print bed is still on the tray, take it off. *(Mine. Toybox only said to put it back at the end.)*
+5. Plug the printer back in. The print head is about to get hot, so from here on only the pliers go near it. *(The warning is mine.)*
+6. Press the gear on the screen, then the button that says "food". This heats the nozzle, which softens the plastic.
+7. Wait for the insert and remove buttons to turn white.
+8. Pull the plastic off the nozzle with the pliers. Get as much as you can.
+9. Unplug the printer and let it cool all the way. *(Mine.)*
+10. Put the cover back on, then put the print bed back on the tray. *(The cover part is mine.)*
+11. Plug it in and print one charm before anything big. *(The charm is mine.)*
 
 ## If it doesn't work
 
