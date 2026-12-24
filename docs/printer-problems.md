@@ -17,7 +17,7 @@ Don't just print it again and hope. A small test print costs a few minutes. A fa
 | A slot or hole is missing underneath | Supports filled it in | Set Support to None in the Build tab, then print again |
 | Lots of strings, and layers that split apart | Not enough plastic coming out, from a clog, a tangled roll or bad filament | Check the roll, unload and reload the filament, then print one charm |
 | Rough top with gaps between the lines | The same thing, but milder | The same steps, before starting anything big |
-| Colored plastic up around the metal block or inside the cover | Plastic leaking or backing up inside | Stop. Unplug it and email Toybox |
+| Colored plastic up around the metal block or inside the cover | Plastic leaking or backing up inside | Stop. Unplug it and email Toybox. [What they told me to do](cleaning-the-print-head.md) |
 | A little plastic on the very tip | Normal drips | [Toybox's steps for the tip](https://maketoys.zendesk.com/hc/en-us/articles/25305833207828-My-print-or-a-bit-of-printer-food-is-stuck-to-the-tip-of-the-nozzle) |
 | One edge fits tighter than the others | The first layer spread out a bit | A few strokes with a nail file |
 | A few thin hairs | Normal | Pull them off |
@@ -45,7 +45,7 @@ With the printer off and cool, look up under the cover. The metal tip should sti
 - You smell burning or see smoke
 - A wire looks bare or melted
 
-Let it cool all the way. **Don't pull, cut or heat plastic that's near the wires.** Take photos and email Toybox. [What to send](my-printer.md#what-to-send-toybox) has the list. The nozzle gets very hot, so this is a job for a grown-up.
+Let it cool all the way. **Don't pull, cut or heat plastic that's near the wires unless Toybox tells you to.** Take photos and email them first. [What to send](my-printer.md#what-to-send-toybox) has the list. The nozzle gets very hot, so this is a job for a grown-up.
 
 ## What happened to mine
 
@@ -60,7 +60,7 @@ Let it cool all the way. **Don't pull, cut or heat plastic that's near the wires
 
   ![Photo looking up under the print head cover, with blue on both sides of the metal block and a clean brass tip](printer-photos/blue-around-print-head.jpg)
 
-- My best guess is that plastic leaked inside, so less of it came out of the tip. It could also be torn blue insulation, so I'm not pulling on it.
-- I stopped printing until I hear from Toybox.
+- My best guess is that plastic leaked inside, so less of it came out of the tip. It could also be torn blue insulation, so I'm looking closely before I pull on anything.
+- I stopped printing and emailed Toybox. They said to warm the nozzle and pull off the extra filament with pliers. The steps are in [cleaning the print head](cleaning-the-print-head.md). I haven't tried it yet.
 
-[SARAH: what did Toybox say, and what fixed it?]
+[SARAH: what fixed it?]
