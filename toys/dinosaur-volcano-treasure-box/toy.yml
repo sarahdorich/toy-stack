@@ -12,6 +12,7 @@ special_instructions: >-
   Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. Print the volcano first, then a dinosaur lid. Push the dinosaur straight down onto the volcano. Lift it straight up to open. Not for children under 3, small parts.
 original_source: My own design, https://www.shredstack.net
 license: All Rights Reserved
+toybox_pending_url:
 toybox_url:
 
 parts:

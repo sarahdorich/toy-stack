@@ -68,7 +68,8 @@ The house kit is bigger, so it has `test-clips/`, `clips/`, `walls/`, `roof/` an
 | `description`, `tags`, `special_instructions` | What goes on the Toybox listing |
 | `original_source` | Where the design came from. Toybox asks for it |
 | `license` | `CC BY-NC 4.0` if `paid` is `false`, `All Rights Reserved` if it's `true` |
-| `toybox_url` | Add it once the toy is live |
+| `toybox_pending_url` | Optional. My link to check on a toy I've submitted to Toybox. Blank before I submit it and after it's live |
+| `toybox_url` | Optional. The store link. Add it once the toy is live |
 | `parts` | Every printable file, with its color. `plate: true` means several pieces in one file |
 | `finished` | What's in the finished picture and where each piece sits, in mm |
 
