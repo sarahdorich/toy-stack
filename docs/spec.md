@@ -118,12 +118,13 @@ Next to each model is a "Suggest fixes" line. It's `no` unless the model is as g
 
 ## How shredstack.net uses this repo
 
-The [3D printing page](shredstack-3d-printing-page-spec.md) on my site shows these toys without keeping its own copies. It reads two things per toy from `main`:
+The [3D printing page](shredstack-3d-printing-page-spec.md) on my site shows these toys without keeping its own copies. It reads two things per toy from `main`, plus the group picture for link previews:
 
     https://raw.githubusercontent.com/sarahdorich/toy-stack/main/toys/<toy>/toy.yml
     https://raw.githubusercontent.com/sarahdorich/toy-stack/main/toys/<toy>/finished.jpg
+    https://raw.githubusercontent.com/sarahdorich/toy-stack/main/docs/all-toys.jpg
 
-Those links only work once this repo is public. After that, renaming a toy's folder, moving `finished.jpg` or renaming a field in `toy.yml` breaks the site, so change both together.
+Those links only work once this repo is public. After that, renaming a toy's folder, moving `finished.jpg` or `all-toys.jpg`, or renaming a field in `toy.yml` breaks the site, so change both together. A new toy only shows up there once its folder name is added to the list in the site's `src/lib/toy-stack.ts`.
 
 ## Keeping the lessons current
 
