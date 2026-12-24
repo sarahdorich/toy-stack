@@ -23,7 +23,7 @@ Read `CLAUDE.md` and `docs/README.md` first and follow them. Start from the late
 Use these unless I say something different. No need to wait for me.
 
 - Show all ten toys, in the order of the `toy-stack` README.
-- There's no link to my Toybox profile yet, so leave that button off (section 1).
+- My Toybox profile is `https://www.make.toys/creator-profile/ShredStack%20Toys/`. Leave its button off (section 1) until my first toy is live there.
 - There are no photos of finished toys yet, so the page uses the renders.
 
 ## 1. New page: `/3d-printing`
@@ -58,7 +58,7 @@ File: `src/lib/toy-stack.ts`
 const REPO = "sarahdorich/toy-stack";
 const RAW = `https://raw.githubusercontent.com/${REPO}/main`;
 export const TOY_STACK_URL = `https://github.com/${REPO}`;
-export const TOYBOX_PROFILE_URL = ""; // add it once my profile is live
+export const TOYBOX_PROFILE_URL = ""; // add my profile link once a toy is live there
 
 // Folder names in toy-stack, in the order they show up on the page.
 const TOY_IDS = [

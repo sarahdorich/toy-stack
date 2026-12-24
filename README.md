@@ -46,4 +46,4 @@ I come up with the ideas, design them with help from Claude, then print and test
 
 The designs I share here are [CC BY-NC 4.0](LICENSE): print them, share them and remix them with credit, but please don't sell them. The scripts are [MIT](scripts/LICENSE).
 
-Not affiliated with Toybox. More of my projects are at [shredstack.net](https://www.shredstack.net).
+I'm [ShredStack Toys](https://www.make.toys/creator-profile/ShredStack%20Toys/) on Toybox, but I'm not affiliated with them. More of my projects are at [shredstack.net](https://www.shredstack.net).
