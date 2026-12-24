@@ -31,6 +31,7 @@ GROUP = {
     "axolotl-treasure-box": (153, 10),
     "shark-treasure-box": (233, 10),
     "charms": (0, -85),
+    "finger-skateboard-half-pipe-ramp": (170, -85),
 }
 
 

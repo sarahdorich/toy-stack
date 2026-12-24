@@ -87,6 +87,23 @@ If something has to lift out, ribs should guide it and not grip it.
 
 Small ridges beat a smaller gap. They squash a bit going in, so they still work when a part prints unevenly. Keep holes and raised details at least 9 mm from a tile's edge so the clip has room.
 
+### Axle that snaps in and rolls
+
+Not printed yet. These are my starting numbers from the [finger skateboard](../toys/finger-skateboard-half-pipe-ramp/).
+
+| | Size |
+|---|---|
+| Axle | 6 mm across |
+| Hole it turns in | 6.7 mm, so about 0.35 mm on each side |
+| Opening it snaps through | 5.6 mm. The test piece also has 5.4 and 5.8 |
+| Springy legs | 1.6 mm thick, with a slit behind each one |
+
+Solid legs worked out to over 200 N to push the axle in, far too stiff for a person. The slits bring it down to about 24 N on paper.
+
+### Puzzle edge that drops together
+
+Not printed yet. It has 0.35 mm on each side, borrowed from the sliding lid, so it needs its own test piece.
+
 ### Bars that snap off
 
 Bars of 1.2 x 1.0 mm between parts printed solid and had to be cut. The new ones are 0.8 x 0.6 mm and narrow to 0.45 x 0.4 mm right where they meet the part. They're still being tested.
@@ -137,6 +154,7 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 24, 2026 | Finger skateboard | Wheel clips were much too stiff. Caught before printing | Short, solid legs with no room to bend | Work out the push first. Make snap legs thin and give them a slit to bend into |
 | Dec 23, 2026 | Shark | A second jaw came out full of strings, and the ring split off the bowl. The first one was perfect | Likely the printer not pushing out enough plastic. Same file, same filament | Suspect the printer when a file that worked stops working. See [printer problems](printer-problems.md) |
 | Dec 23, 2026 | Volcano | Lids were really hard to get on and off | A small ring is stiffer than a big one, and it had the same 6 ridges | Looser gap and 3 ridges on small rings |
 | Dec 23, 2026 | Secret box | False floor was very hard to push up | The ribs touched the walls | Ribs guide, they don't grip |

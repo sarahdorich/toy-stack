@@ -1,0 +1,33 @@
+name: Finger Skateboard & Half Pipe Ramp
+printed: false
+paid: true
+angle: -30
+tilt: 28
+alt: Teal finger skateboard with yellow wheels, sitting in an orange half pipe
+
+# what goes on the Toybox listing
+description: >-
+  A mini fingerboard with wheels that roll, and a half pipe to ride it on! The ramp prints in two halves that join like a puzzle. One half works by itself as a quarter pipe, so you can build your own little skatepark.
+tags: [skateboard, fingerboard, skatepark, ramp, halfpipe, finger, sports]
+special_instructions: >-
+  Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print, and a brim if the app has one. Print two sets of wheels and the wheel clip test first. An axle should click into a clip with a firm thumb push, spin freely and pull out by hand. The regular deck matches the clip with two dots, the snugger deck matches one dot and the looser deck matches three. Print only the deck that matches the best clip. Then print the ramp half twice. For the wheels, a grown-up holds the deck upside down and presses each axle straight into its clip. For the ramp, turn the second half to face the first and press its puzzle edge straight down. If the ramp slides, put a loop of tape under the flat middle. It's for fingers, so don't stand on it. Not for children under 3, small parts.
+original_source: My own design, https://www.shredstack.net
+license: All Rights Reserved
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/wheels-and-axle.stl, color: "#f2c230"}
+  - {file: parts/skateboard-deck.stl, color: "#1e9c97"}
+  - {file: parts/skateboard-deck-snugger.stl, color: "#1e9c97"}
+  - {file: parts/skateboard-deck-looser.stl, color: "#1e9c97"}
+  - {file: parts/ramp-half.stl, color: "#e8833a"}
+  - {file: fit-test/wheel-clip-test.stl, color: "#1e9c97"}
+  - {file: fit-test/puzzle-seam-test.stl, color: "#e8833a"}
+
+finished:
+  - {file: parts/ramp-half.stl, color: "#e8833a", at: [31.59, -25, 18.95], rotate: [0, 270, 270]}
+  - {file: parts/ramp-half.stl, color: "#e8833a", at: [-31.59, 25, 18.95], rotate: [0, 270, 90]}
+  - {file: parts/skateboard-deck.stl, color: "#1e9c97", at: [0, -14, 15.16], rotate: [0, 270, 270]}
+  - {file: parts/wheels-and-axle.stl, color: "#f2c230", at: [20, 15, 9.11], rotate: [90, 0, 0]}
+  - {file: parts/wheels-and-axle.stl, color: "#f2c230", at: [-20, 15, 9.11], rotate: [90, 0, 0]}
