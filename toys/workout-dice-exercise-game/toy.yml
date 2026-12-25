@@ -1,0 +1,25 @@
+name: Workout Dice Exercise Game
+printed: false
+paid: true
+angle: 12
+tilt: 34
+alt: Green die with a picture and the word for each exercise, next to a pink die with a number on each side
+
+# what goes on the Toybox listing
+description: >-
+  Roll the dice and get moving! One die picks the exercise and the other picks how many. The moves are jump, squat, push up, lunge, sit up and burpee, and each one has a picture for kids who aren't reading yet. Great for family workouts, gym class or a rainy day.
+tags: [dice, workout, exercise, game, fitness, gym, burpee, family]
+special_instructions: >-
+  Print each die at 100% size, in the direction it loads, with Support set to None. Use one color per print, and the same fill for the whole die so it rolls evenly. Rub off any rough edge around the bottom so it doesn't lean. You can color in the pictures and numbers with a paint marker. To play, clear some space and roll both dice. Pick up both dice before anyone starts moving, so nobody steps on one. Do that many of that exercise, then the next person rolls. Roll them, don't throw them. Not for children under 3.
+original_source: My own design, https://www.shredstack.net
+license: All Rights Reserved
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/moves-dice.stl, color: "#7ac142"}
+  - {file: parts/reps-dice.stl, color: "#ef4f91"}
+
+finished:
+  - {file: parts/moves-dice.stl, color: "#7ac142", at: [-22, 0, 0], rotate: [0, 0, 18]}
+  - {file: parts/reps-dice.stl, color: "#ef4f91", at: [22, -6, 0], rotate: [0, 0, -14]}

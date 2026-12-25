@@ -2,7 +2,7 @@
 
 3D-printable toys, treasure boxes and building kits I design for our Toybox and other small printers. No supports needed.
 
-![Treasure boxes, a mini barbell, a jumping cat, seven little charms and a finger skateboard on a half pipe, in front of a clip-together house with a blue roof](docs/all-toys.jpg)
+![Treasure boxes, a set of mini gym toys, a jumping cat, a cat with wings, seven little charms and a finger skateboard on a half pipe, in front of a clip-together house with a blue roof](docs/all-toys.jpg)
 
 *Pictures in this repo are 3D renders, not photos.*
 
@@ -26,8 +26,17 @@
 | <img src="toys/clip-and-build-house-fort-kit/finished.jpg" width="150" alt="Tan house with a blue roof, held together with pink clips"> | **[Clip & Build House/Fort Construction Kit](toys/clip-and-build-house-fort-kit/)**<br>Square tiles that clip together, with no glue.<br>In progress, files not shared yet |
 | <img src="toys/finger-skateboard-half-pipe-ramp/finished.jpg" width="150" alt="Teal finger skateboard with yellow wheels, sitting in an orange half pipe"> | **[Finger Skateboard & Half Pipe Ramp](toys/finger-skateboard-half-pipe-ramp/)**<br>A fingerboard with wheels that roll, and a ramp to ride it on.<br>In progress, files not shared yet |
 | <img src="toys/mini-barbell-weight-plates/finished.jpg" width="150" alt="Gray barbell with red and blue weight plates and green star clips, with two yellow plates in front"> | **[Mini Barbell & Weight Plates](toys/mini-barbell-weight-plates/)**<br>A little barbell with plates you can swap.<br>In progress, files not shared yet |
+| <img src="toys/mini-squat-rack-pull-up-bar/finished.jpg" width="150" alt="Orange squat rack on a dark blue base, holding a small barbell with blue weight plates, with red plates stored on the back"> | **[Mini Squat Rack & Pull-Up Bar](toys/mini-squat-rack-pull-up-bar/)**<br>A rack for the mini barbell, with a pull-up bar on top.<br>In progress, files not shared yet |
+| <img src="toys/weightlifting-gorilla-balance-game/finished.jpg" width="150" alt="Purple gorilla in a sweatband squatting and holding a barbell with red and yellow weight plates over its head"> | **[Weightlifting Gorilla Balance Game](toys/weightlifting-gorilla-balance-game/)**<br>Take turns moving plates until the gorilla drops the bar.<br>In progress, files not shared yet |
+| <img src="toys/mini-gym-push-sled/finished.jpg" width="150" alt="Teal weight sled with a tall yellow handle that says PUSH and three weight plates stacked on it"> | **[Mini Gym Push Sled](toys/mini-gym-push-sled/)**<br>Stack on the plates and push it across the floor.<br>In progress, files not shared yet |
+| <img src="toys/kettlebell-treasure-box/finished.jpg" width="150" alt="Coral and teal kettlebell with a thick round handle and the letters PR between two stars"> | **[Kettlebell Treasure Box](toys/kettlebell-treasure-box/)**<br>Twist the handle to open it and hide your treasure.<br>In progress, files not shared yet |
+| <img src="toys/plyo-box-with-secret-drawer/finished.jpg" width="150" alt="Tan jump box with 20 and 24 on its sides and a hidden drawer sliding out of one end"> | **[Plyo Box with Secret Drawer](toys/plyo-box-with-secret-drawer/)**<br>A gym jump box with a drawer hidden inside.<br>In progress, files not shared yet |
+| <img src="toys/otter-rowing-machine/finished.jpg" width="150" alt="Brown otter in a sweatband sitting on the orange seat of a blue rowing machine and holding the handle"> | **[Otter Rowing Machine](toys/otter-rowing-machine/)**<br>An otter that rows on a sliding seat.<br>In progress, files not shared yet |
+| <img src="toys/workout-dice-exercise-game/finished.jpg" width="150" alt="Green die with a picture and the word for each exercise, next to a pink die with a number on each side"> | **[Workout Dice Exercise Game](toys/workout-dice-exercise-game/)**<br>Roll an exercise and how many to do.<br>In progress, files not shared yet |
+| <img src="toys/rope-climbing-sloth/finished.jpg" width="150" alt="Tan sloth in a sweatband holding two strings that hang from a red barbell, with a teal kettlebell on the end of each string"> | **[Rope Climbing Sloth](toys/rope-climbing-sloth/)**<br>Pull the strings and watch it climb.<br>In progress, files not shared yet |
 | <img src="toys/reindeer-food-bowl-and-carrot-plate/finished.jpg" width="150" alt="Brown bowl with a smiling reindeer peeking over the back, next to a matching plate"> | **[Reindeer Food Bowl & Carrot Plate](toys/reindeer-food-bowl-and-carrot-plate/)**<br>A bowl and plate to leave out for Santa's reindeer.<br>In progress, files not shared yet |
 | <img src="toys/jumping-cat/finished.jpg" width="150" alt="Small flat orange cat on four short legs, with a face, whiskers and a long tail down the middle"> | **[Jumping Cat](toys/jumping-cat/)**<br>Flick its tail and watch the kitty jump.<br>In progress, files not shared yet |
+| <img src="toys/toy-figurines/cat-with-wings-and-horns/finished.jpg" width="150" alt="Purple cat sitting up with bat wings, big eyes, curly ram horns and its tail wrapped around its feet"> | **[Cat with Wings & Horns](toys/toy-figurines/cat-with-wings-and-horns/)**<br>A kitty with bat wings and curly ram horns.<br>In progress, files not shared yet |
 
 ## How to print one
 

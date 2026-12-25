@@ -116,11 +116,58 @@ Solid legs worked out to over 200 N to push the axle in, far too stiff for a per
 
 ### Puzzle edge that drops together
 
-Not printed yet. It has 0.35 mm on each side, borrowed from the sliding lid, so it needs its own test piece.
+| Gap on each side | Result |
+|---|---|
+| 0.2 mm, on a floor made in two halves | Wouldn't go together. I had to cut the plastic back and hammer it, and it still only kind of fits |
+| 0.35 mm, on the [half pipe](../toys/finger-skateboard-half-pipe-ramp/) | Goes together, but it's loose and not snug at all. That was the test piece in one printed ramp half |
+| 0.25, 0.2, 0.15 and 0.1 mm, on the half pipe's second half | Not printed yet. They're 4, 3, 2 and 1 dots on two small test pieces. The lowest 0.6 mm keeps the 0.35 mm gap, so it starts easily |
+| 0.25, 0.3, 0.35 and 0.4 mm | Not printed yet. All four are pockets in one small test block, with one loose tab to try in each |
+
+Likely the first layer made it worse, because both bottom edges were sharp and it spreads there. On the test, the lowest 0.4 mm of the tab is pulled in and the pocket starts 0.4 mm wider.
+
+The floor had two flared tabs, 6 mm tall, that go up into pockets under the other half. It only goes together one way: the half with the pockets drops straight down over the tabs. It can't slide in from the side, so the steps have to say that.
+
+### Post, peg or mat that gets glued into a hole
+
+The glue does the holding, but a part still has to stand up straight while it dries.
+
+| | Gap on each side | Result |
+|---|---|---|
+| Square rack feet, 7.6 mm in an 8.4 mm hole | 0.4 mm | Way too loose, and the rack leaned forward. The floor had been cut and hammered, so some of that is likely the floor |
+| Square rack feet, 7.8, 8.0, 8.1 and 8.2 mm in the same hole | 0.3, 0.2, 0.15 and 0.1 mm | Not printed yet. All four are on one small test piece |
+| Flat mat that drops into a floor | 0.4 mm | Not printed yet |
+| Round pegs, 4 to 8 mm across | 0.3 to 0.35 mm | Not printed yet |
+
+Don't put a hole across the join between two halves. If the halves don't close all the way, the hole gets wider.
+
+Give the bottom edge of a flat mat a small step or bevel, because the first layer spreads.
+
+### Sign that slides down over two rails
+
+Not printed yet. The rails are wider at the front, so the sign can't pull off forward.
+
+| | Gap on each side |
+|---|---|
+| Frame over the rails | 0.35 mm. The first try was 0.2, and I loosened it before printing |
+| Letter piece inside the frame | 0.35 mm around the block, 0.4 mm around each letter |
+| Letter piece over the rails | 0.5 mm, so it can sit a little off center and still clear them |
+
+### Hand that clicks onto a bar
+
+Two springy fingers go around a 10 mm bar that has a flat side. The flat side sits against the palm. Turned the other way, the bar sits too far out and the fingers can't get around it.
+
+| | First try, too loose, no click | Now, not printed yet |
+|---|---|---|
+| Room around the bar, on each side | 0.2 mm | 0.05 mm tighter than the bar, so the fingers press on it |
+| How far each fingertip reaches past the widest part | 0.15 mm | 0.55 mm. The test piece also has 0.4 and 0.7 |
+| Fingers | 1.8 mm thick | 1.4 mm thick |
+| Slit beside each finger | 3.4 mm deep | 5 mm deep |
+
+On paper the plastic stretches about 1.4% at the middle size, 1.1% at the lightest and 1.7% at the strongest. About 1.5% is the limit for clicking it in again and again, so pick the lightest one that holds.
 
 ### Weight plate that slides on a bar
 
-Not printed yet. These are my starting numbers from the [mini barbell](../toys/mini-barbell-weight-plates/). The other gym toys will use the same plates, so they need the same numbers.
+Not printed yet. These are my starting numbers from the [mini barbell](../toys/mini-barbell-weight-plates/). The squat rack, push sled and gorilla use the same bar and plates, so they need the same numbers.
 
 | | Size |
 |---|---|
@@ -141,20 +188,87 @@ Not printed yet. It's a split ring with five small pads, so only the pads touch 
 
 On paper it takes about 17 to 22 N to push on and 4 to 8 N to pull off. If the printer runs tight, the ring could stretch far enough to crack after a few uses, so the test piece comes first.
 
-### Springy tail that flicks
+### Lid that twists and locks
 
-Not printed yet. These are my starting numbers from the [jumping cat](../toys/jumping-cat/). You press the end of the tail down to the table and let your finger slip off.
+Not printed yet. It's on the [kettlebell box](../toys/kettlebell-treasure-box/), because you pick that one up by its lid. Two tabs on the box's ring slide under two tabs in the lid.
 
 | | Size |
 |---|---|
-| Tail | 1.2 mm thick, about 22 mm long, 6.6 mm wide at the body and 5 mm at its narrowest |
-| Tip | 2 mm thick and 7 mm wide. The extra weight helps it jump |
-| How far the tip can go down | 3.4 mm, then the table stops it |
-| Gap beside the tail | 1.2 mm, with round ends so it doesn't crack there |
-| Body | 1.2 mm thick, with a 1 mm rib under each side so the tail does the bending |
-| Back feet | Touch the table 0.7 mm past the tip of the tail, or a push tips the toy over |
+| Ring on the box | 47 mm across, 2 mm thick, 7.2 mm tall |
+| Tabs | 2, each sticks out 2.5 mm, sloped 45 degrees underneath so they need no supports |
+| Room around the ring and tabs | 0.4 mm on each side. The test rings also have 0.5 and 0.3 |
+| Turn from open to locked | 72 degrees |
+| Bump that stops it turning back | 0.9 mm. The lid rises about 1.2 mm when it's picked up, and the tabs settle behind it |
 
-On paper it takes about 3 N to press, bends the plastic about 1.3% and jumps about 3 cm. Print it flat, so the layers run along the tail. If it cracks, make the tail longer before you make it thicker.
+It has one wide hole and no ridges, so it fits the same at every turn.
+
+### Drawer with a springy click
+
+Not printed yet. It's on the [plyo box](../toys/plyo-box-with-secret-drawer/).
+
+| | Size |
+|---|---|
+| Sliding room | 0.35 mm on each side, from the sliding lid. The test also has 0.45 and 0.25 |
+| Click bump | 0.65 mm tall, on a springy tab on each side |
+| Tab | 1.8 mm thick, 8.8 mm wide, about 20 mm long |
+
+On paper it takes about 5 N to push out, and the tab stretches 0.6% at most. Keep a solid rail over the tabs, or the end of the drawer pulls off.
+
+### Tongue with springy ends
+
+Not printed yet. The [squat rack](../toys/mini-squat-rack-pull-up-bar/) and the [push sled](../toys/mini-gym-push-sled/) both use it, with the same test piece. If this number changes, change both.
+
+| | Size |
+|---|---|
+| Tongue | 10 mm thick, goes 8 mm deep |
+| Slot | 0.25 mm of room at each end, 0.2 mm front and back |
+| Bump at each end | 0.42 mm, so it presses in about 0.17 mm |
+| Springy ends | 2.4 mm thick, behind a 1.5 mm slit that is 16.5 mm tall |
+| Slots on the test | 0.12 mm looser and 0.12 mm tighter on each side |
+
+On paper it takes about 13 N to push in and stretches 0.5%, or 0.7% if the printer runs tight. That's 2 to 3 times what the push needs. If the printer runs loose, it only holds lightly.
+
+### Seat that slides on a rail, and a T that drops in
+
+Not printed yet. Both are on the [rowing machine](../toys/otter-rowing-machine/), with 0.35 mm on each side from the sliding lid. The test has 0.45 and 0.25 too. The T has no click. A small ramp carries the rail when you lift the front half.
+
+### Strings that something climbs
+
+Not printed yet. It's on the [sloth](../toys/rope-climbing-sloth/).
+
+| | Size |
+|---|---|
+| Hole in each hand | 3.4 mm, 17 mm long, leaning in 42 degrees toward the top |
+| Hole a double knot can't pull through | 3 mm |
+| String | Fuzzy cotton, about 2 mm thick, 10 inches and no longer |
+
+The lean is what makes it climb. Straight holes just slip, and so does smooth string.
+
+### Springy tail that flicks
+
+These are from the [jumping cat](../toys/jumping-cat/). You press the end of the tail down to the table and let your finger slip off.
+
+| | First try, broke coming off the printer | Now, not printed yet |
+|---|---|---|
+| Body | 1.2 mm thick, with a 1 mm rib under each side | 2.4 mm thick, no ribs |
+| Tail | 1.2 mm thick, about 19 mm from the body to where you press | 2 mm thick, about 30 mm |
+| Tail width | 6.6 mm at the body, 5 mm at its narrowest | 10.8 mm at the body, 6 mm at its narrowest |
+| Tip | 2 mm thick and 7 mm wide | 4.4 mm thick and 9.2 mm wide. The extra weight helps it jump |
+| How far the tip can go down | 3.4 mm | 3.6 mm, then the table stops it |
+| Gap beside the tail | 1.2 mm | 1.6 mm, with round ends so it doesn't crack there |
+| Legs | 4.4 mm across | 5.4 mm, and wider at the body |
+| Back feet | 0.7 mm past the tip of the tail | The same. Any less and a push tips the toy over |
+
+On paper, with the same math for both:
+
+| | First try | Now |
+|---|---|---|
+| Push to press the tail down | 3.3 N | 6.6 N |
+| Push that would break the tail | About 4 N | About 12 N |
+| How much the plastic bends | 1.45% | 1.0% |
+| Jump | About 5 cm | About 3 cm |
+
+The first tail had almost nothing to spare. **Aim for a tail that breaks at about twice the push it needs, or more.** Print it flat, so the layers run along the tail. A thicker tail bends less before it cracks, so if you make it thicker, make it longer too. Keep the legs inside the body's outline, or they block the tail.
 
 ### Bars that snap off
 
@@ -183,13 +297,17 @@ A good fit goes on with a firm thumb push, sits flat all the way around and come
 These are toys for kids, so check this on every design. It isn't a safety test, and nothing here has had one.
 
 - **Nothing thin and sharp where fingers go.** The shark's first teeth were 1.4 to 1.9 mm thick and lined the opening. I worked out that a thumb could snap one off. Now they're at least 3 mm thick, 2 mm tall or less, and rounded.
-- **Thicken anything that sticks out.** Horns, ears, fins, wings and gills should be thick at the base with blunt ends. The baby dragon's wings went from 4.2 to 5.6 mm.
+- **Thicken anything that sticks out.** Horns, ears, fins, wings and gills should be thick at the base with blunt ends. The baby dragon's wings went from 4.2 to 5.6 mm. The winged cat's went from 5 to 6.8 mm, with ribs about 8 mm thick, and it isn't printed yet.
 - **Remember that layers split.** A tall thin piece breaks across its layers, so it's weakest when it's pushed sideways.
 - **Assume small parts.** Anything that fits through a toilet paper tube is a choking hazard. Every listing says "Not for children under 3".
 - **Think about how a kid will use it.** The false floor pops up when it's pushed, so the steps say to use the eraser end and keep your face clear.
 - **Charms are for hanging up,** not for wearing on a cord around a neck.
 - **Don't suggest filling a box** with button batteries, small magnets or loose candy mixed with plastic gems.
 - **Tug every piece that sticks out** on the finished print.
+- **Pull harder on paper than a kid would.** The US test for toys for ages 3 to 8 pulls with 15 pounds (67 N). I check arms, posts and fingers at that, at a strong setting and a light one.
+- **Look for anything a kid could fall on.** No bare poles or tall posts. Join two poles into one rounded handle, and keep posts short and round on top.
+- **Strings are 10 inches or shorter, with no loops.** Don't leave a hole that asks for a string.
+- **Poke it on paper.** A toy that stands up should stay up with a light poke from the front, the back and the side.
 
 ## Before a file goes in
 
@@ -206,9 +324,25 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 25, 2026 | Half pipe | The puzzle edge fits, but it's loose | I borrowed 0.35 mm on each side from the sliding lid, and a lid is supposed to slide | Somewhere between 0.2 and 0.35 for a puzzle edge. A gap that slides well is too big for a joint that should stay put |
+| Dec 25, 2026 | Cat with wings and horns | It tipped over backward with a tiny poke. Caught before printing | Not enough of the cat touched the table behind it | The tail wraps farther back and sits flat, like a kickstand. Check a poke from every side |
+| Dec 25, 2026 | Cat with wings and horns | The wings had little strength to spare if the cat was dropped. Caught before printing | They were 5 mm thick, and the layers run across them | About 2 mm thicker from front to back, which takes off about a quarter of the strain on paper and hardly shows from the front |
+| Dec 25, 2026 | Hand that holds a bar | The bar was loose, with no click, and the fingers didn't look curved | Likely the catch, only 0.15 mm on each side with 0.2 mm of room around the bar. The bar also looked turned the wrong way in the photo | Make the catch bigger than the wiggle. Curl the fingers past the middle of the bar, and say which way the bar goes |
+| Dec 25, 2026 | Rack that stands in the display floor | The feet were way too loose in their holes | Likely two things. I went from 0.2 to 0.4 mm on each side because the floor tabs had stuck, and a puzzle tab isn't the same kind of joint. One hole also sits across the join, and the halves don't close all the way | Change one kind of joint at a time and print the test piece first. Keep holes away from a join |
+| Dec 25, 2026 | Display floor in two halves | The halves wouldn't go together, after two long prints | Likely the gap, only 0.2 mm on each side. The print list also didn't say that one half drops down over the other | Print a small tab and pocket before a big flat part. Put how it goes together on the print list |
+| Dec 24, 2026 | Push sled | Two tall poles stood right under where a kid's face would be. Caught before printing | I copied the real sled | Join them into one rounded handle. It's about 4 times stronger too |
+| Dec 24, 2026 | Squat rack | The arms and posts could have snapped if someone leaned on them. Caught before printing | It prints on its back, so the layers run across the arms, and holes through the posts made them weak | Shorter, deeper arms, thicker posts, and dimples in place of holes |
+| Dec 24, 2026 | Push sled, squat rack | The first springy feet were far too stiff, and the next ones would have cracked. Caught before printing | One had nothing that could bend, and the other had two thin prongs | One wide tongue with a slit behind each end |
+| Dec 24, 2026 | Kettlebell box | Picking it up by the handle would likely have dropped the bottom. Caught before printing | The lid only pushed on, and the handle is part of the lid | If the lid is the handle, it has to lock |
+| Dec 24, 2026 | Kettlebell box | The handle was too thin. Caught before printing | 10 mm wasn't enough at a light setting | 13 mm, with thick rounded legs |
+| Dec 24, 2026 | Plyo box | The drawer's end could have pulled right off. Caught before printing | The slots for the springy tabs cut through its top edge | A solid rail over the tabs |
+| Dec 24, 2026 | Rowing machine | A click between the two halves would have taken a huge push. Caught before printing | Nothing in the joint could bend | No click. It drops in, and a ramp carries it |
+| Dec 24, 2026 | Gorilla | The fingers were too easy to break. Caught before printing | Sharp inside corners, and 6 mm at the root | Round corners and about 8 mm |
+| Dec 24, 2026 | Sloth | It slid down when it should have climbed. Caught before printing | The string holes went straight through the hands | Lean the holes in toward the top |
+| Dec 24, 2026 | Jumping cat | It broke just coming off the printer | Likely too thin. The body and tail were 1.2 mm, only 6 layers, and I'd thinned them to save time | Work out what breaks it before making a part thinner. The body is 2.4 mm now |
 | Dec 24, 2026 | Sleeping cat | The lid was much too tight and wouldn't go all the way on | Likely the ridges. The lid is round, so the ridges on the ring and in the lid only miss each other at some turns. The shark is an oval, so it never had this problem | Smooth ring on round boxes, with ridges only in the lid. Check the fit at every turn, not just one |
 | Dec 24, 2026 | Jumping cat | The tail stuck out past the back feet, so pushing on it would have tipped the cat over. Caught before printing | A push behind the last foot lifts the front | Back feet reach past the spot you push |
-| Dec 24, 2026 | Jumping cat | The first drawing was about 16 minutes on paper, and I wanted 9 or less. Caught before printing | A 1.8 mm body and four chunky feet | Thin the body to 1.2 mm and add ribs. On a small flat toy the solid layers take most of the time |
+| Dec 24, 2026 | Jumping cat | The first drawing was about 16 minutes on paper, and I wanted 9 or less. Caught before printing | A 1.8 mm body and four chunky feet | I thinned the body to 1.2 mm and added ribs, and that was a mistake. It broke, see above. A longer print beats a broken one |
 | Dec 24, 2026 | Reindeer bowl and plate | The plate filled the bed lying flat, so the bowl wouldn't fit with it. Caught before printing | One bed is only 70 x 80 mm | Stand a flat piece on a wide, straight edge behind the other one. Not printed yet, so watch that it stays put |
 | Dec 24, 2026 | Reindeer bowl and plate | The bowl's antlers could have snapped into small pieces. Caught before printing | 7 to 8 mm thick with 20 mm of antler above, pushed across the layers | About 10 mm at the bottom of an antler |
 | Dec 24, 2026 | Mini barbell | Star clips stretched too far to last. Caught before printing | The ring was too stiff, and it touched the bar all the way around | Thin ring with small pads, so it bends gently |

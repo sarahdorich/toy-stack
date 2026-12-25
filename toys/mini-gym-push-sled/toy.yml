@@ -1,0 +1,29 @@
+name: Mini Gym Push Sled
+printed: false
+paid: true
+angle: -52
+tilt: 28
+alt: Teal weight sled with a tall yellow handle that says PUSH and three weight plates stacked on it
+
+# what goes on the Toybox listing
+description: >-
+  Load it up and push! A mini gym sled with turned-up skis, a big rounded handle and a post for weight plates. Slide it across the floor and race a friend. It uses the plates from my Mini Barbell & Weight Plates, so print those too.
+tags: [sled, push, gym, weights, workout, fitness, exercise, race]
+special_instructions: >-
+  WARNING: CHOKING HAZARD, small parts. Not for children under 3. That includes the test pieces and the weight plates. You also need the plates from my Mini Barbell & Weight Plates. Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. Use the strongest setting your app has, because of the post that holds the plates. Print the fit test first. Push the little tongue into each slot. One dot is the loosest and three dots is the tightest, and the real sled matches two dots. It should go in with a thumb push and pull out by hand. It's the same test as my Mini Squat Rack & Pull-Up Bar, so you only need to print it once. Then print the sled and the handle. Push the handle into the slot at the back until it's flat, with PUSH facing back. Tug on the plate post before anyone plays. Drop on up to three plates, biggest first. Pick it up after playing so nobody steps on it. Throw it away if a piece cracks.
+original_source: My own design, https://www.shredstack.net
+license: All Rights Reserved
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/sled.stl, color: "#17a2b4", angle: 35}
+  - {file: parts/push-handle.stl, color: "#ffc233", angle: 20}
+  - {file: fit-test/tongue-test.stl, color: "#17a2b4", plate: true, angle: 35}
+
+finished:
+  - {file: parts/sled.stl, color: "#17a2b4", rotate: [0, 0, -90]}
+  - {file: parts/push-handle.stl, color: "#ffc233", at: [-23.25, 0, 36], rotate: [90, 0, -90]}
+  - {file: ../mini-barbell-weight-plates/parts/big-plate.stl, color: "#e23b3b", at: [-0.5, 0, 5]}
+  - {file: ../mini-barbell-weight-plates/parts/middle-plate.stl, color: "#2f6fe0", at: [-0.5, 0, 10]}
+  - {file: ../mini-barbell-weight-plates/parts/small-plate.stl, color: "#f2b32c", at: [-0.5, 0, 14.5]}

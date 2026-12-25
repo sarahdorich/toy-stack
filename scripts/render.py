@@ -34,6 +34,15 @@ GROUP = {
     "finger-skateboard-half-pipe-ramp": (170, -85),
     "mini-barbell-weight-plates": (-170, -85),
     "jumping-cat": (-98, -88),
+    "rope-climbing-sloth": (-300, 125),
+    "workout-dice-exercise-game": (316, -85),
+    "mini-squat-rack-pull-up-bar": (-265, -285),
+    "weightlifting-gorilla-balance-game": (-175, -285),
+    "mini-gym-push-sled": (-80, -285),
+    "kettlebell-treasure-box": (5, -285),
+    "plyo-box-with-secret-drawer": (95, -285),
+    "otter-rowing-machine": (222, -285),
+    "toy-figurines/cat-with-wings-and-horns": (310, 10),
 }
 
 

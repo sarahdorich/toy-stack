@@ -55,6 +55,8 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
       render.py       makes the pictures
       check.py        checks everything before it goes in
 
+Figurines go one folder deeper, in `toys/toy-figurines/<toy>/`, with the same files inside. The website reads `toys/<toy>/`, so use the longer path there too.
+
 The house kit is bigger, so it has `test-clips/`, `clips/`, `walls/`, `roof/` and `floor/` instead of `parts/`, each with a short README. Its `assembled/` folder is only used for the finished picture.
 
 ## toy.yml
@@ -72,7 +74,7 @@ The house kit is bigger, so it has `test-clips/`, `clips/`, `walls/`, `roof/` an
 | `toybox_pending_url` | Optional. My link to check on a toy I've submitted to Toybox. Blank before I submit it and after it's live |
 | `toybox_url` | Optional. The store link. Add it once the toy is live |
 | `parts` | Every printable file, with its color. `plate: true` means several pieces in one file |
-| `finished` | What's in the finished picture and where each piece sits, in mm |
+| `finished` | What's in the finished picture and where each piece sits, in mm. It can borrow a part from another toy, like the squat rack does with the mini barbell |
 
 This is where a toy's status lives. The main README repeats it for people reading on GitHub.
 
