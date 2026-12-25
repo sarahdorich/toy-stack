@@ -1,6 +1,6 @@
 name: Mini Barbell & Weight Plates
 printed: false
-paid: true
+paid: false
 angle: 35
 alt: Gray barbell with red and blue weight plates and green star clips, with two yellow plates in front
 
@@ -11,7 +11,7 @@ tags: [barbell, weights, gym, workout, fitness, weightlifting, exercise, sports]
 special_instructions: >-
   WARNING: CHOKING HAZARD, small parts. Not for children under 3. That includes the plates, clips and test pieces. Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. If your app has a strength or fill setting, use a strong one for the bar and clips. Print the fit test first. A grown-up slides the three rings and three clips onto the test bar end. The plates and clips match the ones with two dots. The ring should slide on without pushing, and the clip should push on with a thumb and pull off by hand. Then print the bar, lying flat the way it loads, and the plates and clips. Slide the big plates on first, then the middle ones, then push on a star clip by two of its points. Each end holds two plates and a clip, or all three plates with no clip. Throw away any piece that cracks.
 original_source: My own design, https://www.shredstack.net
-license: All Rights Reserved
+license: CC BY-NC 4.0
 toybox_pending_url:
 toybox_url:
 

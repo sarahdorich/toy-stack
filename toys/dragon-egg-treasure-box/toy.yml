@@ -1,6 +1,6 @@
 name: Dragon Egg Treasure Box
 printed: false
-paid: true
+paid: false
 angle: 35
 alt: Teal dragon egg, open, with a purple baby dragon inside
 
@@ -11,7 +11,7 @@ tags: [dragon, egg, baby, treasure, box, fantasy, surprise]
 special_instructions: >-
   Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. Print the egg bottom first, then the top, then the baby dragon. Stand the dragon in the bottom half and push the top straight down. Pull it straight up to open. Not for children under 3, small parts.
 original_source: My own design, https://www.shredstack.net
-license: All Rights Reserved
+license: CC BY-NC 4.0
 toybox_pending_url:
 toybox_url:
 

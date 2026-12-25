@@ -19,7 +19,8 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
 |---|---|
 | The repo lives at `sarahdorich/toy-stack`, my personal account | It's a personal project, and a personal GitHub plan costs less than an org one |
 | It stays private until I say it's ready, then goes public | Git history is permanent, so I want to look it over first |
-| Shark, axolotl and mushroom house are shared. The other toys have pictures and a README, but no STLs in git | A shared file can't be taken back. A held one can be shared any time |
+| Every toy is shared, STLs and all, even the ones I'm still testing | I decided to open source all my designs for now. A README says so when a toy isn't fully printed yet |
+| I can still hold a new toy with `paid: true` | A shared file can't be taken back. A held one can be shared any time |
 | Designs I share are CC BY-NC 4.0 and scripts are MIT | Print, share and remix with credit, but don't sell |
 | A toy I'm holding is All Rights Reserved | I can open it up later, but I can't take a Creative Commons license back |
 | This repo is the source of truth for the designs. I upload to Toybox from `toys/` | One place to look, so I never print an old version |
@@ -84,9 +85,9 @@ This is where a toy's status lives. The main README repeats it for people readin
 
 CI doesn't render. It's slow, and I want to look at each picture anyway.
 
-## Where the held STLs are
+## Where held STLs go
 
-Git ignores the STLs for held toys, so they aren't in this repo's history and a fresh clone won't have them. They're in `toys/` on my computer, and `git clean -x` or `-X` would delete them all.
+Nothing is held right now. If I hold a toy, git ignores its STLs, so they won't be in this repo's history or in a fresh clone. They'd only be in `toys/` on my computer, and `git clean -x` or `-X` would delete them.
 
 The backup is a separate private repo that never goes public. Its `backup.sh` copies the held STLs over and pushes them, and its README says how to get them back. My editable design sources and print notes live there too. It doesn't run by itself, so run it after adding or changing a held toy.
 

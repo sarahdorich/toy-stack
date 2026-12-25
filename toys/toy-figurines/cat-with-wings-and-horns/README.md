@@ -6,13 +6,15 @@
 
 A kitty with bat wings and curly ram horns, like a cat mixed with a baby dragon! It sits up all by itself, and it's just the right size to swoop around the room.
 
-**In progress.** I haven't printed this one yet, and I'm not sharing the files yet.
+**In progress.** I haven't printed this one yet, so the files might still change.
 
 ## Parts
 
+Click a file name to download it.
+
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="parts/cat.jpg" width="160" alt="Purple cat sitting up with bat wings and curly horns"> | `cat.stl` | 1 | 64 x 51 x 63 mm |
+| <img src="parts/cat.jpg" width="160" alt="Purple cat sitting up with bat wings and curly horns"> | [cat.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/toy-figurines/cat-with-wings-and-horns/parts/cat.stl) | 1 | 64 x 51 x 63 mm |
 
 It's all one piece, so there's nothing to put together.
 
@@ -43,4 +45,4 @@ I still need to print it and see how the wings hold up when it gets dropped.
 
 Not for children under 3. If a wing, ear or horn breaks off, it's a choking hazard and the broken edge could be sharp, so throw the cat away. Keep it out of hot cars and the dishwasher, because the plastic gets soft. This is a home design and hasn't been safety tested. Check each print for loose or sharp bits before a kid gets it.
 
-Not affiliated with Toybox. Pictures and text are shared under [CC BY-NC 4.0](../../../LICENSE).
+Not affiliated with Toybox. Shared under [CC BY-NC 4.0](../../../LICENSE).

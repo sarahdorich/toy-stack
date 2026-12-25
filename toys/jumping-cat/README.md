@@ -8,13 +8,15 @@
 
 A mini cat with a springy tail. Press the tail, let your finger slip off, and watch the kitty jump! Make a few and see whose jumps the farthest.
 
-**In progress.** My first one broke coming off the printer. This is a new, much sturdier cat that I haven't printed yet, and I'm not sharing the files yet.
+**In progress.** My first one broke coming off the printer. This is a new, much sturdier cat that I haven't printed yet, so the files might still change.
 
 ## Parts
 
+Click a file name to download it.
+
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="parts/jumping-cat.jpg" width="160" alt="Cat lying face down with its four legs in the air"> | `jumping-cat.stl` | 1 | 31 x 57 x 8 mm |
+| <img src="parts/jumping-cat.jpg" width="160" alt="Cat lying face down with its four legs in the air"> | [jumping-cat.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/jumping-cat/parts/jumping-cat.stl) | 1 | 31 x 57 x 8 mm |
 
 It's all one piece, so there's nothing to put together.
 
@@ -52,4 +54,4 @@ I still need to print it, see how high it jumps, and find out if the tail holds 
 
 Not for children under 3. The whole toy is small enough to be a choking hazard. It isn't a pet toy either. Keep it away from faces and eyes when it jumps. Only bend the tail by pressing it down to the table, and throw the cat away if the tail cracks, because a broken end could be sharp. This is a home design and hasn't been safety tested. Check each print for loose or sharp bits before a kid gets it.
 
-Not affiliated with Toybox. Pictures and text are shared under [CC BY-NC 4.0](../../LICENSE).
+Not affiliated with Toybox. Shared under [CC BY-NC 4.0](../../LICENSE).

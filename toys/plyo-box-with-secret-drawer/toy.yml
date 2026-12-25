@@ -1,6 +1,6 @@
 name: Plyo Box with Secret Drawer
 printed: false
-paid: true
+paid: false
 angle: 35
 tilt: 28
 alt: Tan jump box with 20 and 24 on its sides and a hidden drawer sliding out of one end
@@ -12,7 +12,7 @@ tags: [plyo, box, secret, drawer, puzzle, treasure, gym, workout]
 special_instructions: >-
   WARNING: CHOKING HAZARD. The test pieces and the things you put inside can be small parts. Not for children under 3. Print each part at 100% size, in the direction it loads, with Support set to None. Print the box and the drawer in the same color, or the secret shows. Print the click test first. It has a sleeve and three sliders. One dot is the loosest and three dots is the tightest, and the real drawer matches two dots. It should slide easily, click, and push out with one finger. Then print the box, which stands on its end, and the drawer. Put the drawer in with its number the right way up and push until it clicks. To open it, poke a finger through the real hand hole on the other end. It's a toy, so don't stand on it.
 original_source: My own design, https://www.shredstack.net
-license: All Rights Reserved
+license: CC BY-NC 4.0
 toybox_pending_url:
 toybox_url:
 

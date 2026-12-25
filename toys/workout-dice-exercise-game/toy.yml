@@ -1,6 +1,6 @@
 name: Workout Dice Exercise Game
 printed: false
-paid: true
+paid: false
 angle: 12
 tilt: 34
 alt: Green die with a picture and the word for each exercise, next to a pink die with a number on each side
@@ -12,7 +12,7 @@ tags: [dice, workout, exercise, game, fitness, gym, burpee, family]
 special_instructions: >-
   Print each die at 100% size, in the direction it loads, with Support set to None. Use one color per print, and the same fill for the whole die so it rolls evenly. Rub off any rough edge around the bottom so it doesn't lean. You can color in the pictures and numbers with a paint marker. To play, clear some space and roll both dice. Pick up both dice before anyone starts moving, so nobody steps on one. Do that many of that exercise, then the next person rolls. Roll them, don't throw them. Not for children under 3.
 original_source: My own design, https://www.shredstack.net
-license: All Rights Reserved
+license: CC BY-NC 4.0
 toybox_pending_url:
 toybox_url:
 

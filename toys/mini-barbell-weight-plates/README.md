@@ -8,17 +8,19 @@
 
 A mini barbell with weight plates you can swap! Slide on the big, middle and small plates, then pinch on the star clips to hold them.
 
-**In progress.** I haven't printed this one yet, and I'm not sharing the files yet.
+**In progress.** I haven't printed this one yet, so the files might still change.
 
 ## Parts
 
+Click a file name to download it.
+
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="parts/bar.jpg" width="160" alt="Bar"> | `bar.stl` | 1 | 13 x 74 x 9 mm |
-| <img src="parts/big-plate-2-pack.jpg" width="160" alt="Two big plates"> | `big-plate-2-pack.stl` | 1 | 34 x 71 x 5 mm |
-| <img src="parts/middle-plate-2-pack.jpg" width="160" alt="Two middle plates"> | `middle-plate-2-pack.stl` | 1 | 31 x 65 x 4.5 mm |
-| <img src="parts/small-plate-2-pack.jpg" width="160" alt="Two small plates"> | `small-plate-2-pack.stl` | 1 | 28 x 59 x 4 mm |
-| <img src="parts/star-clip-4-pack.jpg" width="160" alt="Four star clips"> | `star-clip-4-pack.stl` | 1 | 43 x 43 x 3.5 mm |
+| <img src="parts/bar.jpg" width="160" alt="Bar"> | [bar.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-barbell-weight-plates/parts/bar.stl) | 1 | 13 x 74 x 9 mm |
+| <img src="parts/big-plate-2-pack.jpg" width="160" alt="Two big plates"> | [big-plate-2-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-barbell-weight-plates/parts/big-plate-2-pack.stl) | 1 | 34 x 71 x 5 mm |
+| <img src="parts/middle-plate-2-pack.jpg" width="160" alt="Two middle plates"> | [middle-plate-2-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-barbell-weight-plates/parts/middle-plate-2-pack.stl) | 1 | 31 x 65 x 4.5 mm |
+| <img src="parts/small-plate-2-pack.jpg" width="160" alt="Two small plates"> | [small-plate-2-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-barbell-weight-plates/parts/small-plate-2-pack.stl) | 1 | 28 x 59 x 4 mm |
+| <img src="parts/star-clip-4-pack.jpg" width="160" alt="Four star clips"> | [star-clip-4-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-barbell-weight-plates/parts/star-clip-4-pack.stl) | 1 | 43 x 43 x 3.5 mm |
 
 The clip sheet has two to use and two spares.
 
@@ -28,16 +30,16 @@ These are the same plates and clip, if you want to try one before a whole sheet.
 
 | | File | Size |
 |---|---|---|
-| <img src="parts/big-plate.jpg" width="160" alt="Big plate"> | `big-plate.stl` | 34 x 34 x 5 mm |
-| <img src="parts/middle-plate.jpg" width="160" alt="Middle plate"> | `middle-plate.stl` | 31 x 31 x 4.5 mm |
-| <img src="parts/small-plate.jpg" width="160" alt="Small plate"> | `small-plate.stl` | 28 x 28 x 4 mm |
-| <img src="parts/star-clip.jpg" width="160" alt="Star clip"> | `star-clip.stl` | 19 x 20 x 3.5 mm |
+| <img src="parts/big-plate.jpg" width="160" alt="Big plate"> | [big-plate.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-barbell-weight-plates/parts/big-plate.stl) | 34 x 34 x 5 mm |
+| <img src="parts/middle-plate.jpg" width="160" alt="Middle plate"> | [middle-plate.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-barbell-weight-plates/parts/middle-plate.stl) | 31 x 31 x 4.5 mm |
+| <img src="parts/small-plate.jpg" width="160" alt="Small plate"> | [small-plate.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-barbell-weight-plates/parts/small-plate.stl) | 28 x 28 x 4 mm |
+| <img src="parts/star-clip.jpg" width="160" alt="Star clip"> | [star-clip.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-barbell-weight-plates/parts/star-clip.stl) | 19 x 20 x 3.5 mm |
 
 ### Fit test
 
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="fit-test/plate-and-clip-test.jpg" width="160" alt="The end of a bar, three rings and three clips, marked with dots"> | `plate-and-clip-test.stl` | 1 | 63 x 57 x 9 mm |
+| <img src="fit-test/plate-and-clip-test.jpg" width="160" alt="The end of a bar, three rings and three clips, marked with dots"> | [plate-and-clip-test.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-barbell-weight-plates/fit-test/plate-and-clip-test.stl) | 1 | 63 x 57 x 9 mm |
 
 It's the end of a bar, three rings and three clips. One dot is the loosest and three dots is the tightest. The real plates and clips match the ones with two dots.
 
@@ -75,4 +77,4 @@ I still need to check how the plates and clips fit.
 
 Not for children under 3. Small parts are a choking hazard, and that includes the plates, the clips and the test pieces. A grown-up should keep the test pieces and spare clips put away. It's a toy, so don't stand on the bar or try to bend it. A broken end could be sharp. Keep fingertips out of the plate holes. This is a home design and hasn't been safety tested. Check each print for loose or sharp bits, and throw it away if a piece cracks.
 
-Not affiliated with Toybox. Pictures and text are shared under [CC BY-NC 4.0](../../LICENSE).
+Not affiliated with Toybox. Shared under [CC BY-NC 4.0](../../LICENSE).

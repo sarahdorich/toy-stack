@@ -1,6 +1,6 @@
 name: Weightlifting Gorilla Balance Game
 printed: false
-paid: true
+paid: false
 angle: 20
 tilt: 20
 alt: Purple gorilla in a sweatband squatting and holding a barbell with red and yellow weight plates over its head
@@ -12,7 +12,7 @@ tags: [gorilla, balance, game, weightlifting, barbell, gym, strong, animal]
 special_instructions: >-
   WARNING: CHOKING HAZARD, small parts. Not for children under 3. That includes the weight plates. You also need the bar and plates from my Mini Barbell & Weight Plates, without the star clips. Print the gorilla at 100% size, in the direction it loads, standing up, with Support set to None. Use one color. Use a strong setting if your app has one, for the fingers. There is nothing to put together. Rest the bar in the middle, across both hands, with the same plates on both ends. Take turns taking one plate off or moving one to the other side. Whoever makes the bar fall loses. A small plate should stay up, and a big plate should tip it. Try the middle plate first, because it's close. Play on a table or a rug and keep faces back when it tips. Throw it away if a finger cracks.
 original_source: My own design, https://www.shredstack.net
-license: All Rights Reserved
+license: CC BY-NC 4.0
 toybox_pending_url:
 toybox_url:
 

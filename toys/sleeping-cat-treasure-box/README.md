@@ -6,14 +6,16 @@
 
 A cat curled up asleep on a basket. Lift the cat off and there's a treasure box underneath. Shhh, don't wake it!
 
-**In progress.** I haven't finished printing this one yet, and I'm not sharing the files yet.
+**In progress.** I haven't finished printing this one yet, so the files might still change.
 
 ## Parts
 
+Click a file name to download it.
+
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="parts/basket.jpg" width="160" alt="Basket"> | `basket.stl` | 1 | 56 x 56 x 25 mm |
-| <img src="parts/cat-lid.jpg" width="160" alt="Cat lid"> | `cat-lid.stl` | 1 | 56 x 56 x 32 mm |
+| <img src="parts/basket.jpg" width="160" alt="Basket"> | [basket.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/sleeping-cat-treasure-box/parts/basket.stl) | 1 | 56 x 56 x 25 mm |
+| <img src="parts/cat-lid.jpg" width="160" alt="Cat lid"> | [cat-lid.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/sleeping-cat-treasure-box/parts/cat-lid.stl) | 1 | 56 x 56 x 32 mm |
 
 ## How to print it
 
@@ -38,4 +40,4 @@ The new basket has a smooth ring, so the cat can face any way. The cat didn't ch
 
 Not for children under 3. Small parts are a choking hazard. This is a home design and hasn't been safety tested. Check each print for loose or sharp bits, and throw it away if a piece cracks.
 
-Not affiliated with Toybox. Pictures and text are shared under [CC BY-NC 4.0](../../LICENSE).
+Not affiliated with Toybox. Shared under [CC BY-NC 4.0](../../LICENSE).

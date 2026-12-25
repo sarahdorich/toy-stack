@@ -1,6 +1,6 @@
 name: Mini Gym Push Sled
 printed: false
-paid: true
+paid: false
 angle: -52
 tilt: 28
 alt: Teal weight sled with a tall yellow handle that says PUSH and three weight plates stacked on it
@@ -12,7 +12,7 @@ tags: [sled, push, gym, weights, workout, fitness, exercise, race]
 special_instructions: >-
   WARNING: CHOKING HAZARD, small parts. Not for children under 3. That includes the test pieces and the weight plates. You also need the plates from my Mini Barbell & Weight Plates. Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. Use the strongest setting your app has, because of the post that holds the plates. Print the fit test first. Push the little tongue into each slot. One dot is the loosest and three dots is the tightest, and the real sled matches two dots. It should go in with a thumb push and pull out by hand. It's the same test as my Mini Squat Rack & Pull-Up Bar, so you only need to print it once. Then print the sled and the handle. Push the handle into the slot at the back until it's flat, with PUSH facing back. Tug on the plate post before anyone plays. Drop on up to three plates, biggest first. Pick it up after playing so nobody steps on it. Throw it away if a piece cracks.
 original_source: My own design, https://www.shredstack.net
-license: All Rights Reserved
+license: CC BY-NC 4.0
 toybox_pending_url:
 toybox_url:
 

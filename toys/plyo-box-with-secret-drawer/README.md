@@ -8,20 +8,22 @@
 
 It looks like the wooden jump box at the gym, with 20, 24 and 30 on its sides. But there's a secret drawer inside! Both ends look the same, and only one hand hole is real. Poke a finger through it and the drawer pops out.
 
-**In progress.** I haven't printed this one yet, and I'm not sharing the files yet.
+**In progress.** I haven't printed this one yet, so the files might still change.
 
 ## Parts
 
+Click a file name to download it.
+
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="parts/box.jpg" width="160" alt="Plyo box standing on its end"> | `box.stl` | 1 | 40 x 48 x 60 mm |
-| <img src="parts/drawer.jpg" width="160" alt="Drawer with a springy tab on each side"> | `drawer.stl` | 1 | 56 x 34 x 40 mm |
+| <img src="parts/box.jpg" width="160" alt="Plyo box standing on its end"> | [box.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/plyo-box-with-secret-drawer/parts/box.stl) | 1 | 40 x 48 x 60 mm |
+| <img src="parts/drawer.jpg" width="160" alt="Drawer with a springy tab on each side"> | [drawer.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/plyo-box-with-secret-drawer/parts/drawer.stl) | 1 | 56 x 34 x 40 mm |
 
 ### Fit test
 
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="fit-test/drawer-click-test.jpg" width="160" alt="A short sleeve and three sliders marked with dots"> | `drawer-click-test.stl` | 1 | 42 x 48 x 37 mm |
+| <img src="fit-test/drawer-click-test.jpg" width="160" alt="A short sleeve and three sliders marked with dots"> | [drawer-click-test.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/plyo-box-with-secret-drawer/fit-test/drawer-click-test.stl) | 1 | 42 x 48 x 37 mm |
 
 It's a sleeve and three sliders. One dot is the loosest and three dots is the tightest. The real drawer matches two dots.
 
@@ -54,4 +56,4 @@ I still need to check how the drawer slides and clicks.
 
 Not for children under 3. The test pieces, and whatever goes inside, can be small parts and a choking hazard. Don't put button batteries, small magnets or loose candy mixed with plastic gems in it. It looks like something to jump on, but it's a toy, so don't stand on it. This is a home design and hasn't been safety tested. Check each print for loose or sharp bits, and throw it away if a piece cracks.
 
-Not affiliated with Toybox. Pictures and text are shared under [CC BY-NC 4.0](../../LICENSE).
+Not affiliated with Toybox. Shared under [CC BY-NC 4.0](../../LICENSE).

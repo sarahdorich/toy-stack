@@ -8,22 +8,24 @@
 
 A mini squat rack for your toy gym! Rest the barbell on the high hooks, or lower it to the arms for squats. There's a pull-up bar on top, and a post on the back to store two or three extra plates.
 
-**In progress.** I haven't printed this one yet, and I'm not sharing the files yet.
+**In progress.** I haven't printed this one yet, so the files might still change.
 
 ## Parts
+
+Click a file name to download it.
 
 You also need the bar and plates from the [Mini Barbell & Weight Plates](../mini-barbell-weight-plates/).
 
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="parts/base.jpg" width="160" alt="Dark blue base with a slot and a plate post"> | `base.stl` | 1 | 45 x 72 x 20 mm |
-| <img src="parts/frame.jpg" width="160" alt="Orange rack frame lying on its back"> | `frame.stl` | 1 | 63 x 75 x 31 mm |
+| <img src="parts/base.jpg" width="160" alt="Dark blue base with a slot and a plate post"> | [base.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-squat-rack-pull-up-bar/parts/base.stl) | 1 | 45 x 72 x 20 mm |
+| <img src="parts/frame.jpg" width="160" alt="Orange rack frame lying on its back"> | [frame.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-squat-rack-pull-up-bar/parts/frame.stl) | 1 | 63 x 75 x 31 mm |
 
 ### Fit test
 
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="fit-test/tongue-test.jpg" width="160" alt="A short tongue with springy ends and a block with three slots marked with dots"> | `tongue-test.stl` | 1 | 49 x 45 x 11 mm |
+| <img src="fit-test/tongue-test.jpg" width="160" alt="A short tongue with springy ends and a block with three slots marked with dots"> | [tongue-test.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-squat-rack-pull-up-bar/fit-test/tongue-test.stl) | 1 | 49 x 45 x 11 mm |
 
 It's a little tongue and a block with three slots. One dot is the loosest and three dots is the tightest. The real base matches two dots. The [push sled](../mini-gym-push-sled/) uses the same test, so you only need to print it once.
 
@@ -58,4 +60,4 @@ I still need to check how the frame fits the base.
 
 Not for children under 3. The test pieces and the plates are small parts and a choking hazard. It's for the toy barbell, so don't lean on it or hang things from it. Pick it up after playing so nobody steps on it. This is a home design and hasn't been safety tested. Check each print for loose or sharp bits, and throw it away if a piece cracks, because a broken arm could be sharp.
 
-Not affiliated with Toybox. Pictures and text are shared under [CC BY-NC 4.0](../../LICENSE).
+Not affiliated with Toybox. Shared under [CC BY-NC 4.0](../../LICENSE).

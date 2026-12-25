@@ -1,6 +1,6 @@
 name: Finger Skateboard & Half Pipe Ramp
 printed: false
-paid: true
+paid: false
 angle: -30
 tilt: 28
 alt: Teal finger skateboard with yellow wheels, sitting in an orange half pipe
@@ -12,7 +12,7 @@ tags: [skateboard, fingerboard, skatepark, ramp, halfpipe, finger, sports]
 special_instructions: >-
   Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print, and a brim if the app has one. Print two sets of wheels and the wheel clip test first. An axle should click into a clip with a firm thumb push, spin freely and pull out by hand. The regular deck matches the clip with two dots, the snugger deck matches one dot and the looser deck matches three. Print only the deck that matches the best clip. Then print the ramp half once, and the puzzle seam test with 2 and 3 dots. Press each side of the test straight down onto the ramp half. Pick the snuggest side that goes in with a firm thumb push and lifts out by hand, and print the second ramp half with that many dots. Fewer dots is snugger. If neither side is right, print the test with 1 and 4 dots. For the wheels, a grown-up holds the deck upside down and presses each axle straight into its clip. For the ramp, turn the second half to face the first and press its puzzle edge straight down. If the ramp slides, put a loop of tape under the flat middle. It's for fingers, so don't stand on it. Not for children under 3, small parts.
 original_source: My own design, https://www.shredstack.net
-license: All Rights Reserved
+license: CC BY-NC 4.0
 toybox_pending_url:
 toybox_url:
 

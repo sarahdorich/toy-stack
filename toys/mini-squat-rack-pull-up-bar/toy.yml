@@ -1,6 +1,6 @@
 name: Mini Squat Rack & Pull-Up Bar
 printed: false
-paid: true
+paid: false
 angle: 35
 tilt: 25
 alt: Orange squat rack on a dark blue base, holding a small barbell with blue weight plates, with red plates stored on the back
@@ -12,7 +12,7 @@ tags: [squat, rack, pullup, barbell, gym, weightlifting, workout, fitness]
 special_instructions: >-
   WARNING: CHOKING HAZARD, small parts. Not for children under 3. That includes the test pieces and the weight plates. You also need the bar and plates from my Mini Barbell & Weight Plates. Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. The frame prints lying on its back. Use the strongest setting your app has. It's a longer print, and that keeps it from snapping. Print the fit test first. Push the little tongue into each slot. One dot is the loosest and three dots is the tightest, and the real base matches two dots. It should go in with a thumb push and pull out by hand. It's the same test as my Mini Gym Push Sled, so you only need to print it once. Then print the base and the frame. Push the frame straight down into the base until it's flat, with the hooks facing the two front feet. Lift the bar over the front lips onto the hooks. It's for the toy barbell, so don't lean on it or hang things from it. Pick it up after playing so nobody steps on it. Throw it away if a piece cracks.
 original_source: My own design, https://www.shredstack.net
-license: All Rights Reserved
+license: CC BY-NC 4.0
 toybox_pending_url:
 toybox_url:
 

@@ -8,15 +8,17 @@
 
 How much can the gorilla lift? Rest the barbell in its hands and take turns moving the plates. Whoever makes it fall loses!
 
-**In progress.** I haven't printed this one yet, and I'm not sharing the files yet.
+**In progress.** I haven't printed this one yet, so the files might still change.
 
 ## Parts
+
+Click a file name to download it.
 
 You also need the bar and plates from the [Mini Barbell & Weight Plates](../mini-barbell-weight-plates/), without the star clips.
 
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="parts/gorilla.jpg" width="160" alt="Purple gorilla squatting with both hands up"> | `gorilla.stl` | 1 | 57 x 44 x 73 mm |
+| <img src="parts/gorilla.jpg" width="160" alt="Purple gorilla squatting with both hands up"> | [gorilla.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/weightlifting-gorilla-balance-game/parts/gorilla.stl) | 1 | 57 x 44 x 73 mm |
 
 It's all one piece, and the bar just rests in its hands, so there's no fit test.
 
@@ -48,4 +50,4 @@ I still need to print it and see which plates really tip the bar.
 
 Not for children under 3. Most of the plates are small parts and a choking hazard. Play on a table or a rug, and keep faces back when the bar falls. This is a home design and hasn't been safety tested. Check each print for loose or sharp bits, and throw it away if a piece cracks, because a broken finger could be sharp.
 
-Not affiliated with Toybox. Pictures and text are shared under [CC BY-NC 4.0](../../LICENSE).
+Not affiliated with Toybox. Shared under [CC BY-NC 4.0](../../LICENSE).

@@ -6,17 +6,19 @@
 
 A bowl and plate to leave out for Santa's reindeer on Christmas Eve! A smiling reindeer pops up on each one. The bowl holds reindeer food, and the plate holds a few baby carrots.
 
-**In progress.** I haven't printed this one yet, and I'm not sharing the files yet.
+**In progress.** I haven't printed this one yet, so the files might still change.
 
 ## Parts
+
+Click a file name to download it.
 
 The first file has both pieces, so they print at the same time. The other two are for printing one again.
 
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="parts/bowl-and-plate.jpg" width="160" alt="Bowl with the plate standing up behind it"> | `bowl-and-plate.stl` | 1 | 64 x 75 x 87 mm |
-| <img src="parts/bowl.jpg" width="160" alt="Bowl with a reindeer peeking over the back"> | `bowl.stl` | Spare | 60 x 59 x 86 mm |
-| <img src="parts/plate.jpg" width="160" alt="Plate standing up, with a reindeer head at the top"> | `plate.stl` | Spare | 64 x 16 x 87 mm |
+| <img src="parts/bowl-and-plate.jpg" width="160" alt="Bowl with the plate standing up behind it"> | [bowl-and-plate.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/reindeer-food-bowl-and-carrot-plate/parts/bowl-and-plate.stl) | 1 | 64 x 75 x 87 mm |
+| <img src="parts/bowl.jpg" width="160" alt="Bowl with a reindeer peeking over the back"> | [bowl.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/reindeer-food-bowl-and-carrot-plate/parts/bowl.stl) | Spare | 60 x 59 x 86 mm |
+| <img src="parts/plate.jpg" width="160" alt="Plate standing up, with a reindeer head at the top"> | [plate.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/reindeer-food-bowl-and-carrot-plate/parts/plate.stl) | Spare | 64 x 16 x 87 mm |
 
 The bowl holds about 85 ml, a bit over a third of a cup.
 
@@ -48,4 +50,4 @@ I still need to check that the plate stays put while it prints.
 
 Not for children under 3. A broken antler is a small part and a choking hazard. It isn't food safe, so don't eat from it, and don't eat the leftovers. This is a home design and hasn't been safety tested. Check each print for loose or sharp bits, and throw it away if a piece cracks.
 
-Not affiliated with Toybox. Pictures and text are shared under [CC BY-NC 4.0](../../LICENSE).
+Not affiliated with Toybox. Shared under [CC BY-NC 4.0](../../LICENSE).

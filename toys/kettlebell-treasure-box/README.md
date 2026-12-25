@@ -8,14 +8,16 @@
 
 A kettlebell that hides your treasure! Twist the top to unlock it and lift it off by the handle. One side says PR and the other side has a smiley face.
 
-**In progress.** I haven't printed this one yet, and I'm not sharing the files yet.
+**In progress.** I haven't printed this one yet, so the files might still change.
 
 ## Parts
 
+Click a file name to download it.
+
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="parts/box.jpg" width="160" alt="Teal round box with a twist lock ring"> | `box.stl` | 1 | 59 x 59 x 22 mm |
-| <img src="parts/handle-lid.jpg" width="160" alt="Coral kettlebell lid from the smiley face side"> | `handle-lid.stl` | 1 | 60 x 63 x 67 mm |
+| <img src="parts/box.jpg" width="160" alt="Teal round box with a twist lock ring"> | [box.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/kettlebell-treasure-box/parts/box.stl) | 1 | 59 x 59 x 22 mm |
+| <img src="parts/handle-lid.jpg" width="160" alt="Coral kettlebell lid from the smiley face side"> | [handle-lid.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/kettlebell-treasure-box/parts/handle-lid.stl) | 1 | 60 x 63 x 67 mm |
 
 ### Fit test
 
@@ -23,10 +25,10 @@ Print the bottom ring and the 2 dot lid ring. You only need the others if 2 dots
 
 | | File | Use it if | Size |
 |---|---|---|---|
-| <img src="fit-test/bottom-ring-test.jpg" width="160" alt="Bottom ring"> | `bottom-ring-test.stl` | Always | 59 x 59 x 14 mm |
-| <img src="fit-test/lid-ring-test-2-dots.jpg" width="160" alt="Lid ring with two dots"> | `lid-ring-test-2-dots.stl` | Always. It matches the real lid | 60 x 60 x 10 mm |
-| <img src="fit-test/lid-ring-test-1-dot.jpg" width="160" alt="Lid ring with one dot"> | `lid-ring-test-1-dot.stl` | 2 dots is too tight | 60 x 60 x 10 mm |
-| <img src="fit-test/lid-ring-test-3-dots.jpg" width="160" alt="Lid ring with three dots"> | `lid-ring-test-3-dots.stl` | 2 dots is too loose | 60 x 60 x 10 mm |
+| <img src="fit-test/bottom-ring-test.jpg" width="160" alt="Bottom ring"> | [bottom-ring-test.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/kettlebell-treasure-box/fit-test/bottom-ring-test.stl) | Always | 59 x 59 x 14 mm |
+| <img src="fit-test/lid-ring-test-2-dots.jpg" width="160" alt="Lid ring with two dots"> | [lid-ring-test-2-dots.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/kettlebell-treasure-box/fit-test/lid-ring-test-2-dots.stl) | Always. It matches the real lid | 60 x 60 x 10 mm |
+| <img src="fit-test/lid-ring-test-1-dot.jpg" width="160" alt="Lid ring with one dot"> | [lid-ring-test-1-dot.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/kettlebell-treasure-box/fit-test/lid-ring-test-1-dot.stl) | 2 dots is too tight | 60 x 60 x 10 mm |
+| <img src="fit-test/lid-ring-test-3-dots.jpg" width="160" alt="Lid ring with three dots"> | [lid-ring-test-3-dots.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/kettlebell-treasure-box/fit-test/lid-ring-test-3-dots.stl) | 2 dots is too loose | 60 x 60 x 10 mm |
 
 ## How to print it
 
@@ -58,4 +60,4 @@ I still need to check how the twist lock fits.
 
 Not for children under 3. Whatever goes inside can be a small part and a choking hazard. Don't put button batteries, small magnets or loose candy mixed with plastic gems in it. Don't swing it, throw it or stand on it. This is a home design and hasn't been safety tested. Check each print for loose or sharp bits, and throw it away if a piece cracks, because a broken handle could be sharp.
 
-Not affiliated with Toybox. Pictures and text are shared under [CC BY-NC 4.0](../../LICENSE).
+Not affiliated with Toybox. Shared under [CC BY-NC 4.0](../../LICENSE).

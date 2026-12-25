@@ -1,6 +1,6 @@
 name: Otter Rowing Machine
 printed: false
-paid: true
+paid: false
 angle: -28
 tilt: 22
 alt: Brown otter in a sweatband sitting on the orange seat of a blue rowing machine and holding the handle
@@ -12,7 +12,7 @@ tags: [otter, rowing, rower, gym, workout, fitness, exercise, animal]
 special_instructions: >-
   WARNING: CHOKING HAZARD, small parts. Not for children under 3. That includes the seat, the handle and the test pieces. Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. If your app has a strength or fill setting, use a strong one for the rail. Print the fit test first. The little seats slide on the short rail, and its T shaped end drops into the sockets. One dot is the loosest and three dots is the tightest, and the real parts match two dots. Then print the front, the rail, the seat and handle sheet, and the otter. Slide the seat onto the rail over the T end. Drop the T straight down into the slot on the front half. Sit the otter on the seat with its feet toward the wheel, and drop the handle into its paws with the flat side down. Pick it up by the front half. Don't stand on it, and throw away any piece that cracks.
 original_source: My own design, https://www.shredstack.net
-license: All Rights Reserved
+license: CC BY-NC 4.0
 toybox_pending_url:
 toybox_url:
 

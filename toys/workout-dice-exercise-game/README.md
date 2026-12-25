@@ -6,14 +6,16 @@
 
 Roll the dice and get moving! One die picks the exercise and the other picks how many. Each exercise has a picture and a word, so kids who aren't reading yet can play too.
 
-**In progress.** I haven't printed this one yet, and I'm not sharing the files yet.
+**In progress.** I haven't printed this one yet, so the files might still change.
 
 ## Parts
 
+Click a file name to download it.
+
 | | File | What's on it | Size |
 |---|---|---|---|
-| <img src="parts/moves-dice.jpg" width="160" alt="Green exercise die"> | `moves-dice.stl` | Jump, squat, push up, lunge, sit up, burpee | 36 x 36 x 36 mm |
-| <img src="parts/reps-dice.jpg" width="160" alt="Pink number die"> | `reps-dice.stl` | 3, 5, 8, 10, 12, 15 | 36 x 36 x 36 mm |
+| <img src="parts/moves-dice.jpg" width="160" alt="Green exercise die"> | [moves-dice.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/workout-dice-exercise-game/parts/moves-dice.stl) | Jump, squat, push up, lunge, sit up, burpee | 36 x 36 x 36 mm |
+| <img src="parts/reps-dice.jpg" width="160" alt="Pink number die"> | [reps-dice.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/workout-dice-exercise-game/parts/reps-dice.stl) | 3, 5, 8, 10, 12, 15 | 36 x 36 x 36 mm |
 
 Print one of each. Nothing fits together, so there's no fit test.
 
@@ -46,4 +48,4 @@ On paper, both dice balance within 0.05 mm of the middle. I still need to print 
 
 Not for children under 3. These are hard cubes, so roll them, don't throw them, and never leave them on the floor while people are jumping. This is a home design and hasn't been safety tested. Check each print for loose or sharp bits, and throw it away if a piece cracks.
 
-Not affiliated with Toybox. Pictures and text are shared under [CC BY-NC 4.0](../../LICENSE).
+Not affiliated with Toybox. Shared under [CC BY-NC 4.0](../../LICENSE).
