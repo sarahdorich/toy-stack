@@ -18,6 +18,7 @@ This is a living document. When a print fails, or a fit surprises me, add a row 
 
 - The Toybox bed is 70 x 80 x 90 mm. Design to 65 x 75 x 88 mm, because the app is fussy near the edges.
 - One color per print. If a toy needs two colors, it needs two parts.
+- Put small parts of the same color on one plate, as many of each as the toy needs, with the test piece too if it fits. Leave about 6 mm between them. Keep the single files for printing one again.
 - No supports. Keep slopes at 45 degrees or steeper, and keep flat ceilings to about 5 mm.
 - Each part is one solid, watertight piece, flat on the bed, saved in the direction it prints.
 - Save it as an STL. Use a 3MF only if one piece has more than one color, or parts have to stay in an exact position together. [STL or 3MF?](file-formats.md) has the reasons, and what to change before adding the first one.
@@ -403,6 +404,7 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 26, 2026 | Finger scooter | I had to start a new print for every wheel and axle | Each small part was its own file | One plate with all the small parts and the test piece. It isn't printed yet |
 | Dec 26, 2026 | Finger scooter | A pencil poked into an axle hole could have snapped the rail that holds the wheels. Caught before printing | The holes went all the way through, and the axle tips were right there to push on | Close the far end of an axle hole, and leave no gap a fingernail fits in |
 | Dec 25, 2026 | Finger scooter | The wheels didn't turn well, and it was almost as big as the half pipe | Likely the axles, 6 mm in a 14 mm wheel. The sides of the wheels likely rubbed too, with only 0.4 mm of room and a spread first layer. I also never checked its size next to the ramp | Thin axles, let only the middle of a wheel touch, and flare what starts on the bed. Print one wheel in a test piece first. Look at a new part next to what it goes with |
 | Dec 25, 2026 | Tree house | The branch that holds the swing could have snapped with a hard pull. Caught before printing | I'd only checked it at a strong setting, and the STL doesn't carry the setting | Check 67 N at 2 walls and 15% infill. Thin slots inside a part make the printer lay solid plastic there |
