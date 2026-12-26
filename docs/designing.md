@@ -114,6 +114,31 @@ Not printed yet. These are my starting numbers from the [finger skateboard](../t
 
 Solid legs worked out to over 200 N to push the axle in, far too stiff for a person. The slits bring it down to about 24 N on paper.
 
+### Axle that clicks all the way through
+
+Not printed yet. It's on the scooter that goes with the [half pipe](../toys/finger-skateboard-half-pipe-ramp/). The axle goes in from one side, through the wheel, and two springy tips click on the far side. It's meant to stay in for good, so check the test piece first.
+
+| | Regular | Looser | Snugger |
+|---|---|---|---|
+| Axle, in a 6.7 mm hole | 6 mm across | 5.8 mm | 6.1 mm |
+| Narrow end, in a 5.7 mm hole | 5.2 mm wide | 5.0 mm | 5.3 mm |
+| Springy tips | 6.6 mm across | 6.5 mm | 6.7 mm |
+
+The slit between the tips is 1.6 mm. On paper the regular one takes about 10 to 19 N to push in and bends the plastic about 1%. It prints lying on a flat side, so the layers run along it.
+
+### Stem that clicks into a socket
+
+Not printed yet. It's the same scooter's handlebar.
+
+| | Size |
+|---|---|
+| Stem | 13 x 8.6 mm |
+| Socket | 13.5 x 9 mm and 20 mm deep, so about 0.2 to 0.25 mm on each side |
+| Springy legs | 1.8 mm thick |
+| Catches | 0.65 mm on each side |
+
+On paper it takes about 20 to 35 N to push in and 40 to 70 N to pull out, and it bends the plastic about 1.2%, or 1.4% if the printer runs tight. That's close to the 1.5% limit.
+
 ### Puzzle edge that drops together
 
 | Gap on each side | Result |
@@ -348,6 +373,8 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 25, 2026 | Finger scooter | The neck could have snapped with a push sideways, and left a sharp stub. Caught before printing | It stood on a strip 8 mm wide between the wheels, and the layers run across it. I'd only checked a push from behind, at a strong setting | Check 67 N sideways, forward and back, at a light setting too. The neck is as wide as the deck now |
+| Dec 25, 2026 | Finger scooter | A push from the side could have knocked a wheel out. Caught before printing | Each wheel sat on two short pins between springy arms | Give each wheel an axle that goes all the way through solid sides |
 | Dec 25, 2026 | Half pipe | A snugger puzzle edge went together, but it still didn't hold | The hooks were only 3 mm thick and came out sunken or missing. They also only caught in one direction. I was fixing the gap when the shape was the problem | Check that a joint holds in every direction before changing its gap. Run the hook the whole width, with no little posts |
 | Dec 25, 2026 | Half pipe | The puzzle edge fits, but it's loose | I borrowed 0.35 mm on each side from the sliding lid, and a lid is supposed to slide | Somewhere between 0.2 and 0.35 for a puzzle edge. A gap that slides well is too big for a joint that should stay put |
 | Dec 25, 2026 | Cat with wings and horns | It tipped over backward with a tiny poke. Caught before printing | Not enough of the cat touched the table behind it | The tail wraps farther back and sits flat, like a kickstand. Check a poke from every side |
