@@ -49,7 +49,7 @@ Let it cool all the way. **Don't pull, cut or heat plastic that's near the wires
 
 ## What happened to mine
 
-**Dec 23, 2026. Not solved yet.**
+**Dec 23, 2026. Fixed on Dec 24.**
 
 - A shark jaw came out stringy, and its ring split off. The same file had printed perfectly the day before with the same Toybox filament.
 

@@ -1,0 +1,33 @@
+name: Otter Rowing Machine
+printed: false
+paid: false
+angle: -28
+tilt: 22
+alt: Brown otter in a sweatband sitting on the orange seat of a blue rowing machine and holding the handle
+
+# what goes on the Toybox listing
+description: >-
+  An otter on a rowing machine! The seat slides back and forth, and the otter holds the handle while it rows. The machine has a big wheel, foot plates and a screen that says GO. A fun desk toy for anyone who loves rowing, the gym or otters.
+tags: [otter, rowing, rower, gym, workout, fitness, exercise, animal]
+special_instructions: >-
+  WARNING: CHOKING HAZARD, small parts. Not for children under 3. That includes the seat, the handle and the test pieces. Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. If your app has a strength or fill setting, use a strong one for the rail. Print the fit test first. The little seats slide on the short rail, and its T shaped end drops into the sockets. One dot is the loosest and three dots is the tightest, and the real parts match two dots. Then print the front, the rail, the seat and handle sheet, and the otter. Slide the seat onto the rail over the T end. Drop the T straight down into the slot on the front half. Sit the otter on the seat with its feet toward the wheel, and drop the handle into its paws with the flat side down. Pick it up by the front half. Don't stand on it, and throw away any piece that cracks.
+original_source: My own design, https://www.shredstack.net
+license: CC BY-NC 4.0
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/front.stl, color: "#2b7fd9", angle: 125}
+  - {file: parts/rail.stl, color: "#c3c9d1", angle: 35}
+  - {file: parts/seat-and-handle.stl, color: "#ff7a45", plate: true, angle: 35}
+  - {file: parts/otter.stl, color: "#a8703f", angle: 35}
+  - {file: parts/seat.stl, color: "#ff7a45", angle: 35}
+  - {file: parts/handle.stl, color: "#ff7a45", angle: 35}
+  - {file: fit-test/rail-and-seat-test.stl, color: "#c3c9d1", plate: true, angle: 35}
+
+finished:
+  - {file: parts/front.stl, color: "#2b7fd9", at: [-2, 0, 0], rotate: [0, 0, -90]}
+  - {file: parts/rail.stl, color: "#c3c9d1", at: [57, 0, 0], rotate: [0, 0, -90]}
+  - {file: parts/seat.stl, color: "#ff7a45", at: [48.5, 0, 15]}
+  - {file: parts/otter.stl, color: "#a8703f", at: [46.22, -1.89, 32.4], rotate: [0, 0, -90]}
+  - {file: parts/handle.stl, color: "#ff7a45", at: [31.3, 0, 47.9]}

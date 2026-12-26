@@ -1,0 +1,29 @@
+name: Kettlebell Treasure Box
+printed: false
+paid: false
+angle: 6
+tilt: 20
+alt: Coral and teal kettlebell with a thick round handle and the letters PR between two stars
+
+# what goes on the Toybox listing
+description: >-
+  A kettlebell that hides your treasure! Twist the top to unlock it and lift it off by the handle. One side says PR and the other has a smiley face. Keep coins, trinkets or little gifts inside.
+tags: [kettlebell, treasure, box, gym, workout, fitness, container, gift]
+special_instructions: >-
+  WARNING: CHOKING HAZARD. The things you put inside can be small parts. Not for children under 3. Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. If your app has a strength or fill setting, use a strong one for the lid. Print the bottom ring test and the 2 dot lid ring first. They should drop together, twist until the dot mark is over the arrow, and twist back by hand. If 2 dots is too tight try 1 dot, and if it's too loose try 3 dots. The real lid matches 2 dots. Then print the box and the lid. To close it, put the lid on with the circle mark over an arrow and turn it clockwise until the dot mark is over the arrow. To open it, stand it on a table first, turn it back until the circle mark is over the arrow, and lift. Don't swing it or throw it. Throw it away if the handle cracks.
+original_source: My own design, https://www.shredstack.net
+license: CC BY-NC 4.0
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/box.stl, color: "#16a79d", angle: 25}
+  - {file: parts/handle-lid.stl, color: "#ff6b57", angle: 186}
+  - {file: fit-test/bottom-ring-test.stl, color: "#16a79d", angle: 25}
+  - {file: fit-test/lid-ring-test-1-dot.stl, color: "#ff6b57", angle: 25}
+  - {file: fit-test/lid-ring-test-2-dots.stl, color: "#ff6b57", angle: 25}
+  - {file: fit-test/lid-ring-test-3-dots.stl, color: "#ff6b57", angle: 25}
+
+finished:
+  - {file: parts/box.stl, color: "#16a79d"}
+  - {file: parts/handle-lid.stl, color: "#ff6b57", at: [0, 0, 15.21]}

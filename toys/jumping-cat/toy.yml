@@ -1,0 +1,23 @@
+name: Jumping Cat
+printed: false
+paid: false
+angle: 18
+tilt: 52
+alt: Small flat orange cat on four short legs, with a face, whiskers and a long tail down the middle
+
+# what goes on the Toybox listing
+description: >-
+  Press the tail, let your finger slip off, and watch the kitty jump! A mini cat with a springy tail that makes it pounce and flip. Make a few and see whose kitten jumps the farthest.
+tags: [cat, kitty, kitten, jumping, pounce, flick, game, mini]
+special_instructions: >-
+  WARNING: CHOKING HAZARD, small parts. Not for children under 3, and not for pets. Print it at 100% size, in the direction it loads, with Support set to None. Use one color. It loads face down with its legs in the air, and that's right. It's all one piece, so there's nothing to put together. Let it cool all the way, then start at the head and peel it off gently. Don't pull on the tail or the legs. Stand it on a hard, flat table. Press the end of the tail down with a fingertip, then slide your finger back until it slips off. The eyes, nose and stripes are little dips you can color in with a paint marker. Keep it away from faces and eyes. Only bend the tail by pressing it down to the table. Throw it away if the tail cracks.
+original_source: My own design, https://www.shredstack.net
+license: CC BY-NC 4.0
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/jumping-cat.stl, color: "#f28c38", angle: 25}
+
+finished:
+  - {file: parts/jumping-cat.stl, color: "#f28c38", at: [0, 0, 8.0], rotate: [0, 180, 0]}

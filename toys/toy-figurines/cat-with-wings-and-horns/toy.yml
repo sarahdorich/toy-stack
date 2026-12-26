@@ -1,0 +1,22 @@
+name: Cat with Wings & Horns
+printed: false
+paid: false
+angle: 30
+alt: Purple cat sitting up with bat wings, big eyes, curly ram horns and its tail wrapped around its feet
+
+# what goes on the Toybox listing
+description: >-
+  A kitty with bat wings and curly ram horns, like a cat mixed with a baby dragon! It sits up all by itself with its tail wrapped around its feet, and it's just the right size to swoop around the room.
+tags: [cat, kitty, kitten, wings, horns, dragon, bat, fantasy]
+special_instructions: >-
+  Print it at 100% size, in the direction it loads, with Support set to None. Use one color. It's all one piece, so there's nothing to put together. Let it cool all the way, then hold it by the body to take it off. Don't pull on the wings or the ears. A grown-up should trim any strings or rough edges. Throw it away if a wing, ear or horn breaks off. Not for children under 3, small parts if it breaks.
+original_source: My own design, https://www.shredstack.net
+license: CC BY-NC 4.0
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/cat.stl, color: "#8e6cc4"}
+
+finished:
+  - {file: parts/cat.stl, color: "#8e6cc4"}

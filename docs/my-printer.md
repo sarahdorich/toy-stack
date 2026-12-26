@@ -46,4 +46,4 @@ Newest first. The full story of each one is in [printer problems](printer-proble
 
 | Date | What went wrong | What fixed it |
 |---|---|---|
-| Dec 23, 2026 | Stringy prints, and blue around the metal block | Not solved yet. Toybox said to [clean the print head](cleaning-the-print-head.md) |
+| Dec 23, 2026 | Stringy prints, and blue around the metal block | Fixed on Dec 24, 2026. Toybox had said to [clean the print head](cleaning-the-print-head.md). [SARAH: was that what fixed it?] |

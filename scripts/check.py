@@ -96,16 +96,25 @@ def check_toy(folder, in_git):
                 yield path, "this toy is marked paid, so its STLs can't be in git"
 
 
+def find_toys(toys):
+    for folder in sorted(f for f in toys.iterdir() if f.is_dir()):
+        # a folder of toys, like toy-figurines
+        if any(folder.glob("*/toy.yml")):
+            yield from sorted(f for f in folder.iterdir() if f.is_dir())
+        else:
+            yield folder
+
+
 def main():
     listed = subprocess.run(["git", "ls-files", "-z"], cwd=ROOT, capture_output=True, text=True, check=True)
     in_git = [ROOT / name for name in listed.stdout.split("\0") if name]
     problems = []
 
     main_readme = (ROOT / "README.md").read_text()
-    folders = sorted(f for f in (ROOT / "toys").iterdir() if f.is_dir())
+    folders = list(find_toys(ROOT / "toys"))
     for folder in folders:
         problems += check_toy(folder, in_git)
-        if f"](toys/{folder.name}" not in main_readme:
+        if f"]({folder.relative_to(ROOT).as_posix()}" not in main_readme:
             problems.append((folder, "not in the main README table"))
 
     for path in sorted((ROOT / "toys").rglob("*")):

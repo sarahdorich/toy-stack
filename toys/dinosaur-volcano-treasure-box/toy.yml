@@ -1,6 +1,6 @@
 name: Dinosaur Volcano Treasure Box
 printed: true
-paid: true
+paid: false
 angle: 15
 alt: Two brown volcano boxes, one topped with an orange triceratops and one with a green raptor
 
@@ -11,7 +11,7 @@ tags: [dinosaur, volcano, triceratops, raptor, treasure, box, dino]
 special_instructions: >-
   Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. Print the volcano first, then a dinosaur lid. Push the dinosaur straight down onto the volcano. Lift it straight up to open. Not for children under 3, small parts.
 original_source: My own design, https://www.shredstack.net
-license: All Rights Reserved
+license: CC BY-NC 4.0
 toybox_pending_url:
 toybox_url:
 

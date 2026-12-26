@@ -6,14 +6,16 @@
 
 A cat curled up asleep on a basket. Lift the cat off and there's a treasure box underneath. Shhh, don't wake it!
 
-**In progress.** I haven't finished printing this one yet, and I'm not sharing the files yet.
+**In progress.** I haven't finished printing this one yet, so the files might still change.
 
 ## Parts
 
+Click a file name to download it.
+
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="parts/basket.jpg" width="160" alt="Basket"> | `basket.stl` | 1 | 56 x 56 x 25 mm |
-| <img src="parts/cat-lid.jpg" width="160" alt="Cat lid"> | `cat-lid.stl` | 1 | 56 x 56 x 32 mm |
+| <img src="parts/basket.jpg" width="160" alt="Basket"> | [basket.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/sleeping-cat-treasure-box/parts/basket.stl) | 1 | 56 x 56 x 25 mm |
+| <img src="parts/cat-lid.jpg" width="160" alt="Cat lid"> | [cat-lid.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/sleeping-cat-treasure-box/parts/cat-lid.stl) | 1 | 56 x 56 x 32 mm |
 
 ## How to print it
 
@@ -30,10 +32,12 @@ Push the cat straight down onto the ring on the basket. Lift it straight up to o
 
 ## What I learned
 
-The ring is the same one that worked on the shark. I still need to check the fit on this one.
+My first basket used the same ring that worked on the shark, and it was much too tight. I couldn't get the cat all the way on. The shark is an oval, so its lid only goes on one way. This one is round, and the little ridges on the basket likely ran into the ones under the cat.
+
+The new basket has a smooth ring, so the cat can face any way. The cat didn't change. I still need to print the new basket and check the fit.
 
 ## Safety
 
 Not for children under 3. Small parts are a choking hazard. This is a home design and hasn't been safety tested. Check each print for loose or sharp bits, and throw it away if a piece cracks.
 
-Not affiliated with Toybox. Pictures and text are shared under [CC BY-NC 4.0](../../LICENSE).
+Not affiliated with Toybox. Shared under [CC BY-NC 4.0](../../LICENSE).

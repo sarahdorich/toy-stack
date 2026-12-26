@@ -3,13 +3,7 @@ __pycache__/
 .venv/
 scratch/
 
-# STLs for toys I'm not sharing yet. Git can't bring them back, but there's a private backup.
-# Never run git clean with -x or -X here. It deletes them.
-# To share one: set paid: false in its toy.yml and delete its line here.
-toys/charms/**/*.stl
-toys/clip-and-build-house-fort-kit/**/*.stl
-toys/dinosaur-volcano-treasure-box/**/*.stl
-toys/dragon-egg-treasure-box/**/*.stl
-toys/monster-treasure-chest/**/*.stl
-toys/secret-compartment-puzzle-box/**/*.stl
-toys/sleeping-cat-treasure-box/**/*.stl
+# I'm sharing every toy right now, so no STLs are ignored.
+# To hold one back, set paid: true in its toy.yml and add a line here before copying its STLs in:
+# toys/<toy>/**/*.stl
+# Then never run git clean with -x or -X. It would delete them.

@@ -1,0 +1,34 @@
+name: Tree House with Swing
+printed: false
+paid: false
+angle: 24
+tilt: 16
+alt: Brown storybook tree with a cream house on top, a green leafy roof, a coral swing hanging from its branch, and two tiny kittens playing on it
+
+# what goes on the Toybox listing
+description: >-
+  A storybook tree house with a swing that really swings! Tiny toy animals can hang out in the open-front house, or take a ride on the swing. The leafy roof lifts off so you can play inside, and there's a little door and mushroom steps on the trunk. It fits my Mini Kitten Figurines, and it clicks together with no glue.
+tags: [treehouse, tree, house, swing, dollhouse, playset, cat, animal]
+special_instructions: >-
+  Not for children under 3, small parts. Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. Print the click test and the branch first. Push the branch into the side hole of the test, and push the floor piece onto the square peg. Both should click with a firm push. Then print the swing, the house, the leafy roof and the tree. The rows of thin slots in the branch are there to make it stronger. To put it together, slide both rings of the swing over the thin legs of the branch. Push the branch into the side of the tree until it clicks. Press the house down on the square peg with the fence on the same side as the little door. Press on the leafy roof. Before anyone plays with it, a grown-up should hold the trunk and pull the branch down and sideways. Throw away any piece that cracks. No candles or hot bulbs in the house, because this plastic softens and can burn.
+original_source: My own design, https://www.shredstack.net
+license: CC BY-NC 4.0
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/branch.stl, color: "#7a4a2b"}
+  - {file: parts/swing.stl, color: "#f0654a"}
+  - {file: parts/house.stl, color: "#ead9b0"}
+  - {file: parts/leafy-roof.stl, color: "#4fa03f"}
+  - {file: parts/tree.stl, color: "#7a4a2b", angle: 115}
+  - {file: fit-test/click-test.stl, color: "#7a4a2b", plate: true}
+
+finished:
+  - {file: parts/tree.stl, color: "#7a4a2b", at: [-0.51, -0.15, 0], rotate: [0, 0, -90]}
+  - {file: parts/branch.stl, color: "#7a4a2b", at: [17.44, 7, 62.17], rotate: [90, 90, 0]}
+  - {file: parts/swing.stl, color: "#f0654a", at: [23.6, 18.5, 42.35], rotate: [90, 0, 0]}
+  - {file: parts/house.stl, color: "#ead9b0", at: [-8, 0, 75]}
+  - {file: parts/leafy-roof.stl, color: "#4fa03f", at: [-8, -0.25, 118], rotate: [0, 0, -90]}
+  - {file: ../toy-figurines/mini-kitten-figurines/parts/black-kitten.stl, color: "#2b2b30", at: [23.6, 1, 17]}
+  - {file: ../toy-figurines/mini-kitten-figurines/parts/orange-kitten.stl, color: "#ef8a2c", at: [-8, -3, 79.9]}

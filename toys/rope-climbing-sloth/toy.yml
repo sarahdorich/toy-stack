@@ -1,0 +1,31 @@
+name: Rope Climbing Sloth
+printed: false
+paid: false
+angle: -16
+tilt: 28
+alt: Tan sloth in a sweatband holding two strings that hang from a red barbell, with a teal kettlebell on the end of each string
+
+# what goes on the Toybox listing
+description: >-
+  Pull one kettlebell, then the other, and watch the sloth climb the ropes! It hangs from a little barbell with a hook, and it slides back down when you let go. Print two and race. You'll need some cotton string.
+tags: [sloth, climbing, rope, race, game, gym, animal, string]
+special_instructions: >-
+  WARNING: STRANGULATION HAZARD, strings. Not for children under 3. Never put it around a neck, and take it down and put it away after playing. A grown-up should tie the strings. You need two pieces of fuzzy cotton string about 2 mm thick, like kitchen twine or yarn, each cut to 10 inches and no longer. Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. Print the string test first. The string should slide through the hole with 2 dots, and a double knot should not pull through the hole with 3 dots. Tie a double knot in one end of each string and thread it down through a hole at the end of the barbell, so the knot sits on top. Thread it down through a hand, in near the head and out at the outside. Tie it to a kettlebell with a double knot. Don't tie the two strings together and don't make a loop. Hang the hook on a knob. Hold the kettlebells a little apart and pull one, then the other. Let both go loose to bring the sloth down. Smooth string may slip.
+original_source: My own design, https://www.shredstack.net
+license: CC BY-NC 4.0
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/sloth.stl, color: "#c08a5b"}
+  - {file: parts/barbell-hanger.stl, color: "#e23b3b"}
+  - {file: parts/kettlebell-pull-2-pack.stl, color: "#2f9e8f", plate: true}
+  - {file: parts/kettlebell-pull.stl, color: "#2f9e8f"}
+  - {file: fit-test/string-test.stl, color: "#c08a5b"}
+
+finished:
+  - {file: parts/barbell-hanger.stl, color: "#e23b3b", at: [0, 4.5, 190.25], rotate: [90, 0, 0]}
+  - {file: parts/sloth.stl, color: "#c08a5b", at: [0, 5, 93.83], rotate: [90, 0, 0]}
+  - {file: parts/kettlebell-pull.stl, color: "#2f9e8f", at: [27.5, 4.5, 21.8], rotate: [90, 0, 0]}
+  - {file: parts/kettlebell-pull.stl, color: "#2f9e8f", at: [-27.5, 4.5, 21.8], rotate: [90, 0, 0]}
+  - {file: assembled/strings.stl, color: "#f4efe2"}

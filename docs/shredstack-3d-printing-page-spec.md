@@ -40,7 +40,7 @@ Sections, top to bottom:
 
 1. **Heading and intro.** Two or three sentences in my voice. Use this:
    > I design 3D-printable toys and print them at home with my kids. Everything here is sized for our Toybox, a small 3D printer made for kids, and made to print with no supports.
-2. **Two buttons:** "See the toys on GitHub" to `TOY_STACK_URL`, and "See them on Toybox", shown only when `TOYBOX_PROFILE_URL` isn't empty. The first one doesn't say "Get the files" because only some toys are shared.
+2. **Two buttons:** "See the toys on GitHub" to `TOY_STACK_URL`, and "See them on Toybox", shown only when `TOYBOX_PROFILE_URL` isn't empty. The first one doesn't say "Get the files" because each toy has its own link for that.
 3. **Toy grid.** Picture, name, status, one line, and links. Say "Get the files" only for toys with `paid: false`. The others link to their page as "See the toy", because their files aren't shared yet. One column on phones, two or three on bigger screens.
 4. **How we make them.** Short, and only what the `toy-stack` README says under "How I make these": I come up with the ideas, design them with help from Claude, then print and test them at home with my kids. When a lid doesn't fit, I print a small test ring, change one number and try again.
 5. **Safety note.** Not for children under 3, small parts, home designs that haven't been safety tested.
@@ -164,7 +164,7 @@ Leave `liveUrl` out. The card would label it "View App", which is wrong here.
 - [ ] No toy descriptions or pictures are copied into this repo, and no toy names besides the folder names in `TOY_IDS`
 - [ ] `npm run lint` and `npm test` pass, and the build works
 - [ ] The build still works when the toys can't load. Change `REPO` to a name that doesn't exist, clear `.next`, build, then change it back
-- [ ] The three shared toys say "Get the files", and the other seven say "See the toy"
+- [ ] Toys with `paid: false` say "Get the files", which is all of them right now. Any with `paid: true` say "See the toy"
 - [ ] `/3d-printing` looks right at 375 px wide and on desktop
 - [ ] Headings are in order, links work by keyboard, and pictures have alt text
 - [ ] Every GitHub link opens while signed out

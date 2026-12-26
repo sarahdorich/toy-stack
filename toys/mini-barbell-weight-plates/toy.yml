@@ -1,0 +1,39 @@
+name: Mini Barbell & Weight Plates
+printed: false
+paid: false
+angle: 35
+alt: Gray barbell with red and blue weight plates and green star clips, with two yellow plates in front
+
+# what goes on the Toybox listing
+description: >-
+  A mini barbell with weight plates you can swap! Slide on the big, middle and small plates, then pinch on the star clips to hold them. Made for a toy gym, a pretend workout or anyone who loves weightlifting.
+tags: [barbell, weights, gym, workout, fitness, weightlifting, exercise, sports]
+special_instructions: >-
+  WARNING: CHOKING HAZARD, small parts. Not for children under 3. That includes the plates, clips and test pieces. Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. If your app has a strength or fill setting, use a strong one for the bar and clips. Print the fit test first. A grown-up slides the three rings and three clips onto the test bar end. The plates and clips match the ones with two dots. The ring should slide on without pushing, and the clip should push on with a thumb and pull off by hand. Then print the bar, lying flat the way it loads, and the plates and clips. Slide the big plates on first, then the middle ones, then push on a star clip by two of its points. Each end holds two plates and a clip, or all three plates with no clip. Throw away any piece that cracks.
+original_source: My own design, https://www.shredstack.net
+license: CC BY-NC 4.0
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/bar.stl, color: "#b9bfc8"}
+  - {file: parts/big-plate-2-pack.stl, color: "#e23b3b", plate: true}
+  - {file: parts/middle-plate-2-pack.stl, color: "#2f6fe0", plate: true}
+  - {file: parts/small-plate-2-pack.stl, color: "#f2b32c", plate: true}
+  - {file: parts/star-clip-4-pack.stl, color: "#3dbb5c", plate: true}
+  - {file: parts/big-plate.stl, color: "#e23b3b"}
+  - {file: parts/middle-plate.stl, color: "#2f6fe0"}
+  - {file: parts/small-plate.stl, color: "#f2b32c"}
+  - {file: parts/star-clip.stl, color: "#3dbb5c"}
+  - {file: fit-test/plate-and-clip-test.stl, color: "#b9bfc8", plate: true}
+
+finished:
+  - {file: parts/bar.stl, color: "#b9bfc8", at: [0, 0, 14.17], rotate: [0, 0, 90]}
+  - {file: parts/big-plate.stl, color: "#e23b3b", at: [23.5, 0, 17], rotate: [90, 0, 90]}
+  - {file: parts/middle-plate.stl, color: "#2f6fe0", at: [28.5, 0, 17], rotate: [90, 0, 90]}
+  - {file: parts/star-clip.stl, color: "#3dbb5c", at: [33, 0, 17], rotate: [90, 0, 90]}
+  - {file: parts/big-plate.stl, color: "#e23b3b", at: [-23.5, 0, 17], rotate: [90, 0, 270]}
+  - {file: parts/middle-plate.stl, color: "#2f6fe0", at: [-28.5, 0, 17], rotate: [90, 0, 270]}
+  - {file: parts/star-clip.stl, color: "#3dbb5c", at: [-33, 0, 17], rotate: [90, 0, 270]}
+  - {file: parts/small-plate.stl, color: "#f2b32c", at: [16, -34, 0]}
+  - {file: parts/small-plate.stl, color: "#f2b32c", at: [-16, -34, 0]}

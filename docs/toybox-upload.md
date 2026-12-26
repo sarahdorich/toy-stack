@@ -73,7 +73,7 @@ If CC BY-NC isn't on the list, pick All Rights Reserved. I can always open it up
 
 ## Toys I'm holding
 
-`paid: true` means I haven't decided to share the toy. Putting it on Toybox is sharing it, so decide that first.
+I share toys by default, so `paid: true` means I chose to hold this one. Putting it on Toybox is sharing it, so decide that first.
 
 - **I might want to sell it:** don't upload it yet. Ask Toybox how paid toys work first.
 - **I'm sharing it everywhere:** follow [the steps in the spec](spec.md#sharing-a-toy-thats-being-held). Its license changes to `CC BY-NC 4.0`.

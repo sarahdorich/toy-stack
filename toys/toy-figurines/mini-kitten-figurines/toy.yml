@@ -1,0 +1,25 @@
+name: Mini Kitten Figurines
+printed: false
+paid: false
+angle: 20
+alt: Tiny black kitten and tiny orange tabby kitten sitting side by side, with big round eyes and their front paws together
+
+# what goes on the Toybox listing
+description: >-
+  Two tiny kittens that sit up all by themselves! One has pointy ears, and the other is a tabby cat with stripes that tips its head. They have big round eyes, little toes and curled tails, and they're just the right size for a pocket or a dollhouse.
+tags: [cat, kitten, kitty, mini, tabby, animal, pet, figurine]
+special_instructions: >-
+  Print them at 100% size, in the direction they load, with Support set to None. Print one kitten at a time to give each its own color, or print the file with both to make them together in one color. Each one is all one piece, so there's nothing to put together. Let it cool all the way, then hold it by the body to take it off. Don't pull on the ears. A grown-up should trim any strings or rough edges. Throw it away if an ear breaks off. Not for children under 3, small parts.
+original_source: My own design, https://www.shredstack.net
+license: CC BY-NC 4.0
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/black-kitten.stl, color: "#2b2b30"}
+  - {file: parts/orange-kitten.stl, color: "#ef8a2c"}
+  - {file: parts/both-kittens-one-color.stl, color: "#ef8a2c", plate: true}
+
+finished:
+  - {file: parts/black-kitten.stl, color: "#2b2b30", at: [-12.5, 0, 0]}
+  - {file: parts/orange-kitten.stl, color: "#ef8a2c", at: [12.5, 0, 0]}

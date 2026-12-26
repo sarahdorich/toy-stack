@@ -6,7 +6,7 @@
 
 A building kit of square tiles that clip together, with no glue. Build a house, a dollhouse, a fort or anything you like, then take it apart and start over.
 
-**In progress.** The clips and the plain wall packs have printed well, but I haven't finished a whole house yet. I'm not sharing the files until I have.
+**In progress.** The clips and the plain wall packs have printed well, but I haven't finished a whole house yet, so the files might still change.
 
 The finished house is about 10.8 x 8.2 inches at the walls and 7.7 inches to the roof peak. The walls are 5.1 inches tall inside.
 
@@ -56,4 +56,4 @@ You can stop after the walls and play with it right away.
 
 Not for children under 3. Small parts are a choking hazard. This is a home design and hasn't been safety tested. Check each print for loose or sharp bits, and throw it away if a piece cracks. The clips are small, so keep them away from little ones.
 
-Not affiliated with Toybox. Pictures and text are shared under [CC BY-NC 4.0](../../LICENSE).
+Not affiliated with Toybox. Shared under [CC BY-NC 4.0](../../LICENSE).
