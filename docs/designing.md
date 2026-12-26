@@ -114,17 +114,34 @@ Not printed yet. These are my starting numbers from the [finger skateboard](../t
 
 Solid legs worked out to over 200 N to push the axle in, far too stiff for a person. The slits bring it down to about 24 N on paper.
 
-### Axle that clicks all the way through
+### Wheel that spins on an axle
 
-Not printed yet. It's on the scooter that goes with the [half pipe](../toys/finger-skateboard-half-pipe-ramp/). The axle goes in from one side, through the wheel, and two springy tips click on the far side. It's meant to stay in for good, so check the test piece first.
+It's on the scooter that goes with the [half pipe](../toys/finger-skateboard-half-pipe-ramp/).
 
-| | Regular | Looser | Snugger |
-|---|---|---|---|
-| Axle, in a 6.7 mm hole | 6 mm across | 5.8 mm | 6.1 mm |
-| Narrow end, in a 5.7 mm hole | 5.2 mm wide | 5.0 mm | 5.3 mm |
-| Springy tips | 6.6 mm across | 6.5 mm | 6.7 mm |
+| | First try, printed, didn't turn well | Now, not printed yet |
+|---|---|---|
+| Wheel | 14 mm across | 13 mm across |
+| Axle | 6 mm | 3.2 mm |
+| Hole in the wheel | 6.7 mm | 4.1 mm |
+| Room beside the wheel | 0.4 mm all the way out to the rim | 0.4 mm in the middle, 0.8 mm at the rim |
+| Slot the wheel sits in | Straight down to the bed | Flared at the bottom, so a spread first layer can't rub |
 
-The slit between the tips is 1.6 mm. On paper the regular one takes about 10 to 19 N to push in and bends the plastic about 1%. It prints lying on a flat side, so the layers run along it.
+**Keep the axle thin next to the wheel.** The first axle was almost half as wide as its wheel, so the wheel likely slid when it should have rolled. The skateboard's wheels haven't been printed yet. They're 11 mm on a 6 mm axle, so they may drag too.
+
+**Close the far end of the axle holes.** A pencil poked in from there could snap the axle.
+
+### Rail with two axles that clicks in
+
+Not printed yet. One rail holds both of the scooter's axles, and two springy legs in the middle click through the deck.
+
+| | Size |
+|---|---|
+| Holes in the deck for the axles | 3.9 mm, for the 3.2 mm axles |
+| Springy legs | 1.8 mm thick |
+| Catches | 0.95 mm |
+| Gap over the rail | About 0.35 mm, too small for a fingernail |
+
+On paper it takes about 5 N to push in, or 35 N if the printer runs tight.
 
 ### Stem that clicks into a socket
 
@@ -132,12 +149,12 @@ Not printed yet. It's the same scooter's handlebar.
 
 | | Size |
 |---|---|
-| Stem | 13 x 8.6 mm |
-| Socket | 13.5 x 9 mm and 20 mm deep, so about 0.2 to 0.25 mm on each side |
-| Springy legs | 1.8 mm thick |
-| Catches | 0.65 mm on each side |
+| Stem | 10.4 x 8 mm |
+| Socket | 10.9 x 8.4 mm and 12 mm deep, so 0.2 to 0.25 mm on each side |
+| Springy legs | About 1.15 mm thick |
+| Catches | 0.58 mm on each side |
 
-On paper it takes about 20 to 35 N to push in and 40 to 70 N to pull out, and it bends the plastic about 1.2%, or 1.4% if the printer runs tight. That's close to the 1.5% limit.
+On paper it takes about 23 N to push in, or 52 N if the printer runs tight. Then the legs bend about 1.6%, a bit over the 1.5% limit, so it's meant to go in once and stay.
 
 ### Puzzle edge that drops together
 
@@ -386,6 +403,8 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 26, 2026 | Finger scooter | A pencil poked into an axle hole could have snapped the rail that holds the wheels. Caught before printing | The holes went all the way through, and the axle tips were right there to push on | Close the far end of an axle hole, and leave no gap a fingernail fits in |
+| Dec 25, 2026 | Finger scooter | The wheels didn't turn well, and it was almost as big as the half pipe | Likely the axles, 6 mm in a 14 mm wheel. The sides of the wheels likely rubbed too, with only 0.4 mm of room and a spread first layer. I also never checked its size next to the ramp | Thin axles, let only the middle of a wheel touch, and flare what starts on the bed. Print one wheel in a test piece first. Look at a new part next to what it goes with |
 | Dec 25, 2026 | Tree house | The branch that holds the swing could have snapped with a hard pull. Caught before printing | I'd only checked it at a strong setting, and the STL doesn't carry the setting | Check 67 N at 2 walls and 15% infill. Thin slots inside a part make the printer lay solid plastic there |
 | Dec 25, 2026 | Tree house | The swing's rings would likely have jammed going on. Caught before printing | Only about 0.1 mm of room over the end of the branch | About 0.5 mm all around |
 | Dec 25, 2026 | Mini kittens | The ears came out weak on paper. Caught before printing | Too thin at the bottom, and the layers run across them | About 4 mm thick at the bottom, even on a toy this small |

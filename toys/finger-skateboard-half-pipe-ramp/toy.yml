@@ -10,7 +10,7 @@ description: >-
   A mini fingerboard and a finger scooter with wheels that roll, and a half pipe to ride them on! Make one or both. The ramp prints in two halves that join like a puzzle. One half works by itself as a quarter pipe, so you can build your own little skatepark.
 tags: [skateboard, fingerboard, skatepark, ramp, halfpipe, finger, sports, scooter]
 special_instructions: >-
-  Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print, and a brim if the app has one. You can make the skateboard, the scooter or both. For the skateboard, print two sets of wheels and the wheel clip test first. An axle should click into a clip with a firm thumb push, spin freely and pull out by hand. The regular deck matches the clip with two dots, the snugger deck matches one dot and the looser deck matches three. Print only the deck that matches the best clip. For the scooter, print two scooter wheels, three scooter axles, the handlebar and both scooter tests first. A wheel should spin freely on a loose axle. Then push one axle through the axle test without a wheel. It should click with a firm push and stay in, so the third axle is just for the test. If it's too tight, print two looser axles. If it clicks but falls out, print two snugger ones. The handlebar should click into its test with a firm push and come out with a hard pull. Then print the scooter deck at the strongest setting the app has. For the ramp, print the seam test. Press each dotted piece down onto the plain one, and pick the snuggest one that goes together with your thumbs. Print the first ramp half once, and the second ramp half that matches. The regular one matches one dot and the looser one matches two. For the skateboard, a grown-up holds the deck upside down and presses each axle straight into its clip. For the scooter, a grown-up holds a wheel in its slot, turns the side with the wider holes toward them, and pushes an axle straight through with its flat side up until it clicks. Then push the handlebar down into the neck until it clicks. Before a child plays with it, tug both wheels, hold the deck and push the handlebar firmly sideways, forward and back. Throw it away if anything creaks, cracks or comes loose. For the ramp, turn the second half to face the first and press it straight down at the seam until it's flat. The seam clamps are extra, and you only need them if a seam won't hold. If the ramp slides, put a loop of tape under the flat middle. It's for fingers, so don't stand on it. Not for children under 3, small parts.
+  Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print, and a brim if the app has one. You can make the skateboard, the scooter or both. For the skateboard, print two sets of wheels and the wheel clip test first. An axle should click into a clip with a firm thumb push, spin freely and pull out by hand. The regular deck matches the clip with two dots, the snugger deck matches one dot and the looser deck matches three. Print only the deck that matches the best clip. For the scooter, print two scooter wheels, the axle rail, the handlebar and the scooter fit test first. Put a wheel in the test's slot and push the rail in from the grooved side until it clicks. Flick the wheel, and it should spin freely. If it drags, clear any strings and file off bumps. Then print the scooter deck at the strongest setting the app has. For the ramp, print the seam test. Press each dotted piece down onto the plain one, and pick the snuggest one that goes together with your thumbs. Print the first ramp half once, and the second ramp half that matches. The regular one matches one dot and the looser one matches two. For the skateboard, a grown-up holds the deck upside down and presses each axle straight into its clip. For the scooter, a grown-up holds the deck upside down, drops a wheel into each slot and pushes both axles in from the grooved side, with the rail's flat side toward the handlebar, until it clicks. Flick both wheels to check that they spin. Then push the handlebar down into the neck until it clicks. Before a child plays with it, tug both wheels and the handlebar, and try to lift each end of the rail with a fingernail. Then hold the deck and push the handlebar firmly sideways, forward and back. Throw it away if anything moves, creaks, cracks or comes loose. For the ramp, turn the second half to face the first and press it straight down at the seam until it's flat. The seam clamps are extra, and you only need them if a seam won't hold. If the ramp slides, put a loop of tape under the flat middle. It's for fingers, so don't stand on it. Not for children under 3, small parts.
 original_source: My own design, https://www.shredstack.net
 license: CC BY-NC 4.0
 toybox_pending_url:
@@ -27,15 +27,12 @@ parts:
   - {file: parts/seam-clamps.stl, color: "#e8833a", plate: true}
   - {file: parts/seam-clamps-looser.stl, color: "#e8833a", plate: true}
   - {file: parts/scooter-wheel.stl, color: "#f2c230"}
-  - {file: parts/scooter-axle.stl, color: "#f2c230"}
-  - {file: parts/scooter-axle-looser.stl, color: "#f2c230"}
-  - {file: parts/scooter-axle-snugger.stl, color: "#f2c230"}
+  - {file: parts/scooter-axle-rail.stl, color: "#f2c230"}
   - {file: parts/scooter-handlebar.stl, color: "#f2c230"}
   - {file: parts/scooter-deck.stl, color: "#3b6fd4"}
   - {file: fit-test/wheel-clip-test.stl, color: "#1e9c97"}
   - {file: fit-test/ramp-seam-test.stl, color: "#e8833a", plate: true}
-  - {file: fit-test/scooter-axle-test.stl, color: "#3b6fd4"}
-  - {file: fit-test/scooter-handlebar-test.stl, color: "#3b6fd4"}
+  - {file: fit-test/scooter-fit-test.stl, color: "#3b6fd4"}
   # the first ramp, which these replace
   - {file: parts/ramp-half.stl, color: "#e8833a"}
   - {file: parts/ramp-half-1-dot.stl, color: "#e8833a"}
@@ -49,12 +46,11 @@ parts:
 finished:
   - {file: parts/ramp-first-half.stl, color: "#e8833a", at: [32.7, -25, 19.95], rotate: [0, 270, 270]}
   - {file: parts/ramp-second-half.stl, color: "#e8833a", at: [-32.78, 25, 19.95], rotate: [0, 270, 90]}
-  - {file: parts/scooter-deck.stl, color: "#3b6fd4", at: [-0.02, 0, 9.6]}
-  - {file: parts/scooter-handlebar.stl, color: "#f2c230", at: [16.19, 0.01, 44.01], rotate: [78, 0, 90]}
-  - {file: parts/scooter-wheel.stl, color: "#f2c230", at: [27, 4.5, 14.6], rotate: [90, 0, 0]}
-  - {file: parts/scooter-wheel.stl, color: "#f2c230", at: [-27, 4.5, 14.6], rotate: [90, 0, 0]}
-  - {file: parts/scooter-axle.stl, color: "#f2c230", at: [27, 0.05, 16.8], rotate: [0, 180, 90]}
-  - {file: parts/scooter-axle.stl, color: "#f2c230", at: [-27, 0.05, 16.8], rotate: [0, 180, 90]}
+  - {file: parts/scooter-deck.stl, color: "#3b6fd4", at: [0.07, 0, 7.32]}
+  - {file: parts/scooter-handlebar.stl, color: "#f2c230", at: [7.81, 0, 31.37], rotate: [78, 0, 90]}
+  - {file: parts/scooter-axle-rail.stl, color: "#f2c230", at: [0, -0.55, 12.72], rotate: [0, 180, 0]}
+  - {file: parts/scooter-wheel.stl, color: "#f2c230", at: [16, 3, 11.62], rotate: [90, 0, 0]}
+  - {file: parts/scooter-wheel.stl, color: "#f2c230", at: [-16, 3, 11.62], rotate: [90, 0, 0]}
   # the skateboard waits on the table in front
   - {file: parts/skateboard-deck.stl, color: "#1e9c97", at: [0, -66, 11.55], rotate: [0, 270, 270]}
   - {file: parts/wheels-and-axle.stl, color: "#f2c230", at: [20, -37, 5.5], rotate: [90, 0, 0]}
