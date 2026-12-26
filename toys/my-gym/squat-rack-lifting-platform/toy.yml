@@ -1,0 +1,35 @@
+name: Squat Rack & Lifting Platform
+printed: false
+paid: false
+angle: 30
+tilt: 25
+alt: Blue squat rack with a heart cut out of the top, standing on a dark blue platform and holding a small barbell with red and blue weight plates
+
+# what goes on the Toybox listing
+description: >-
+  A squat rack with a heart in it, on its own lifting platform! Rest the barbell on the two hooks and hang the little weight plates on the pegs. The platform has a flat spot in front of the rack for a toy lifter. It holds the bar from my Mini Barbell & Weight Plates, so print that one too.
+tags: [squat, rack, platform, barbell, gym, weightlifting, workout, fitness]
+special_instructions: >-
+  WARNING: CHOKING HAZARD, small parts. Not for children under 3. That includes the test pieces, the clips and the weight plates. You also need the bar, plates and clips from my Mini Barbell & Weight Plates. Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. The rack prints lying on its back. Use the strongest setting your app has. It's a longer print, and that helps keep the rack from snapping. Print the fit test first. Push the little foot into each slot, ridges facing the dots. One dot is the loosest and three dots is the tightest, and the real platform matches two dots. It should go in with a thumb push and pull out by hand. Then print the platform and the rack. Push the rack straight down into the long slot until it stops, with the hooks facing the flat spot. Lift the bar over the front lips onto the hooks. It's for the toy barbell, so don't lean on it or hang things from it. Don't put fingers in the plate holes. Pick it up after playing so nobody steps on it. Throw it away if a piece cracks.
+original_source: My own design, https://www.shredstack.net
+license: CC BY-NC 4.0
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/platform.stl, color: "#3a4a63"}
+  - {file: parts/rack.stl, color: "#2f6fe0"}
+  - {file: fit-test/rack-foot-test.stl, color: "#3a4a63", plate: true}
+
+finished:
+  - {file: parts/platform.stl, color: "#3a4a63"}
+  - {file: parts/rack.stl, color: "#2f6fe0", at: [0, 32.98, 41.75], rotate: [90, 0, 0]}
+  - {file: ../../mini-barbell-weight-plates/parts/bar.stl, color: "#b9bfc8", at: [0, 15.38, 55.2], rotate: [0, 0, 90]}
+  - {file: ../../mini-barbell-weight-plates/parts/big-plate.stl, color: "#e23b3b", at: [23.5, 15.38, 58.03], rotate: [90, 0, 90]}
+  - {file: ../../mini-barbell-weight-plates/parts/middle-plate.stl, color: "#2f6fe0", at: [28.5, 15.38, 58.03], rotate: [90, 0, 90]}
+  - {file: ../../mini-barbell-weight-plates/parts/star-clip.stl, color: "#3dbb5c", at: [33, 15.38, 58.03], rotate: [90, 0, 90]}
+  - {file: ../../mini-barbell-weight-plates/parts/big-plate.stl, color: "#e23b3b", at: [-23.5, 15.38, 58.03], rotate: [90, 0, 270]}
+  - {file: ../../mini-barbell-weight-plates/parts/middle-plate.stl, color: "#2f6fe0", at: [-28.5, 15.38, 58.03], rotate: [90, 0, 270]}
+  - {file: ../../mini-barbell-weight-plates/parts/star-clip.stl, color: "#3dbb5c", at: [-33, 15.38, 58.03], rotate: [90, 0, 270]}
+  - {file: ../extra-weight-plates/parts/5-plate.stl, color: "#19a7a0", at: [15.2, 20.78, 23.4], rotate: [90, 0, 0]}
+  - {file: ../extra-weight-plates/parts/5-plate.stl, color: "#19a7a0", at: [-15.2, 20.78, 23.4], rotate: [90, 0, 0]}

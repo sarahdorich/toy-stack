@@ -44,6 +44,8 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
       spec.md         this file
       naming.md       naming rules and how Toybox search works
       designing.md    joint numbers, safety checks and the lessons log. Read before designing
+      my-gym-lifters.md  what I want from the My Gym lifters, what failed and the sizes
+      my-gym-lifter-body.jpg  render of the first one-piece body, for that page
       file-formats.md  why the parts are STLs, and when to use a 3MF
       printing-tips.md  the short version for anyone printing a toy
       printer-problems.md  what to check when a print goes wrong
@@ -56,9 +58,11 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
       render.py       makes the pictures
       check.py        checks everything before it goes in
 
-Figurines go one folder deeper, in `toys/toy-figurines/<toy>/`, with the same files inside. The website reads `toys/<toy>/`, so use the longer path there too.
+Figurines go one folder deeper, in `toys/toy-figurines/<toy>/`, with the same files inside. So does the My Gym set, in `toys/my-gym/<toy>/`, where each piece is its own toy and people print the ones they want. The website reads `toys/<toy>/`, so use the longer path there too.
 
 The house kit is bigger, so it has `test-clips/`, `clips/`, `walls/`, `roof/` and `floor/` instead of `parts/`, each with a short README. Its `assembled/` folder is only used for the finished picture.
+
+The finger skateboard and half pipe is really a few toys in one, so its `parts/` is sorted into `skateboard/`, `scooter/` and `ramp/`. The first ramp, which didn't hold together, is in `old-ramp/`.
 
 ## toy.yml
 

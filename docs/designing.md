@@ -23,6 +23,8 @@ This is a living document. When a print fails, or a fit surprises me, add a row 
 - Each part is one solid, watertight piece, flat on the bed, saved in the direction it prints.
 - Save it as an STL. Use a 3MF only if one piece has more than one color, or parts have to stay in an exact position together. [STL or 3MF?](file-formats.md) has the reasons, and what to change before adding the first one.
 - Use steps of 0.2 mm for flat toys. That's one layer.
+- Make a little figure one piece: body, head, hair, ears, eyes and feet. Gluing one together from small pieces didn't work.
+- If a hole or groove opens right on the bed, start it wider there. The first layer spreads into it.
 - If two toys share a joint, use the same numbers. Then one fix works for all of them.
 
 ## Numbers for joints
@@ -219,6 +221,16 @@ Not printed yet. The rails are wider at the front, so the sign can't pull off fo
 | Letter piece inside the frame | 0.35 mm around the block, 0.4 mm around each letter |
 | Letter piece over the rails | 0.5 mm, so it can sit a little off center and still clear them |
 
+### Rack foot that pushes into a platform
+
+Not printed yet. It's on the [squat rack platform](../toys/my-gym/squat-rack-lifting-platform/), with no glue. One wide foot replaced the two square ones.
+
+| | Size |
+|---|---|
+| Foot | 39.4 x 12 mm |
+| Slot | 12.4 mm wide and 6.5 mm deep. The test block also has 12.5 and 12.3 |
+| Ridges | 4 on the front, each 0.4 mm |
+
 ### Hand that clicks onto a bar
 
 Two springy fingers go around a 10 mm bar that has a flat side. The flat side sits against the palm. Turned the other way, the bar sits too far out and the fingers can't get around it.
@@ -232,6 +244,19 @@ Two springy fingers go around a 10 mm bar that has a flat side. The flat side si
 
 On paper the plastic stretches about 1.4% at the middle size, 1.1% at the lightest and 1.7% at the strongest. About 1.5% is the limit for clicking it in again and again, so pick the lightest one that holds.
 
+### Arms on a little figure
+
+Not solved yet. The whole story and all the sizes are in [My Gym lifters](my-gym-lifters.md). Read that before trying again.
+
+| | First try, wouldn't go on |
+|---|---|
+| Pin through the shoulders | 4.65 mm across, with a flat side |
+| Hole through the body | 5.7 mm |
+| Hole in each arm | 5.25 mm, with a flat side |
+| Curved stop on the shoulder, and the groove for it | 1.7 mm wide, in a 2.3 mm groove |
+
+There was about 0.3 mm on each side on paper. Likely the first layer closed it up, because the hole and the groove both opened right on the bed.
+
 ### Weight plate that slides on a bar
 
 Not printed yet. These are my starting numbers from the [mini barbell](../toys/mini-barbell-weight-plates/). The squat rack, push sled and gorilla use the same bar and plates, so they need the same numbers.
@@ -244,16 +269,17 @@ Not printed yet. These are my starting numbers from the [mini barbell](../toys/m
 
 ### Springy clip on a bar
 
-Not printed yet. It's a split ring with five small pads, so only the pads touch the 8 mm bar.
+It's a split ring with five small pads, so only the pads touch the 8 mm bar. I printed all three, and the last one is the winner.
 
-| | Size |
-|---|---|
-| Gap between the pads | 7.85 mm. The test piece also has 7.75 and 7.95 |
-| Ring | 1.4 mm thick |
-| Pads | 1.6 mm tall |
-| Split | 3 mm |
-
-On paper it takes about 17 to 22 N to push on and 4 to 8 N to pull off. If the printer runs tight, the ring could stretch far enough to crack after a few uses, so the test piece comes first.
+| | First try | A little tighter | The winner |
+|---|---|---|---|
+| Gap between the pads | 7.85 mm | 7.55 mm | 7.4 mm |
+| Ring | 1.4 mm thick | 1.6 mm | 1.6 mm |
+| Pads | 1.6 mm tall | The same | The same |
+| Split | 3 mm | The same | The same |
+| How it fit | Fell off easily | Worked well | Really good |
+| Hold, on paper | About 1 N | About 4 N | About 6 N |
+| How much the plastic bends, on paper. The limit is 1.5% | 0.2% | 0.6% | 0.8% |
 
 ### Lid that twists and locks
 
@@ -404,6 +430,11 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 26, 2026 | My Gym squat rack | A thin brace under each hook ended in a sharp point. Caught before printing | I'd only checked if the rack would break, not if it was sharp | Slice every tip on paper, half a millimeter and a millimeter back, and round off anything thin |
+| Dec 26, 2026 | My Gym monster | A hard push on a horn could still break it in a light print. Caught before printing | Likely the thin skin near the tip, because a wider root didn't help much | Short fat horns, and say to use the strongest setting |
+| Dec 26, 2026 | Star clips | They seemed great at first, but they aren't tight enough and fall off easily | Likely the gap. It was only 0.15 mm smaller than the bar, and a bar that prints a little thin uses that up | Make the gap 0.6 mm smaller than the bar, with a slightly thicker ring. I printed it and it fits really well |
+| Dec 26, 2026 | My Gym lifter | The arms wouldn't go onto the one-piece body | Likely the first layer closed the pin hole and the groove, which both opened on the bed. The steps also didn't make it clear that a pin holds the arms on | Start openings wider on the bed, print a small shoulder test first, and don't count on glue. See [My Gym lifters](my-gym-lifters.md) |
+| Dec 25, 2026 | My Gym lifter and dog | Figures glued together from small pieces were a mess. The heads fell right off | The neck joint didn't fit tightly, and there were too many tiny pieces for this printer | Print each figure in one piece. It came out way better |
 | Dec 26, 2026 | Finger scooter | I had to start a new print for every wheel and axle | Each small part was its own file | One plate with all the small parts and the test piece. It isn't printed yet |
 | Dec 26, 2026 | Finger scooter | A pencil poked into an axle hole could have snapped the rail that holds the wheels. Caught before printing | The holes went all the way through, and the axle tips were right there to push on | Close the far end of an axle hole, and leave no gap a fingernail fits in |
 | Dec 25, 2026 | Finger scooter | The wheels didn't turn well, and it was almost as big as the half pipe | Likely the axles, 6 mm in a 14 mm wheel. The sides of the wheels likely rubbed too, with only 0.4 mm of room and a spread first layer. I also never checked its size next to the ramp | Thin axles, let only the middle of a wheel touch, and flare what starts on the bed. Print one wheel in a test piece first. Look at a new part next to what it goes with |

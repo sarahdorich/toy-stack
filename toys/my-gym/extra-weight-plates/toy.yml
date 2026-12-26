@@ -1,0 +1,32 @@
+name: Extra Plates for Mini Barbell
+printed: false
+paid: false
+angle: 20
+tilt: 32
+alt: Gray barbell loaded with two purple weight plates, two small teal ones and green star clips
+
+# what goes on the Toybox listing
+description: >-
+  Two more sizes of weight plates for a toy gym! The purple ones say 35 and the little teal ones say 5. They slide onto the bar from my Mini Barbell & Weight Plates, so print that one too. Mix and match them with the 45, 25 and 10 plates for a new pretend workout.
+tags: [weights, plates, barbell, gym, weightlifting, workout, fitness, exercise]
+special_instructions: >-
+  WARNING: CHOKING HAZARD, small parts. Not for children under 3. You also need the bar and clips from my Mini Barbell & Weight Plates. Print the fit test from that toy first if you haven't yet, because these plates slide onto the same bar. Print each file at 100% size, in the direction it loads, with Support set to None. Use one color per print. Each file with two plates makes a pair, one for each end of the bar. Slide the 35 on first, then the 5, then push on a star clip by two of its points. Don't put fingers in the plate holes. Throw away any piece that cracks.
+original_source: My own design, https://www.shredstack.net
+license: CC BY-NC 4.0
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/35-plate-2-pack.stl, color: "#8a56c9", plate: true}
+  - {file: parts/5-plate-2-pack.stl, color: "#19a7a0", plate: true}
+  - {file: parts/35-plate.stl, color: "#8a56c9"}
+  - {file: parts/5-plate.stl, color: "#19a7a0"}
+
+finished:
+  - {file: ../../mini-barbell-weight-plates/parts/bar.stl, color: "#b9bfc8", at: [0, 0, 14.17], rotate: [0, 0, 90]}
+  - {file: parts/35-plate.stl, color: "#8a56c9", at: [23.5, 0, 17], rotate: [90, 0, 90]}
+  - {file: parts/5-plate.stl, color: "#19a7a0", at: [28, 0, 17], rotate: [90, 0, 90]}
+  - {file: ../../mini-barbell-weight-plates/parts/star-clip.stl, color: "#3dbb5c", at: [32, 0, 17], rotate: [90, 0, 90]}
+  - {file: parts/35-plate.stl, color: "#8a56c9", at: [-23.5, 0, 17], rotate: [90, 0, 270]}
+  - {file: parts/5-plate.stl, color: "#19a7a0", at: [-28, 0, 17], rotate: [90, 0, 270]}
+  - {file: ../../mini-barbell-weight-plates/parts/star-clip.stl, color: "#3dbb5c", at: [-32, 0, 17], rotate: [90, 0, 270]}

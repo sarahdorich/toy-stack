@@ -45,6 +45,9 @@ GROUP = {
     "toy-figurines/cat-with-wings-and-horns": (310, 10),
     "toy-figurines/mini-kitten-figurines": (345, -285),
     "tree-house-with-swing": (-350, -285),
+    "my-gym/squat-rack-lifting-platform": (405, -85),
+    "my-gym/puppy-dog-and-monster-figurines": (55, -385),
+    "my-gym/extra-weight-plates": (-60, -385),
 }
 
 

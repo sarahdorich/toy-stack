@@ -8,7 +8,7 @@
 
 A mini barbell with weight plates you can swap! Slide on the big, middle and small plates, then pinch on the star clips to hold them.
 
-**In progress.** I haven't printed this one yet, so the files might still change.
+**In progress.** The star clips have printed well, but the files might still change.
 
 ## Parts
 
@@ -20,7 +20,7 @@ Click a file name to download it.
 | <img src="parts/big-plate-2-pack.jpg" width="160" alt="Two big plates"> | [big-plate-2-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-barbell-weight-plates/parts/big-plate-2-pack.stl) | 1 | 34 x 71 x 5 mm |
 | <img src="parts/middle-plate-2-pack.jpg" width="160" alt="Two middle plates"> | [middle-plate-2-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-barbell-weight-plates/parts/middle-plate-2-pack.stl) | 1 | 31 x 65 x 4.5 mm |
 | <img src="parts/small-plate-2-pack.jpg" width="160" alt="Two small plates"> | [small-plate-2-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-barbell-weight-plates/parts/small-plate-2-pack.stl) | 1 | 28 x 59 x 4 mm |
-| <img src="parts/star-clip-4-pack.jpg" width="160" alt="Four star clips"> | [star-clip-4-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-barbell-weight-plates/parts/star-clip-4-pack.stl) | 1 | 43 x 43 x 3.5 mm |
+| <img src="parts/star-clip-4-pack.jpg" width="160" alt="Four star clips"> | [star-clip-4-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-barbell-weight-plates/parts/star-clip-4-pack.stl) | 1 | 42 x 43 x 3.5 mm |
 
 The clip sheet has two to use and two spares.
 
@@ -67,11 +67,11 @@ Each end holds two plates and a clip, or all three plates with no clip.
 
 ## What I learned
 
-All of this was caught before printing.
+My first star clip fell off easily. I printed two tighter ones, and both worked well. This one fit best, so it's the clip here now. It's also the one with two dots in the fit test.
 
-My first bar was 6 mm thick. On paper, a hard push could have snapped it and left a jagged end, so the middle is 10 mm now. The first clips were solid rings, and they would have come loose because the bar has a flat side. Now they're split, so they spring open and grip.
+The rest was caught before printing. My first bar was 6 mm thick. On paper, a hard push could have snapped it and left a jagged end, so the middle is 10 mm now. The clips started out as solid rings, and those would have come loose because the bar has a flat side. Now they're split, so they spring open and grip.
 
-I still need to check how the plates and clips fit.
+I still need to check how the plates fit.
 
 ## Safety
 

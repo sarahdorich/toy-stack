@@ -1,0 +1,24 @@
+name: Puppy Dog & Monster Figurines
+printed: false
+paid: false
+angle: 20
+alt: Tan terrier puppy sitting up with big pointy ears, next to a small purple monster with two horns and a grumpy frown
+
+# what goes on the Toybox listing
+description: >-
+  A shaggy little terrier puppy and his favorite toy, a grouchy monster with stubby horns and a big frown! The puppy sits up all by himself with his ears up, watching you work out. Great for a toy gym, a dollhouse or pretend play. It goes with my other toy gym pieces.
+tags: [dog, puppy, terrier, monster, animal, pet, figurine, gym]
+special_instructions: >-
+  WARNING: CHOKING HAZARD, small parts. Not for children under 3. Print each one at 100% size, in the direction it loads, with Support set to None. Use one color per print. Print the puppy first. Each one is all one piece, so there's nothing to put together. Use the strongest setting your app has. It helps the ears, the tail and the horns. Let them cool all the way, then hold them by the body to take them off. Don't pull on the ears. A grown-up should trim any strings or rough edges. Throw it away if an ear, the tail or a horn breaks off.
+original_source: My own design, https://www.shredstack.net
+license: CC BY-NC 4.0
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/puppy.stl, color: "#c8894f"}
+  - {file: parts/monster.stl, color: "#8a56c9"}
+
+finished:
+  - {file: parts/puppy.stl, color: "#c8894f", at: [8, 0, 0]}
+  - {file: parts/monster.stl, color: "#8a56c9", at: [-18, -8, 0]}

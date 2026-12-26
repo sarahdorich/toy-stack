@@ -18,6 +18,7 @@ Stop and check the name before adding any toy. Full rules are in `docs/naming.md
 
 Read `docs/designing.md` first, every time. It has the joint numbers that work, the ones that didn't, and the safety checks.
 
+- For a boy or girl lifter in My Gym, read `docs/my-gym-lifters.md` too. It says what I want, what failed and every size.
 - Start from its numbers. If a joint isn't in there, make a small test piece before the full part.
 - Don't use one kind of joint's numbers for another. That's how the first shark got stuck shut.
 - If a joint changes, check every other toy that uses it.
