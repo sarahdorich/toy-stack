@@ -48,6 +48,8 @@ GROUP = {
     "my-gym/squat-rack-lifting-platform": (405, -85),
     "my-gym/puppy-dog-and-monster-figurines": (55, -385),
     "my-gym/extra-weight-plates": (-60, -385),
+    "note-eating-monster-fidget-toy": (425, -310),
+    "barbell-to-do-list-fidget-toy": (170, -400),
 }
 
 

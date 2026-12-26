@@ -1,0 +1,37 @@
+name: Barbell To-Do List Fidget Toy
+printed: false
+paid: false
+angle: 35
+tilt: 30
+alt: Teal desk rack holding a round gray barbell loaded with red and blue weight plates and green star clips, with three more plates waiting in slots behind it
+
+# what goes on the Toybox listing
+description: >-
+  Lift your to-do list! Stick your tasks on the front, then slide a weight plate onto the barbell every time you finish one. Snap on the star clips when you've lifted all six. Spin the plates and roll the grippy middle while you think. A desk fidget for busy ADHD brains and anyone who loves the gym. It uses the plates and clips from my Mini Barbell & Weight Plates, so print those too.
+tags: [barbell, fidget, desk, adhd, gym, weightlifting, checklist, office]
+special_instructions: >-
+  WARNING: CHOKING HAZARD, small parts. Not for children under 3. That includes the keys, the plates, the clips and the test pieces. You also need one pack each of the big, middle and small plates and one pack of star clips from my Mini Barbell & Weight Plates, but not its bar. Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. Print the bar halves and keys first, with no brim, at the strongest setting your app has. File off any bumps on the two flat sides. Press the key with two dots into the slot in one half, then press the other half on until the flat sides touch all the way along. If it's loose, use three dots. If it won't close, use one dot. Don't force it. Throw away the two spare keys once the bar holds. For a much stronger bar, a grown-up can also put a thin line of super glue on the flat sides, but then it won't come apart. Print the rack fit test next and try the bar and a middle plate in it. The real rack matches two dots. Then print the rack, the plates and the clips. Rest the bar on the rack and stand the plates in the slots at the back, with the big ones in the middle and the small ones on the outside. Stick a 2 x 1.5 inch note on the front. For each finished task, lift a plate up and back and slide it onto the bar, big ones first. Hold the rack or lift the bar out to push on a star clip. Don't bend the bar or lean on it. Throw it away if a piece cracks, because a broken end could be sharp.
+original_source: My own design, https://www.shredstack.net
+license: CC BY-NC 4.0
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/bar-halves-and-keys.stl, color: "#b9bfc8", plate: true}
+  - {file: parts/rack.stl, color: "#1e7f86", angle: 35}
+  - {file: parts/bar-half.stl, color: "#b9bfc8"}
+  - {file: parts/bar-key-3-pack.stl, color: "#b9bfc8", plate: true}
+  - {file: fit-test/rack-fit-test.stl, color: "#1e7f86", plate: true}
+
+finished:
+  - {file: parts/rack.stl, color: "#1e7f86"}
+  - {file: parts/bar-half.stl, color: "#b9bfc8", at: [0, -0.3, 40], rotate: [0, 20, 90]}
+  - {file: parts/bar-half.stl, color: "#b9bfc8", at: [0, -0.3, 40], rotate: [0, 200, 90]}
+  - {file: ../mini-barbell-weight-plates/parts/big-plate.stl, color: "#e23b3b", at: [18.35, -0.3, 40], rotate: [90, 0, 90]}
+  - {file: ../mini-barbell-weight-plates/parts/middle-plate.stl, color: "#2f6fe0", at: [23.45, -0.3, 40], rotate: [90, 0, 90]}
+  - {file: ../mini-barbell-weight-plates/parts/star-clip.stl, color: "#3dbb5c", at: [28.05, -0.3, 40], rotate: [90, 0, 90]}
+  - {file: ../mini-barbell-weight-plates/parts/big-plate.stl, color: "#e23b3b", at: [-18.35, -0.3, 40], rotate: [90, 0, 270]}
+  - {file: ../mini-barbell-weight-plates/parts/star-clip.stl, color: "#3dbb5c", at: [-23.45, -0.3, 40], rotate: [90, 0, 270]}
+  - {file: ../mini-barbell-weight-plates/parts/middle-plate.stl, color: "#2f6fe0", at: [-12.65, 27.8, 18.7], rotate: [90, 0, 270]}
+  - {file: ../mini-barbell-weight-plates/parts/small-plate.stl, color: "#f2b32c", at: [22.35, 27.8, 17.2], rotate: [90, 0, 90]}
+  - {file: ../mini-barbell-weight-plates/parts/small-plate.stl, color: "#f2b32c", at: [-22.35, 27.8, 17.2], rotate: [90, 0, 270]}

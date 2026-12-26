@@ -376,6 +376,58 @@ Not printed yet. Both are on the [tree house](../toys/tree-house-with-swing/). P
 
 On paper the branch takes about 22 N to push in.
 
+### Round bar in two halves with a springy key
+
+Not printed yet. It's on the [barbell to-do list](../toys/barbell-to-do-list-fidget-toy/). A round bar can't print lying down, and one printed standing up snaps easily. So each half prints on its flat side, and the flats hide inside.
+
+| | Size |
+|---|---|
+| Bar | 73.5 mm long, 13 mm in the middle with a 15 mm thumb band, 8 mm at the ends |
+| Slot in each half | 25.4 x 3 mm and 2.6 mm deep, only in the fat part. 0.4 mm wider on each side at the bed |
+| Key | A curved strip 25.1 mm long, 2.4 mm thick and 4.4 mm tall |
+| How far the curve presses in | 0.3 mm. The other two keys are 0.15 and 0.45 |
+| Bevel along the seam | 0.3 mm, so a spread first layer shouldn't leave a lip |
+| Hidden slits in each half | 0.3 mm wide. They're meant to make the slicer add walls, so a light print comes out almost solid |
+
+On paper, with no glue and a light print, it takes 1.4 times 67 N bent over two thumbs and 1.5 times on its very end. If the slicer skips the slits, it's only about 0.9. Super glue should about double it.
+
+### Round bar in an open cradle, and plates in slots
+
+Not printed yet. It's on the same toy's rack.
+
+| | Size |
+|---|---|
+| Cradle | 13.9 mm wide for the 13 mm bar, so 0.45 mm on each side. The test also has 14.2 and 13.6 |
+| Posts | As close to the plates as they'll go, so the bar shouldn't tip out when only one end is loaded |
+| Slot a plate stands in | 0.9 mm wider than the plate, with a round bottom. The test also has 1.2 and 0.6 |
+
+### Drum that turns and clicks
+
+Not printed yet. It's on the [note-eating monster](../toys/note-eating-monster-fidget-toy/).
+
+| | Size |
+|---|---|
+| Neck of the drum | 17 mm in a 17.7 mm notch, so 0.35 mm on each side. The test also has 0.45 and 0.25 |
+| Room around the drum | 0.8 mm |
+| Slot in the drum | 4 mm at the mouth and 3.4 mm at the back. Never 5 mm or more, to keep fingertips out |
+| Click spring | A strip 30.2 mm long, 3.4 mm wide and 1.0 mm thick. The soft one is 0.8 and the firm one is 1.2 |
+| What it clicks on | A six-sided end, 11.4 mm across, with 2 mm round corners |
+
+On paper the spring stretches 0.9% at the middle size, 0.7% on the soft one and 1.1% on the firm one.
+
+### Pins that hold a head on for good
+
+Not printed yet. They're on the same monster, four of them.
+
+| | Size |
+|---|---|
+| Pin | 6.6 x 3.6 mm, with a springy end each way |
+| Socket | 6.9 x 3.95 mm, so 0.15 to 0.18 mm on each side |
+| Springy legs | 1.4 mm thick |
+| Catches | 0.65 mm. The looser pin has 0.55 and the tighter one has 0.75 |
+
+On paper each pin takes about 9 N to push in, and the legs stretch 1.3%. It goes in once and stays.
+
 ### Bars that snap off
 
 Bars of 1.2 x 1.0 mm between parts printed solid and had to be cut. The new ones are 0.8 x 0.6 mm and narrow to 0.45 x 0.4 mm right where they meet the part. They're still being tested.
@@ -412,6 +464,8 @@ These are toys for kids, so check this on every design. It isn't a safety test, 
 - **Tug every piece that sticks out** on the finished print.
 - **Pull harder on paper than a kid would.** The US test for toys for ages 3 to 8 pulls with 15 pounds (67 N). I check arms, posts and fingers at that, at a strong setting and a light one.
 - **Look for anything a kid could fall on.** No bare poles or tall posts. Join two poles into one rounded handle, and keep posts short and round on top.
+- **Look for a gap that closes.** If part of a toy turns or slides past an edge, a finger can get caught. A gap a child can reach should start under 5 mm, or never close below 12 mm. Check it all the way around, with every lid and base off too.
+- **Bend it in your hands on paper.** Check a bar over two thumbs, not just a push on the end.
 - **Strings are 10 inches or shorter, with no loops.** Don't leave a hole that asks for a string.
 - **Poke it on paper.** A toy that stands up should stay up with a light poke from the front, the back and the side.
 
@@ -430,6 +484,9 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 26, 2026 | Note-eating monster | His mouth could have pinched a child's fingertip hard. Caught before printing | It was an open pocket, 13 mm wide, that turned past his lip and closed to about 1.5 mm. I'd only checked if parts would break | A slot 4 mm high, with rounded lips. Check every moving gap with a 5 mm rod, all the way around |
+| Dec 26, 2026 | Barbell to-do list | The round bar could have snapped in the middle when bent over two thumbs. Caught before printing | Two halves with no glue bend one at a time, and the slot for the key was right there. I'd only checked a push on the end | A fat middle, 13 mm where it was 10. Check a bar by bending it in the middle too |
+| Dec 26, 2026 | Barbell to-do list | The ends of the bar were too weak. Caught before printing | The slot for the key ran all the way through them. Stopping it short didn't help by itself, because a light print fills the ends with loose infill | Keep the slot in the fat part, and add thin hidden slits so the slicer lays more walls. I haven't checked that my app does that |
 | Dec 26, 2026 | My Gym squat rack | A thin brace under each hook ended in a sharp point. Caught before printing | I'd only checked if the rack would break, not if it was sharp | Slice every tip on paper, half a millimeter and a millimeter back, and round off anything thin |
 | Dec 26, 2026 | My Gym monster | A hard push on a horn could still break it in a light print. Caught before printing | Likely the thin skin near the tip, because a wider root didn't help much | Short fat horns, and say to use the strongest setting |
 | Dec 26, 2026 | Star clips | They seemed great at first, but they aren't tight enough and fall off easily | Likely the gap. It was only 0.15 mm smaller than the bar, and a bar that prints a little thin uses that up | Make the gap 0.6 mm smaller than the bar, with a slightly thicker ring. I printed it and it fits really well |
