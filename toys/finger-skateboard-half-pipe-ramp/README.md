@@ -10,59 +10,59 @@ A mini fingerboard and a finger scooter with wheels that roll, and a half pipe t
 
 ## Parts
 
-Click a file name to download it.
+Click a file name to download it. They're sorted into `parts/skateboard/`, `parts/scooter/` and `parts/ramp/`.
 
 ### Skateboard
 
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="parts/wheels-and-axle.jpg" width="160" alt="Wheels and axle"> | [wheels-and-axle.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/wheels-and-axle.stl) | 2 | 11 x 11 x 30 mm |
-| <img src="parts/skateboard-deck.jpg" width="160" alt="Skateboard deck"> | [skateboard-deck.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/skateboard-deck.stl) | 1 | 19 x 73 x 28 mm |
+| <img src="parts/skateboard/wheels-and-axle.jpg" width="160" alt="Wheels and axle"> | [wheels-and-axle.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/skateboard/wheels-and-axle.stl) | 2 | 11 x 11 x 30 mm |
+| <img src="parts/skateboard/skateboard-deck.jpg" width="160" alt="Skateboard deck"> | [skateboard-deck.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/skateboard/skateboard-deck.stl) | 1 | 19 x 73 x 28 mm |
 
 There are two more decks that look the same but hold the wheels a little differently. You only need one deck, so let the clip test pick it.
 
 | | File | Use it if the best clip was |
 |---|---|---|
-| <img src="parts/skateboard-deck-snugger.jpg" width="160" alt="Snugger skateboard deck"> | [skateboard-deck-snugger.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/skateboard-deck-snugger.stl) | One dot |
-| <img src="parts/skateboard-deck.jpg" width="160" alt="Skateboard deck"> | [skateboard-deck.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/skateboard-deck.stl) | Two dots |
-| <img src="parts/skateboard-deck-looser.jpg" width="160" alt="Looser skateboard deck"> | [skateboard-deck-looser.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/skateboard-deck-looser.stl) | Three dots |
+| <img src="parts/skateboard/skateboard-deck-snugger.jpg" width="160" alt="Snugger skateboard deck"> | [skateboard-deck-snugger.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/skateboard/skateboard-deck-snugger.stl) | One dot |
+| <img src="parts/skateboard/skateboard-deck.jpg" width="160" alt="Skateboard deck"> | [skateboard-deck.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/skateboard/skateboard-deck.stl) | Two dots |
+| <img src="parts/skateboard/skateboard-deck-looser.jpg" width="160" alt="Looser skateboard deck"> | [skateboard-deck-looser.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/skateboard/skateboard-deck-looser.stl) | Three dots |
 
 ### Scooter
 
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="parts/scooter-small-parts.jpg" width="160" alt="Two scooter wheels, an axle rail, a handlebar and a fit test on one plate"> | [scooter-small-parts.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/scooter-small-parts.stl) | 1, it has two wheels, the axle rail, the handlebar and the fit test | 59 x 64 x 21 mm |
-| <img src="parts/scooter-deck.jpg" width="160" alt="Scooter deck"> | [scooter-deck.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/scooter-deck.stl) | 1 | 42 x 20 x 28 mm |
+| <img src="parts/scooter/scooter-small-parts.jpg" width="160" alt="Two scooter wheels, an axle rail, a handlebar and a fit test on one plate"> | [scooter-small-parts.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/scooter/scooter-small-parts.stl) | 1, it has two wheels, the axle rail, the handlebar and the fit test | 59 x 64 x 21 mm |
+| <img src="parts/scooter/scooter-deck.jpg" width="160" alt="Scooter deck"> | [scooter-deck.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/scooter/scooter-deck.stl) | 1 | 42 x 20 x 28 mm |
 
 That's the whole scooter in two prints! The small parts are here one at a time too, in case you need to print just one again.
 
 | | File | Size |
 |---|---|---|
-| <img src="parts/scooter-wheel.jpg" width="160" alt="Scooter wheel"> | [scooter-wheel.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/scooter-wheel.stl) | 13 x 13 x 6 mm |
-| <img src="parts/scooter-axle-rail.jpg" width="160" alt="Scooter axle rail with two axles"> | [scooter-axle-rail.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/scooter-axle-rail.stl) | 37 x 21 x 3 mm |
-| <img src="parts/scooter-handlebar.jpg" width="160" alt="Scooter handlebar"> | [scooter-handlebar.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/scooter-handlebar.stl) | 22 x 19 x 8 mm |
+| <img src="parts/scooter/scooter-wheel.jpg" width="160" alt="Scooter wheel"> | [scooter-wheel.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/scooter/scooter-wheel.stl) | 13 x 13 x 6 mm |
+| <img src="parts/scooter/scooter-axle-rail.jpg" width="160" alt="Scooter axle rail with two axles"> | [scooter-axle-rail.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/scooter/scooter-axle-rail.stl) | 37 x 21 x 3 mm |
+| <img src="parts/scooter/scooter-handlebar.jpg" width="160" alt="Scooter handlebar"> | [scooter-handlebar.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/scooter/scooter-handlebar.stl) | 22 x 19 x 8 mm |
 | <img src="fit-test/scooter-fit-test.jpg" width="160" alt="Scooter fit test"> | [scooter-fit-test.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/fit-test/scooter-fit-test.stl) | 29 x 20 x 21 mm |
 
 ### Ramp
 
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="parts/ramp-first-half.jpg" width="160" alt="First ramp half"> | [ramp-first-half.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/ramp-first-half.stl) | 1 | 40 x 73 x 50 mm |
-| <img src="parts/ramp-second-half.jpg" width="160" alt="Second ramp half"> | [ramp-second-half.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/ramp-second-half.stl) | 1 | 40 x 73 x 50 mm |
+| <img src="parts/ramp/ramp-first-half.jpg" width="160" alt="First ramp half"> | [ramp-first-half.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/ramp/ramp-first-half.stl) | 1 | 40 x 73 x 50 mm |
+| <img src="parts/ramp/ramp-second-half.jpg" width="160" alt="Second ramp half"> | [ramp-second-half.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/ramp/ramp-second-half.stl) | 1 | 40 x 73 x 50 mm |
 
 There is a looser second ramp half too. Let the seam test pick it.
 
 | | File | Use it if the best piece was |
 |---|---|---|
-| <img src="parts/ramp-second-half.jpg" width="160" alt="Second ramp half"> | [ramp-second-half.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/ramp-second-half.stl) | One dot |
-| <img src="parts/ramp-second-half-looser.jpg" width="160" alt="Looser second ramp half"> | [ramp-second-half-looser.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/ramp-second-half-looser.stl) | Two dots |
+| <img src="parts/ramp/ramp-second-half.jpg" width="160" alt="Second ramp half"> | [ramp-second-half.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/ramp/ramp-second-half.stl) | One dot |
+| <img src="parts/ramp/ramp-second-half-looser.jpg" width="160" alt="Looser second ramp half"> | [ramp-second-half-looser.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/ramp/ramp-second-half-looser.stl) | Two dots |
 
 These clamps are extra. They push onto the open sides of the ramp, across the seam. I made them to rescue my first ramp, because its puzzle edge didn't hold. This ramp shouldn't need them.
 
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="parts/seam-clamps.jpg" width="160" alt="Two seam clamps"> | [seam-clamps.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/seam-clamps.stl) | 1, it has both clamps | 66 x 21 x 13 mm |
-| <img src="parts/seam-clamps-looser.jpg" width="160" alt="Two looser seam clamps"> | [seam-clamps-looser.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/seam-clamps-looser.stl) | Only if the first ones won't go on | 66 x 21 x 13 mm |
+| <img src="parts/ramp/seam-clamps.jpg" width="160" alt="Two seam clamps"> | [seam-clamps.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/ramp/seam-clamps.stl) | 1, it has both clamps | 66 x 21 x 13 mm |
+| <img src="parts/ramp/seam-clamps-looser.jpg" width="160" alt="Two looser seam clamps"> | [seam-clamps-looser.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/finger-skateboard-half-pipe-ramp/parts/ramp/seam-clamps-looser.stl) | Only if the first ones won't go on | 66 x 21 x 13 mm |
 
 ### Fit test
 

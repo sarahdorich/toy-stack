@@ -17,42 +17,42 @@ toybox_pending_url:
 toybox_url:
 
 parts:
-  - {file: parts/wheels-and-axle.stl, color: "#f2c230"}
-  - {file: parts/skateboard-deck.stl, color: "#1e9c97"}
-  - {file: parts/skateboard-deck-snugger.stl, color: "#1e9c97"}
-  - {file: parts/skateboard-deck-looser.stl, color: "#1e9c97"}
-  - {file: parts/ramp-first-half.stl, color: "#e8833a"}
-  - {file: parts/ramp-second-half.stl, color: "#e8833a"}
-  - {file: parts/ramp-second-half-looser.stl, color: "#e8833a"}
-  - {file: parts/seam-clamps.stl, color: "#e8833a", plate: true}
-  - {file: parts/seam-clamps-looser.stl, color: "#e8833a", plate: true}
-  - {file: parts/scooter-small-parts.stl, color: "#f2c230", plate: true}
-  - {file: parts/scooter-wheel.stl, color: "#f2c230"}
-  - {file: parts/scooter-axle-rail.stl, color: "#f2c230"}
-  - {file: parts/scooter-handlebar.stl, color: "#f2c230"}
-  - {file: parts/scooter-deck.stl, color: "#3b6fd4"}
+  - {file: parts/skateboard/wheels-and-axle.stl, color: "#f2c230"}
+  - {file: parts/skateboard/skateboard-deck.stl, color: "#1e9c97"}
+  - {file: parts/skateboard/skateboard-deck-snugger.stl, color: "#1e9c97"}
+  - {file: parts/skateboard/skateboard-deck-looser.stl, color: "#1e9c97"}
+  - {file: parts/ramp/ramp-first-half.stl, color: "#e8833a"}
+  - {file: parts/ramp/ramp-second-half.stl, color: "#e8833a"}
+  - {file: parts/ramp/ramp-second-half-looser.stl, color: "#e8833a"}
+  - {file: parts/ramp/seam-clamps.stl, color: "#e8833a", plate: true}
+  - {file: parts/ramp/seam-clamps-looser.stl, color: "#e8833a", plate: true}
+  - {file: parts/scooter/scooter-small-parts.stl, color: "#f2c230", plate: true}
+  - {file: parts/scooter/scooter-wheel.stl, color: "#f2c230"}
+  - {file: parts/scooter/scooter-axle-rail.stl, color: "#f2c230"}
+  - {file: parts/scooter/scooter-handlebar.stl, color: "#f2c230"}
+  - {file: parts/scooter/scooter-deck.stl, color: "#3b6fd4"}
   - {file: fit-test/wheel-clip-test.stl, color: "#1e9c97"}
   - {file: fit-test/ramp-seam-test.stl, color: "#e8833a", plate: true}
   - {file: fit-test/scooter-fit-test.stl, color: "#3b6fd4"}
   # the first ramp, which these replace
-  - {file: parts/ramp-half.stl, color: "#e8833a"}
-  - {file: parts/ramp-half-1-dot.stl, color: "#e8833a"}
-  - {file: parts/ramp-half-2-dots.stl, color: "#e8833a"}
-  - {file: parts/ramp-half-3-dots.stl, color: "#e8833a"}
-  - {file: parts/ramp-half-4-dots.stl, color: "#e8833a"}
+  - {file: parts/old-ramp/ramp-half.stl, color: "#e8833a"}
+  - {file: parts/old-ramp/ramp-half-1-dot.stl, color: "#e8833a"}
+  - {file: parts/old-ramp/ramp-half-2-dots.stl, color: "#e8833a"}
+  - {file: parts/old-ramp/ramp-half-3-dots.stl, color: "#e8833a"}
+  - {file: parts/old-ramp/ramp-half-4-dots.stl, color: "#e8833a"}
   - {file: fit-test/puzzle-seam-test-2-and-3-dots.stl, color: "#e8833a"}
   - {file: fit-test/puzzle-seam-test-1-and-4-dots.stl, color: "#e8833a"}
   - {file: fit-test/puzzle-seam-test.stl, color: "#e8833a"}
 
 finished:
-  - {file: parts/ramp-first-half.stl, color: "#e8833a", at: [32.7, -25, 19.95], rotate: [0, 270, 270]}
-  - {file: parts/ramp-second-half.stl, color: "#e8833a", at: [-32.78, 25, 19.95], rotate: [0, 270, 90]}
-  - {file: parts/scooter-deck.stl, color: "#3b6fd4", at: [0.07, 0, 7.32]}
-  - {file: parts/scooter-handlebar.stl, color: "#f2c230", at: [7.81, 0, 31.37], rotate: [78, 0, 90]}
-  - {file: parts/scooter-axle-rail.stl, color: "#f2c230", at: [0, -0.55, 12.72], rotate: [0, 180, 0]}
-  - {file: parts/scooter-wheel.stl, color: "#f2c230", at: [16, 3, 11.62], rotate: [90, 0, 0]}
-  - {file: parts/scooter-wheel.stl, color: "#f2c230", at: [-16, 3, 11.62], rotate: [90, 0, 0]}
+  - {file: parts/ramp/ramp-first-half.stl, color: "#e8833a", at: [32.7, -25, 19.95], rotate: [0, 270, 270]}
+  - {file: parts/ramp/ramp-second-half.stl, color: "#e8833a", at: [-32.78, 25, 19.95], rotate: [0, 270, 90]}
+  - {file: parts/scooter/scooter-deck.stl, color: "#3b6fd4", at: [0.07, 0, 7.32]}
+  - {file: parts/scooter/scooter-handlebar.stl, color: "#f2c230", at: [7.81, 0, 31.37], rotate: [78, 0, 90]}
+  - {file: parts/scooter/scooter-axle-rail.stl, color: "#f2c230", at: [0, -0.55, 12.72], rotate: [0, 180, 0]}
+  - {file: parts/scooter/scooter-wheel.stl, color: "#f2c230", at: [16, 3, 11.62], rotate: [90, 0, 0]}
+  - {file: parts/scooter/scooter-wheel.stl, color: "#f2c230", at: [-16, 3, 11.62], rotate: [90, 0, 0]}
   # the skateboard waits on the table in front
-  - {file: parts/skateboard-deck.stl, color: "#1e9c97", at: [0, -66, 11.55], rotate: [0, 270, 270]}
-  - {file: parts/wheels-and-axle.stl, color: "#f2c230", at: [20, -37, 5.5], rotate: [90, 0, 0]}
-  - {file: parts/wheels-and-axle.stl, color: "#f2c230", at: [-20, -37, 5.5], rotate: [90, 0, 0]}
+  - {file: parts/skateboard/skateboard-deck.stl, color: "#1e9c97", at: [0, -66, 11.55], rotate: [0, 270, 270]}
+  - {file: parts/skateboard/wheels-and-axle.stl, color: "#f2c230", at: [20, -37, 5.5], rotate: [90, 0, 0]}
+  - {file: parts/skateboard/wheels-and-axle.stl, color: "#f2c230", at: [-20, -37, 5.5], rotate: [90, 0, 0]}
