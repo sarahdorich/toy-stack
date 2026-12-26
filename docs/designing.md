@@ -120,12 +120,36 @@ Solid legs worked out to over 200 N to push the axle in, far too stiff for a per
 |---|---|
 | 0.2 mm, on a floor made in two halves | Wouldn't go together. I had to cut the plastic back and hammer it, and it still only kind of fits |
 | 0.35 mm, on the [half pipe](../toys/finger-skateboard-half-pipe-ramp/) | Goes together, but it's loose and not snug at all. That was the test piece in one printed ramp half |
-| 0.25, 0.2, 0.15 and 0.1 mm, on the half pipe's second half | Not printed yet. They're 4, 3, 2 and 1 dots on two small test pieces. The lowest 0.6 mm keeps the 0.35 mm gap, so it starts easily |
+| 0.2 mm, on the half pipe's second half | Goes together, on an edge that prints standing up. It still didn't hold, because the hooks were too small |
 | 0.25, 0.3, 0.35 and 0.4 mm | Not printed yet. All four are pockets in one small test block, with one loose tab to try in each |
 
 Likely the first layer made it worse, because both bottom edges were sharp and it spreads there. On the test, the lowest 0.4 mm of the tab is pulled in and the pocket starts 0.4 mm wider.
 
 The floor had two flared tabs, 6 mm tall, that go up into pockets under the other half. It only goes together one way: the half with the pockets drops straight down over the tabs. It can't slide in from the side, so the steps have to say that.
+
+**Don't count on little hooks.** The half pipe's were 3 x 3 mm posts that printed standing up. They came out sunken or missing, and they only caught in one direction.
+
+### Hook that runs the whole width
+
+Not printed yet. It replaced the puzzle edge on the [half pipe](../toys/finger-skateboard-half-pipe-ramp/). It's drawn from the side, so it prints as straight walls. One half hooks up and the other hooks down.
+
+| | Size |
+|---|---|
+| Hook | 3 mm thick and 2 mm tall, in a 5 mm floor |
+| Lean | 15 degrees, so pulling the halves apart presses them together |
+| Gap on each face | 0.12 mm. The looser one is 0.18 |
+| Ridges | 3, each 0.2 mm tall, to take up the rest |
+| Ends | Closed, so the halves can't slip sideways |
+
+### Clamp that pushes onto a ramp
+
+Not printed yet. A pair of these goes over the seam on the open sides of the half pipe. The jaw underneath follows the curve, so the halves can't pull apart.
+
+| | Size |
+|---|---|
+| Room under the ramp | About 0.01 mm |
+| Room on top, under the springy fingers | 0.05 mm |
+| Ridges on the fingers | Press in 0.25 mm. The looser pair is 0.15 |
 
 ### Post, peg or mat that gets glued into a hole
 
@@ -134,7 +158,7 @@ The glue does the holding, but a part still has to stand up straight while it dr
 | | Gap on each side | Result |
 |---|---|---|
 | Square rack feet, 7.6 mm in an 8.4 mm hole | 0.4 mm | Way too loose, and the rack leaned forward. The floor had been cut and hammered, so some of that is likely the floor |
-| Square rack feet, 7.8, 8.0, 8.1 and 8.2 mm in the same hole | 0.3, 0.2, 0.15 and 0.1 mm | Not printed yet. All four are on one small test piece |
+| Square rack feet, 7.8, 8.0, 8.1 and 8.2 mm in the same hole | 0.3, 0.2, 0.15 and 0.1 mm | Not printed yet. A short stick with 8.0 at one end and 8.2 at the other is enough to pick between them |
 | Flat mat that drops into a floor | 0.4 mm | Not printed yet |
 | Round pegs, 4 to 8 mm across | 0.3 to 0.35 mm | Not printed yet |
 
@@ -324,6 +348,7 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 25, 2026 | Half pipe | A snugger puzzle edge went together, but it still didn't hold | The hooks were only 3 mm thick and came out sunken or missing. They also only caught in one direction. I was fixing the gap when the shape was the problem | Check that a joint holds in every direction before changing its gap. Run the hook the whole width, with no little posts |
 | Dec 25, 2026 | Half pipe | The puzzle edge fits, but it's loose | I borrowed 0.35 mm on each side from the sliding lid, and a lid is supposed to slide | Somewhere between 0.2 and 0.35 for a puzzle edge. A gap that slides well is too big for a joint that should stay put |
 | Dec 25, 2026 | Cat with wings and horns | It tipped over backward with a tiny poke. Caught before printing | Not enough of the cat touched the table behind it | The tail wraps farther back and sits flat, like a kickstand. Check a poke from every side |
 | Dec 25, 2026 | Cat with wings and horns | The wings had little strength to spare if the cat was dropped. Caught before printing | They were 5 mm thick, and the layers run across them | About 2 mm thicker from front to back, which takes off about a quarter of the strain on paper and hardly shows from the front |
