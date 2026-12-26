@@ -43,6 +43,8 @@ GROUP = {
     "plyo-box-with-secret-drawer": (95, -285),
     "otter-rowing-machine": (222, -285),
     "toy-figurines/cat-with-wings-and-horns": (310, 10),
+    "toy-figurines/mini-kitten-figurines": (345, -285),
+    "tree-house-with-swing": (-350, -285),
 }
 
 

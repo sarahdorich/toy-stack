@@ -319,6 +319,19 @@ On paper, with the same math for both:
 
 The first tail had almost nothing to spare. **Aim for a tail that breaks at about twice the push it needs, or more.** Print it flat, so the layers run along the tail. A thicker tail bends less before it cracks, so if you make it thicker, make it longer too. Keep the legs inside the body's outline, or they block the tail.
 
+### Branch and floor that click on
+
+Not printed yet. Both are on the [tree house](../toys/tree-house-with-swing/). Print the click test and the branch first.
+
+| | Size |
+|---|---|
+| Springy legs on the branch | 1.7 mm thick, behind a 1.5 mm slit |
+| Catch on each leg | 0.6 mm |
+| Square peg the house clicks onto | 24 mm wide, with 0.55 mm springy bumps in the house's floor |
+| Room for the swing's rings going over the branch | About 0.5 mm all around |
+
+On paper the branch takes about 22 N to push in.
+
 ### Bars that snap off
 
 Bars of 1.2 x 1.0 mm between parts printed solid and had to be cut. The new ones are 0.8 x 0.6 mm and narrow to 0.45 x 0.4 mm right where they meet the part. They're still being tested.
@@ -373,6 +386,10 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 25, 2026 | Tree house | The branch that holds the swing could have snapped with a hard pull. Caught before printing | I'd only checked it at a strong setting, and the STL doesn't carry the setting | Check 67 N at 2 walls and 15% infill. Thin slots inside a part make the printer lay solid plastic there |
+| Dec 25, 2026 | Tree house | The swing's rings would likely have jammed going on. Caught before printing | Only about 0.1 mm of room over the end of the branch | About 0.5 mm all around |
+| Dec 25, 2026 | Mini kittens | The ears came out weak on paper. Caught before printing | Too thin at the bottom, and the layers run across them | About 4 mm thick at the bottom, even on a toy this small |
+| Dec 25, 2026 | Mini kittens | The eyes looked googly. Caught before printing | They had rings and notches, too much detail for a face this small | Big smooth domes. Dot them with a marker for color |
 | Dec 25, 2026 | Finger scooter | The neck could have snapped with a push sideways, and left a sharp stub. Caught before printing | It stood on a strip 8 mm wide between the wheels, and the layers run across it. I'd only checked a push from behind, at a strong setting | Check 67 N sideways, forward and back, at a light setting too. The neck is as wide as the deck now |
 | Dec 25, 2026 | Finger scooter | A push from the side could have knocked a wheel out. Caught before printing | Each wheel sat on two short pins between springy arms | Give each wheel an axle that goes all the way through solid sides |
 | Dec 25, 2026 | Half pipe | A snugger puzzle edge went together, but it still didn't hold | The hooks were only 3 mm thick and came out sunken or missing. They also only caught in one direction. I was fixing the gap when the shape was the problem | Check that a joint holds in every direction before changing its gap. Run the hook the whole width, with no little posts |
