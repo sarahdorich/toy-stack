@@ -24,6 +24,8 @@ Open the toy's `toy.yml` next to the [add a toy page](https://www.make.toys/crea
 
 If it asks for tags, use `tags`. If it asks for a picture, use a photo of a real print. If you only have `finished.jpg`, say it's a 3D render.
 
+The app may offer to turn on supports when you add a model. Untick that every time.
+
 Read it all once more, then submit. Toybox looks at every toy before it goes up, and tells you why if it says no.
 
 ## After you submit
@@ -55,10 +57,10 @@ This says **what other people may do with my design**. It doesn't limit me. It's
 
 | `toy.yml` says | Pick this on the form | What it means |
 |---|---|---|
-| `CC BY-NC 4.0` | Creative Commons, Attribution, NonCommercial | Print it, share it and change it with credit to me, but don't sell it |
+| `CC BY-NC 4.0` | CC Attribution Non-Commercial Share alike | Print it, share it and change it with credit to me, but don't sell it. Changed versions keep the same license |
 | `All Rights Reserved` | All Rights Reserved | Nobody can share, change or sell it without asking me |
 
-**For a toy I share, pick CC BY-NC.** It's the license this repo already uses, so both places say the same thing.
+**For a toy I share, pick CC Attribution Non-Commercial Share alike.** The form doesn't have plain CC BY-NC, and this is the closest one. The form starts on **CC Share Alike**, which lets people sell it, so change it every time.
 
 Some choices look almost the same:
 
@@ -67,9 +69,15 @@ Some choices look almost the same:
 - **CC BY-NC-ND** doesn't let people share a changed version.
 - **CC BY-NC-SA** makes people use the same license on their changed version.
 
-If CC BY-NC isn't on the list, pick All Rights Reserved. I can always open it up later. I can't take a Creative Commons license back from people who already have the file.
+These are all the choices on the form, checked on Dec 27, 2026. All Rights Reserved isn't one of them, so ask Toybox before uploading a toy that needs it. I can't take a Creative Commons license back from people who already have the file.
 
-[SARAH: copy in the exact license choices from the form, so this table matches it word for word]
+- CC Share Alike
+- CC No derivatives
+- CC Attribution
+- CC Non-Commercial Share Alike
+- CC Non-Commercial No Derivatives
+- CC Attribution Non-Commercial No derivatives
+- CC Attribution Non-Commercial Share alike
 
 ## Toys I'm holding
 
@@ -106,4 +114,4 @@ It's printed and shared, so it's ready to go. This is the whole form, copied fro
 
 **License**
 
-    Creative Commons, Attribution, NonCommercial (CC BY-NC 4.0)
+    CC Attribution Non-Commercial Share alike
