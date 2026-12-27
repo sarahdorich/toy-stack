@@ -14,25 +14,26 @@ How much can the gorilla lift? Rest the barbell in its hands and take turns movi
 
 Click a file name to download it.
 
-You also need the bar and plates from the [Mini Barbell & Weight Plates](../my-gym/mini-barbell-weight-plates/), without the star clips.
+You also need the plates from the [Mini Barbell & Weight Plates](../my-gym/mini-barbell-weight-plates/), without the star clips. Use the flat bar here, not the round one from that set. The round one could roll out of the gorilla's hands.
 
 | | File | How many | Size |
 |---|---|---|---|
 | <img src="parts/gorilla.jpg" width="160" alt="Purple gorilla squatting with both hands up"> | [gorilla.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/weightlifting-gorilla-balance-game/parts/gorilla.stl) | 1 | 57 x 44 x 73 mm |
+| <img src="parts/flat-bar.jpg" width="160" alt="Bar with one flat side"> | [flat-bar.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/weightlifting-gorilla-balance-game/parts/flat-bar.stl) | 1 | 13 x 74 x 9 mm |
 
-It's all one piece, and the bar just rests in its hands, so there's no fit test.
+The gorilla is all one piece, and the bar just rests in its hands, so there's no fit test.
 
 ## How to print it
 
-1. Import the file at 100% size and keep the direction it loads in. It prints standing up.
+1. Import each file at 100% size and keep the direction it loads in. The gorilla prints standing up, and the bar prints lying on its flat side.
 2. Set **Support** to **None**. The Toybox app can turn supports on by itself.
-3. Use one color. If your app has a strength or fill setting, use a strong one, for the fingers.
+3. Use one color per print. If your app has a strength or fill setting, use a strong one, for the fingers and the bar.
 
 More in [printing tips](../../docs/printing-tips.md).
 
 ## How to play
 
-1. Put the same plates on both ends of the bar. Rest it in the middle, across both hands.
+1. Put the same plates on both ends of the bar. Rest it in the middle, flat side down, across both hands.
 2. Take turns. On your turn, take one plate off or move one to the other end.
 3. Whoever makes the bar fall loses!
 

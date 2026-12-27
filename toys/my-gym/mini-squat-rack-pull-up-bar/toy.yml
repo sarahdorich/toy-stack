@@ -24,8 +24,8 @@ parts:
 finished:
   - {file: parts/base.stl, color: "#2b4c8c", at: [0, -2, 0]}
   - {file: parts/frame.stl, color: "#f5752a", at: [0, 0, 39.5], rotate: [90, 0, 0]}
-  - {file: ../mini-barbell-weight-plates/parts/bar.stl, color: "#b9bfc8", at: [0, -15.2, 46.17], rotate: [0, 0, 90]}
-  - {file: ../mini-barbell-weight-plates/parts/middle-plate.stl, color: "#2f6fe0", at: [23.5, -15.2, 49], rotate: [90, 0, 90]}
-  - {file: ../mini-barbell-weight-plates/parts/middle-plate.stl, color: "#2f6fe0", at: [-23.5, -15.2, 49], rotate: [90, 0, 270]}
+  - {file: ../mini-barbell-weight-plates/assembled/bar.stl, color: "#b9bfc8", at: [0, -15.2, 51.17], rotate: [90, 0, 0]}
+  - {file: ../mini-barbell-weight-plates/parts/middle-plate.stl, color: "#2f6fe0", at: [28, -15.2, 51.17], rotate: [90, 0, 90]}
+  - {file: ../mini-barbell-weight-plates/parts/middle-plate.stl, color: "#2f6fe0", at: [-28, -15.2, 51.17], rotate: [90, 0, 270]}
   - {file: ../mini-barbell-weight-plates/parts/big-plate.stl, color: "#e23b3b", at: [0, 19.5, 10]}
   - {file: ../mini-barbell-weight-plates/parts/big-plate.stl, color: "#e23b3b", at: [0, 19.5, 15]}

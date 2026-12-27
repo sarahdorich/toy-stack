@@ -47,7 +47,9 @@ GROUP = {
     "toy-figurines/great-white-shark-with-crown": (372, 125),
     "tree-house-with-swing": (-350, -285),
     "my-gym/squat-rack-lifting-platform": (432, -70),
-    "my-gym/puppy-dog-and-monster-figurines": (55, -385),
+    "toy-figurines/yorkie-buddy": (68, -385),
+    "toy-figurines/buddys-toy-monster": (30, -393),
+    "my-gym/girl-lifter": (490, 160),
     "my-gym/extra-weight-plates": (-60, -385),
     "note-eating-monster-fidget-toy": (425, -310),
     "barbell-to-do-list-fidget-toy": (170, -400),
@@ -169,7 +171,7 @@ def render_toy(folder):
     # each part, the way it sits on the printer
     for part in toy["parts"]:
         stl = folder / part["file"]
-        render([(stl, part["color"])], stl.with_suffix(".jpg"), part.get("angle", angle), tilt)
+        render([(stl, part["color"])], stl.with_suffix(".jpg"), part.get("angle", angle), part.get("tilt", tilt))
 
     render(finished_parts(folder), folder / "finished.jpg", angle, tilt)
 

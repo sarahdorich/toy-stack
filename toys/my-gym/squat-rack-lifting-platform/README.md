@@ -87,7 +87,9 @@ The front edge of the big floor is flat, so you can paint your gym's name on it!
 
 It's the same on both floors. The sunken spot is 30.4 mm wide, 34.4 mm front to back and 2 mm deep, with rounded corners (2 mm radius). A lifter's mat should be 30 x 34 mm at most, with corners at least 2 mm round, so there's 0.2 mm of room on each side. I haven't tested that fit yet. There's a finger notch at the front to lift the mat out.
 
-The hooks stop just behind the spot. The top of the hooks is 44 mm above the floor, and the middle of the bar is 47 mm above it.
+The hooks stop just behind the spot. The top of the hooks is 44 mm above the floor, and the middle of the bar is about 48.5 mm above it.
+
+The [Girl Lifter](../girl-lifter/) has a mat that fits this spot on paper.
 
 ## What I learned
 

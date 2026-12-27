@@ -42,6 +42,7 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
       parts/          each STL has a picture with the same name
       fit-test/       small test pieces, when a toy needs them
       photos/         real photos of the printed toy, when I have them
+      pictures/       extra 3D renders, like a toy in use
     docs/
       spec.md         this file
       naming.md       naming rules and how Toybox search works
@@ -62,7 +63,7 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
 
 Figurines go one folder deeper, in `toys/toy-figurines/<toy>/`, with the same files inside. So does everything for the toy gym, in `toys/my-gym/<toy>/`, where each piece is its own toy and people print the ones they want. `toys/my-gym/README.md` is the list of what's there and what to print first, so add new gym equipment to it. The website reads `toys/<toy>/`, so use the longer path there too.
 
-The house kit is bigger, so it has `test-clips/`, `clips/`, `walls/`, `roof/` and `floor/` instead of `parts/`, each with a short README. Its `assembled/` folder is only used for the finished picture.
+The house kit is bigger, so it has `test-clips/`, `clips/`, `walls/`, `roof/` and `floor/` instead of `parts/`, each with a short README. Its `assembled/` folder is only used for the finished picture. The mini barbell, the sloth and the Girl Lifter have one too, for things like a bar without its supports or arms in a pose. Nobody prints those.
 
 The finger skateboard and half pipe is really a few toys in one, so its `parts/` is sorted into `skateboard/`, `scooter/` and `ramp/`. The first ramp, which didn't hold together, is in `old-ramp/`.
 
@@ -73,7 +74,7 @@ The finger skateboard and half pipe is really a few toys in one, so its `parts/`
 | `name` | Store name. Follows [naming.md](naming.md) |
 | `printed` | `true` only if I printed it and it worked |
 | `paid` | `true` keeps the STLs out of git. New toys are `false` unless I say to hold one |
-| `angle`, `tilt` | Camera angle for the pictures, and how far it looks down. Flat toys need more tilt |
+| `angle`, `tilt` | Camera angle for the pictures, and how far it looks down. Flat toys need more tilt. A part can have its own |
 | `alt` | Describes the finished picture for people who can't see it |
 | `description`, `tags`, `special_instructions` | What goes on the Toybox listing |
 | `original_source` | Where the design came from. Toybox asks for it |

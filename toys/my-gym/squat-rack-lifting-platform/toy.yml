@@ -35,12 +35,12 @@ finished:
   - {file: ../mini-barbell-weight-plates/parts/small-plate.stl, color: "#f2b32c", at: [32, 17, 16]}
   - {file: parts/platform.stl, color: "#3a4a63", at: [38, -84, 0]}
   - {file: parts/rack.stl, color: "#2f6fe0", at: [-26, 32.68, 42.75], rotate: [90, 0, 0]}
-  - {file: ../mini-barbell-weight-plates/parts/bar.stl, color: "#b9bfc8", at: [-26, 15.08, 56.2], rotate: [0, 0, 90]}
-  - {file: ../mini-barbell-weight-plates/parts/big-plate.stl, color: "#e23b3b", at: [-2.5, 15.08, 59.03], rotate: [90, 0, 90]}
-  - {file: ../mini-barbell-weight-plates/parts/middle-plate.stl, color: "#2f6fe0", at: [2.5, 15.08, 59.03], rotate: [90, 0, 90]}
-  - {file: ../mini-barbell-weight-plates/parts/star-clip.stl, color: "#3dbb5c", at: [7, 15.08, 59.03], rotate: [90, 0, 90]}
-  - {file: ../mini-barbell-weight-plates/parts/big-plate.stl, color: "#e23b3b", at: [-49.5, 15.08, 59.03], rotate: [90, 0, 270]}
-  - {file: ../mini-barbell-weight-plates/parts/middle-plate.stl, color: "#2f6fe0", at: [-54.5, 15.08, 59.03], rotate: [90, 0, 270]}
-  - {file: ../mini-barbell-weight-plates/parts/star-clip.stl, color: "#3dbb5c", at: [-59, 15.08, 59.03], rotate: [90, 0, 270]}
+  - {file: ../mini-barbell-weight-plates/assembled/bar.stl, color: "#b9bfc8", at: [-26, 15.08, 60.57], rotate: [90, 0, 0]}
+  - {file: ../mini-barbell-weight-plates/parts/big-plate.stl, color: "#e23b3b", at: [2, 15.08, 60.57], rotate: [90, 0, 90]}
+  - {file: ../mini-barbell-weight-plates/parts/middle-plate.stl, color: "#2f6fe0", at: [7, 15.08, 60.57], rotate: [90, 0, 90]}
+  - {file: ../mini-barbell-weight-plates/parts/star-clip.stl, color: "#3dbb5c", at: [11.5, 15.08, 60.57], rotate: [90, 0, 90]}
+  - {file: ../mini-barbell-weight-plates/parts/big-plate.stl, color: "#e23b3b", at: [-54, 15.08, 60.57], rotate: [90, 0, 270]}
+  - {file: ../mini-barbell-weight-plates/parts/middle-plate.stl, color: "#2f6fe0", at: [-59, 15.08, 60.57], rotate: [90, 0, 270]}
+  - {file: ../mini-barbell-weight-plates/parts/star-clip.stl, color: "#3dbb5c", at: [-63.5, 15.08, 60.57], rotate: [90, 0, 270]}
   - {file: ../extra-weight-plates/parts/5-plate.stl, color: "#19a7a0", at: [-10.8, 20.48, 24.4], rotate: [90, 0, 0]}
   - {file: ../extra-weight-plates/parts/5-plate.stl, color: "#19a7a0", at: [-41.2, 20.48, 24.4], rotate: [90, 0, 0]}

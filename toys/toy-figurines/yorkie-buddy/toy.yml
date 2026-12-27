@@ -1,0 +1,22 @@
+name: Yorkie Puppy Dog Figurine
+printed: false
+paid: false
+angle: 20
+alt: Tan and shaggy Yorkie puppy sitting up with big pointy ears
+
+# what goes on the Toybox listing
+description: >-
+  Meet Buddy, a shaggy little Yorkie puppy who sits up all by himself with his ears up! He's a terrier with fluffy fur, a round nose and a happy face. Great for a dollhouse, a toy gym or a desk that needs a dog. He goes with my Grouchy Monster Toy.
+tags: [dog, puppy, yorkie, terrier, animal, pet, figurine, cute]
+special_instructions: >-
+  WARNING: CHOKING HAZARD, small parts. Not for children under 3. Print it at 100% size, in the direction it loads, with Support set to None. Use one color. It's all one piece, so there's nothing to put together. Use the strongest setting your app has. It helps the ears and the tail. Let it cool all the way, then hold it by the body to take it off. Don't pull on the ears. A grown-up should trim any strings or rough edges. Throw it away if an ear or the tail breaks off.
+original_source: My own design, https://www.shredstack.net
+license: CC BY-NC 4.0
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/yorkie-buddy.stl, color: "#c8894f"}
+
+finished:
+  - {file: parts/yorkie-buddy.stl, color: "#c8894f"}

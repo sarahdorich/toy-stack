@@ -8,7 +8,7 @@
 
 A storybook tree house with a swing that really swings! Set a tiny animal on the seat and give it a push, or lift off the leafy roof and move one in. There's a little door and mushroom steps on the trunk. It's about 5 3/4 inches tall.
 
-The kittens in the picture are my [Mini Kitten Figurines](../toy-figurines/mini-kitten-figurines/).
+It fits figures up to about 1 1/4 inches tall. The kittens in the picture are my [Mini Kitten Figurines](../toy-figurines/mini-kitten-figurines/), the first of my Tree House Friends set.
 
 Printed and tested at home. Here's ours, colored in by hand!
 

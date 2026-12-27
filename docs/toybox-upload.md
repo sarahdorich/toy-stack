@@ -26,7 +26,17 @@ If it asks for tags, use `tags`. If it asks for a picture, use a photo of a real
 
 The app may offer to turn on supports when you add a model. Untick that every time.
 
+The print time on the listing adds up every model, spares too. The reindeer bowl and plate take 2:50 together, but the listing says 5:38 because of the two spares.
+
 Read it all once more, then submit. Toybox looks at every toy before it goes up, and tells you why if it says no.
+
+## Toys that go together
+
+Each figurine gets its own listing, so people can search for it. To help them find the rest:
+
+- End every description in the set with the same phrase, like "Part of my Tree House Friends set."
+- Add a photo of the figurine in the tree house. It fits figures up to about 1 1/4 inches tall.
+- With three or four in a set, ask support@toybox.com about a collection.
 
 ## After you submit
 

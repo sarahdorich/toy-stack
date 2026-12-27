@@ -30,10 +30,9 @@ You also need the bar and star clips from the [Mini Barbell & Weight Plates](../
 
 ## How to print them
 
-1. If you haven't yet, print the [fit test](../mini-barbell-weight-plates/#fit-test) from the Mini Barbell. These plates go on the same bar.
-2. Import each file at 100% size and keep the direction it loads in. The plates lie flat.
-3. Set **Support** to **None**. The Toybox app can turn supports on by itself.
-4. Use one color per print.
+1. Import each file at 100% size and keep the direction it loads in. The plates lie flat.
+2. Set **Support** to **None**. The Toybox app can turn supports on by itself.
+3. Use one color per print.
 
 More in [printing tips](../../../docs/printing-tips.md).
 

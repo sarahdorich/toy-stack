@@ -24,7 +24,8 @@ def check_mesh(stl, plate):
     mesh = trimesh.load(stl, force="mesh")
     if not mesh.is_watertight:
         yield "not watertight"
-    pieces = len(mesh.split(only_watertight=False))
+    # a hidden slot inside a part is a shell with negative volume, not another piece
+    pieces = sum(shell.volume > 0 for shell in mesh.split(only_watertight=False))
     if pieces != 1 and not plate:
         yield f"{pieces} separate pieces, expected 1 (or set plate: true)"
     for size, (word, limit) in zip(mesh.extents, BED.items()):

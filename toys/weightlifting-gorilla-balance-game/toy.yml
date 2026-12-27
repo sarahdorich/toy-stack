@@ -7,10 +7,10 @@ alt: Purple gorilla in a sweatband squatting and holding a barbell with red and 
 
 # what goes on the Toybox listing
 description: >-
-  How much can the gorilla lift? Rest the barbell in its hands and take turns moving the weight plates. Whoever makes it fall loses! A balance game for two or more. It uses the bar and plates from my Mini Barbell & Weight Plates, so print those too.
+  How much can the gorilla lift? Rest the barbell in its hands and take turns moving the weight plates. Whoever makes it fall loses! A balance game for two or more. It uses the plates from my Mini Barbell & Weight Plates, so print those too.
 tags: [gorilla, balance, game, weightlifting, barbell, gym, strong, animal]
 special_instructions: >-
-  WARNING: CHOKING HAZARD, small parts. Not for children under 3. That includes the weight plates. You also need the bar and plates from my Mini Barbell & Weight Plates, without the star clips. Print the gorilla at 100% size, in the direction it loads, standing up, with Support set to None. Use one color. Use a strong setting if your app has one, for the fingers. There is nothing to put together. Rest the bar in the middle, across both hands, with the same plates on both ends. Take turns taking one plate off or moving one to the other side. Whoever makes the bar fall loses. A small plate should stay up, and a big plate should tip it. Try the middle plate first, because it's close. Play on a table or a rug and keep faces back when it tips. Throw it away if a finger cracks.
+  WARNING: CHOKING HAZARD, small parts. Not for children under 3. That includes the weight plates. You also need the plates from my Mini Barbell & Weight Plates, without the star clips. Print each part at 100% size, in the direction it loads, with Support set to None. The gorilla stands up and the bar lies on its flat side. Use one color per print. Use a strong setting if your app has one, for the fingers. There is nothing to put together. Use the flat bar that comes with the gorilla, because a round one could roll off. Rest it in the middle, flat side down, across both hands, with the same plates on both ends. Take turns taking one plate off or moving one to the other side. Whoever makes the bar fall loses. A small plate should stay up, and a big plate should tip it. Try the middle plate first, because it's close. Play on a table or a rug and keep faces back when it tips. Throw it away if a finger cracks.
 original_source: My own design, https://www.shredstack.net
 license: CC BY-NC 4.0
 toybox_pending_url:
@@ -18,10 +18,11 @@ toybox_url:
 
 parts:
   - {file: parts/gorilla.stl, color: "#7d5bd0"}
+  - {file: parts/flat-bar.stl, color: "#b9bfc8"}
 
 finished:
   - {file: parts/gorilla.stl, color: "#7d5bd0", at: [0, -1.05, 0]}
-  - {file: ../my-gym/mini-barbell-weight-plates/parts/bar.stl, color: "#b9bfc8", at: [0, 0, 66.17], rotate: [0, 0, 90]}
+  - {file: parts/flat-bar.stl, color: "#b9bfc8", at: [0, 0, 66.17], rotate: [0, 0, 90]}
   - {file: ../my-gym/mini-barbell-weight-plates/parts/big-plate.stl, color: "#e23b3b", at: [23.5, 0, 69], rotate: [90, 0, 90]}
   - {file: ../my-gym/mini-barbell-weight-plates/parts/small-plate.stl, color: "#f2b32c", at: [28.5, 0, 69], rotate: [90, 0, 90]}
   - {file: ../my-gym/mini-barbell-weight-plates/parts/big-plate.stl, color: "#e23b3b", at: [-23.5, 0, 69], rotate: [90, 0, 270]}
