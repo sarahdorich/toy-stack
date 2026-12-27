@@ -8,7 +8,7 @@
 
 A mini barbell with weight plates you can swap! Slide on the big, middle and small plates, then pinch on the star clips to hold them.
 
-**In progress.** The star clips have printed well, but the files might still change.
+**In progress.** I just made the star clips a bit tighter, and I haven't printed the new ones yet.
 
 ## Parts
 
@@ -67,7 +67,7 @@ Each end holds two plates and a clip, or all three plates with no clip.
 
 ## What I learned
 
-My first star clip fell off easily. I printed two tighter ones, and both worked well. This one fit best, so it's the clip here now. It's also the one with two dots in the fit test.
+My first star clip fell off easily. I printed two tighter ones, and both worked well. I still wanted the best one just a bit tighter, so the clip here now is one small step past it. I haven't printed this one yet. It's the one with two dots in the fit test, and the one with one dot is the clip I printed and liked.
 
 The rest was caught before printing. My first bar was 6 mm thick. On paper, a hard push could have snapped it and left a jagged end, so the middle is 10 mm now. The clips started out as solid rings, and those would have come loose because the bar has a flat side. Now they're split, so they spring open and grip.
 

@@ -269,17 +269,17 @@ Not printed yet. These are my starting numbers from the [mini barbell](../toys/m
 
 ### Springy clip on a bar
 
-It's a split ring with five small pads, so only the pads touch the 8 mm bar. I printed all three, and the last one is the winner.
+It's a split ring with five small pads, so only the pads touch the 8 mm bar. I printed the first three. The third was the best, but I wanted it just a bit tighter, so the one in the repo now is one more step.
 
-| | First try | A little tighter | The winner |
-|---|---|---|---|
-| Gap between the pads | 7.85 mm | 7.55 mm | 7.4 mm |
-| Ring | 1.4 mm thick | 1.6 mm | 1.6 mm |
-| Pads | 1.6 mm tall | The same | The same |
-| Split | 3 mm | The same | The same |
-| How it fit | Fell off easily | Worked well | Really good |
-| Hold, on paper | About 1 N | About 4 N | About 6 N |
-| How much the plastic bends, on paper. The limit is 1.5% | 0.2% | 0.6% | 0.8% |
+| | First try | A little tighter | Best so far | Now, not printed yet |
+|---|---|---|---|---|
+| Gap between the pads | 7.85 mm | 7.55 mm | 7.4 mm | 7.25 mm. The test piece also has 7.4 and 7.1 |
+| Ring | 1.4 mm thick | 1.6 mm | 1.6 mm | 1.6 mm |
+| Pads | 1.6 mm tall | The same | The same | The same |
+| Split | 3 mm | The same | The same | The same |
+| How it fit | Fell off easily | Worked well | Really good, but I wanted it a bit tighter | |
+| Hold, on paper | About 1 N | About 4 N | About 6 N | About 7.5 N |
+| How much the plastic bends, on paper. The limit is 1.5% | 0.2% | 0.6% | 0.8% | 1.0% |
 
 ### Lid that twists and locks
 
@@ -491,7 +491,7 @@ Newest first. "Likely" means I haven't proved it.
 | Dec 26, 2026 | Barbell to-do list | The ends of the bar were too weak. Caught before printing | The slot for the key ran all the way through them. Stopping it short didn't help by itself, because a light print fills the ends with loose infill | Keep the slot in the fat part, and add thin hidden slits so the slicer lays more walls. I haven't checked that my app does that |
 | Dec 26, 2026 | My Gym squat rack | A thin brace under each hook ended in a sharp point. Caught before printing | I'd only checked if the rack would break, not if it was sharp | Slice every tip on paper, half a millimeter and a millimeter back, and round off anything thin |
 | Dec 26, 2026 | My Gym monster | A hard push on a horn could still break it in a light print. Caught before printing | Likely the thin skin near the tip, because a wider root didn't help much | Short fat horns, and say to use the strongest setting |
-| Dec 26, 2026 | Star clips | They seemed great at first, but they aren't tight enough and fall off easily | Likely the gap. It was only 0.15 mm smaller than the bar, and a bar that prints a little thin uses that up | Make the gap 0.6 mm smaller than the bar, with a slightly thicker ring. I printed it and it fits really well |
+| Dec 26, 2026 | Star clips | They seemed great at first, but they aren't tight enough and fall off easily | Likely the gap. It was only 0.15 mm smaller than the bar, and a bar that prints a little thin uses that up | Make the gap 0.6 mm smaller than the bar, with a slightly thicker ring. I printed it and it fits really well. I wanted it just a bit tighter, so it's 0.75 mm smaller now, not printed yet |
 | Dec 26, 2026 | My Gym lifter | The arms wouldn't go onto the one-piece body | Likely the first layer closed the pin hole and the groove, which both opened on the bed. The steps also didn't make it clear that a pin holds the arms on | Start openings wider on the bed, print a small shoulder test first, and don't count on glue. See [My Gym lifters](my-gym-lifters.md) |
 | Dec 25, 2026 | My Gym lifter and dog | Figures glued together from small pieces were a mess. The heads fell right off | The neck joint didn't fit tightly, and there were too many tiny pieces for this printer | Print each figure in one piece. It came out way better |
 | Dec 26, 2026 | Finger scooter | I had to start a new print for every wheel and axle | Each small part was its own file | One plate with all the small parts and the test piece. It isn't printed yet |
