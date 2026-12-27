@@ -484,6 +484,8 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 26, 2026 | Great white shark | The two front bottom teeth could have snapped off. Caught before printing | They were about 3 mm tall with little gum behind them. My first test pushed on a different tooth, and that one held | A taller gum behind them. Test every different tooth, not just one |
+| Dec 26, 2026 | Great white shark | He tipped over too easily. Caught before printing | His big head leans out past his body, and he only stood on his belly and tail | A flat puddle about 3 mm tall under him. On paper he can lean about 38 degrees before he goes over. It was 19 |
 | Dec 26, 2026 | Note-eating monster | His mouth could have pinched a child's fingertip hard. Caught before printing | It was an open pocket, 13 mm wide, that turned past his lip and closed to about 1.5 mm. I'd only checked if parts would break | A slot 4 mm high, with rounded lips. Check every moving gap with a 5 mm rod, all the way around |
 | Dec 26, 2026 | Barbell to-do list | The round bar could have snapped in the middle when bent over two thumbs. Caught before printing | Two halves with no glue bend one at a time, and the slot for the key was right there. I'd only checked a push on the end | A fat middle, 13 mm where it was 10. Check a bar by bending it in the middle too |
 | Dec 26, 2026 | Barbell to-do list | The ends of the bar were too weak. Caught before printing | The slot for the key ran all the way through them. Stopping it short didn't help by itself, because a light print fills the ends with loose infill | Keep the slot in the fat part, and add thin hidden slits so the slicer lays more walls. I haven't checked that my app does that |

@@ -44,6 +44,7 @@ GROUP = {
     "otter-rowing-machine": (222, -285),
     "toy-figurines/cat-with-wings-and-horns": (310, 10),
     "toy-figurines/mini-kitten-figurines": (345, -285),
+    "toy-figurines/great-white-shark-with-crown": (372, 125),
     "tree-house-with-swing": (-350, -285),
     "my-gym/squat-rack-lifting-platform": (405, -85),
     "my-gym/puppy-dog-and-monster-figurines": (55, -385),
