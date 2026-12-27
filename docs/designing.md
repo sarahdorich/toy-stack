@@ -496,7 +496,13 @@ Keep the teeth off the spots where hands and plates go. If a bar is too long for
 
 ### Bars that snap off
 
-Bars of 1.2 x 1.0 mm between parts printed solid and had to be cut. The new ones are 0.8 x 0.6 mm and narrow to 0.45 x 0.4 mm right where they meet the part. They worked way better, so every wall pack in the [house kit](../toys/clip-and-build-house-fort-kit/) uses them now.
+Bars of 1.2 x 1.0 mm between parts printed solid and had to be cut. The new ones are 0.8 x 0.6 mm and narrow to 0.45 x 0.4 mm right where they meet the part. They worked way better, so every wall and roof pack in the [house kit](../toys/clip-and-build-house-fort-kit/) uses them now.
+
+- Tiles are 4 mm apart, with 6 bars in each gap.
+- Land each bar on solid wall, away from holes and from the middle of an edge, where the clip goes.
+- Turn each tile so its holes print well standing up. A heart goes upside down, so its point is the ceiling. Raised lines run up and down.
+
+The window, heart window and roof 4-packs aren't printed yet. The window panes break my 5 mm ceiling rule. Each one has a flat top 12.5 mm across, held at both ends, so check that one for drooping.
 
 ## Test before you print the whole thing
 
