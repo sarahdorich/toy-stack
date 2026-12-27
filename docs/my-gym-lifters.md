@@ -61,9 +61,9 @@ A set of new arms with a click pin was started and then stopped. It was never pr
 | Ends of the bar, where the plates go | 8 mm across |
 | Room on the printer | Design to 65 x 75 x 88 mm |
 
-It's the same bar and plates as the [mini barbell](../toys/mini-barbell-weight-plates/), so please don't change them.
+That's the flat-sided bar. It's too tight between the collars for the newer hands, so there's a round bar now too: 10 mm across, 50 mm between the collars, 84 mm long, with small flat spots where the hands go. Both are in the [mini barbell](../toys/my-gym/mini-barbell-weight-plates/), and they use the same plates and clips, so please don't change them.
 
-The [platform](../toys/my-gym/squat-rack-lifting-platform/) has a sunk spot for the mat, 30.4 x 34.4 mm and 2 mm deep, so keep the mat to 30 x 34 mm at most. The rack's hooks stop just behind it, and the middle of a racked bar is 47 mm above the platform. If the mat changes size, the platform has to change too.
+The [small platform and the big two-piece floor](../toys/my-gym/squat-rack-lifting-platform/) both have the same sunk spot for the mat, 30.4 x 34.4 mm and 2 mm deep, so keep the mat to 30 x 34 mm at most. The rack's hooks stop just behind it, and the middle of a racked bar is 47 mm above the floor. If the mat changes size, both floors have to change too.
 
 ## Things to work out
 

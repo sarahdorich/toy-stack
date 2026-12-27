@@ -6,7 +6,7 @@
 
 Two tiny kittens that sit up all by themselves! One has pointy ears, and the other is a tabby with stripes that tips its head. They're each about 1 1/4 inches tall.
 
-**In progress.** I haven't printed these yet, so the files might still change.
+Printed and tested at home. You can see them in the photos of the [Tree House with Swing](../../tree-house-with-swing/).
 
 ## Parts
 
@@ -39,9 +39,9 @@ More in [printing tips](../../../docs/printing-tips.md).
 
 My kid asked for two cute mini kittens.
 
-This was all caught before printing. The ears were too thin at first, so I made them thicker at the bottom. The first eyes had rings and little notches and looked googly. Big smooth domes are cuter, and they should print cleaner at this size.
+A couple of things were caught before printing. The ears were too thin at first, so I made them thicker at the bottom. The first eyes had rings and little notches and looked googly. Big smooth domes are cuter, and they should print cleaner at this size.
 
-I still need to print them and see how the ears and toes come out.
+They turned out fantastic, and they fit the tree house just right.
 
 ## Safety
 

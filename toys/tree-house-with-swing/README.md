@@ -10,7 +10,13 @@ A storybook tree house with a swing that really swings! Set a tiny animal on the
 
 The kittens in the picture are my [Mini Kitten Figurines](../toy-figurines/mini-kitten-figurines/).
 
-**In progress.** I haven't printed this one yet, so the files might still change.
+Printed and tested at home. Here's ours, colored in by hand!
+
+| Front | Side | Back |
+|---|---|---|
+| <img src="photos/front.jpg" width="250" alt="Printed orange tree house with a blue kitten in the house and another on the swing"> | <img src="photos/side.jpg" width="250" alt="The printed tree house from the swing side"> | <img src="photos/back.jpg" width="250" alt="The back of the printed tree house, with a heart cut out of the swing"> |
+
+*These are real photos. I only swapped the background for white and brightened them.*
 
 ## Parts
 
@@ -24,7 +30,7 @@ Click a file name to download it.
 | <img src="parts/leafy-roof.jpg" width="160" alt="Green leafy roof"> | [leafy-roof.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/tree-house-with-swing/parts/leafy-roof.stl) | 1 | 60 x 74 x 28 mm |
 | <img src="parts/tree.jpg" width="160" alt="Brown tree trunk with a door, mushroom steps and a square peg on top"> | [tree.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/tree-house-with-swing/parts/tree.stl) | 1 | 64 x 75 x 80 mm |
 
-### Click test
+### Click test, optional
 
 | | File | How many | Size |
 |---|---|---|---|
@@ -37,9 +43,9 @@ It's two loose pieces, the top of the tree and a bit of the house floor. The rea
 1. Import each file at 100% size and keep the direction it loads in.
 2. Set **Support** to **None**. The Toybox app can turn supports on by itself, and they'd fill in the hole and the slots.
 3. Use one color per print.
-4. Print the click test and the branch first. Both clicks should take a firm push. If one doesn't fit, stop there, because the tree or the house needs a new size.
-5. Print the swing and try it on the branch.
-6. Print the house, the leafy roof and the tree. The tree is the longest one, so stay nearby and don't leave it going overnight.
+4. Print the branch and the swing first, and try the swing on the branch.
+5. The click test takes about 45 minutes. Print it if you want to try both clicks before the long prints. They should take a firm push.
+6. Print the tree, the house and the leafy roof. The tree is the longest one, so stay nearby and don't leave it going overnight.
 7. Have a grown-up trim any strings, mostly in the hole, the slots and the swing's rings.
 
 The rows of thin slots in the branch are supposed to be there. They make it stronger.
@@ -58,11 +64,11 @@ More in [printing tips](../../docs/printing-tips.md).
 
 My kid wanted a tree house for her kittens, with a swing that actually swings.
 
-All of this was caught before printing. The first branch was fine on paper at a strong setting, but a hard pull would have snapped it at an ordinary one. It's much thicker now. The first rings on the swing only had about 0.1 mm of room, so they'd likely have jammed. They have about 0.5 mm now.
+A few things were caught before printing. The first branch was fine on paper at a strong setting, but a hard pull would have snapped it at an ordinary one. It's much thicker now. The first rings on the swing only had about 0.1 mm of room, so they'd likely have jammed. They have about 0.5 mm now.
 
 A fall off a table right onto the tip of the branch could still break it. It's also light, so it tips over with a small push near the top.
 
-I still need to print it and check both clicks.
+It turned out fantastic! The extra colors in the photos were added by hand.
 
 ## Safety
 

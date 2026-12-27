@@ -21,8 +21,8 @@ parts:
 
 finished:
   - {file: parts/gorilla.stl, color: "#7d5bd0", at: [0, -1.05, 0]}
-  - {file: ../mini-barbell-weight-plates/parts/bar.stl, color: "#b9bfc8", at: [0, 0, 66.17], rotate: [0, 0, 90]}
-  - {file: ../mini-barbell-weight-plates/parts/big-plate.stl, color: "#e23b3b", at: [23.5, 0, 69], rotate: [90, 0, 90]}
-  - {file: ../mini-barbell-weight-plates/parts/small-plate.stl, color: "#f2b32c", at: [28.5, 0, 69], rotate: [90, 0, 90]}
-  - {file: ../mini-barbell-weight-plates/parts/big-plate.stl, color: "#e23b3b", at: [-23.5, 0, 69], rotate: [90, 0, 270]}
-  - {file: ../mini-barbell-weight-plates/parts/small-plate.stl, color: "#f2b32c", at: [-28.5, 0, 69], rotate: [90, 0, 270]}
+  - {file: ../my-gym/mini-barbell-weight-plates/parts/bar.stl, color: "#b9bfc8", at: [0, 0, 66.17], rotate: [0, 0, 90]}
+  - {file: ../my-gym/mini-barbell-weight-plates/parts/big-plate.stl, color: "#e23b3b", at: [23.5, 0, 69], rotate: [90, 0, 90]}
+  - {file: ../my-gym/mini-barbell-weight-plates/parts/small-plate.stl, color: "#f2b32c", at: [28.5, 0, 69], rotate: [90, 0, 90]}
+  - {file: ../my-gym/mini-barbell-weight-plates/parts/big-plate.stl, color: "#e23b3b", at: [-23.5, 0, 69], rotate: [90, 0, 270]}
+  - {file: ../my-gym/mini-barbell-weight-plates/parts/small-plate.stl, color: "#f2b32c", at: [-28.5, 0, 69], rotate: [90, 0, 270]}

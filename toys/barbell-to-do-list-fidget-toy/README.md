@@ -21,7 +21,7 @@ Click a file name to download it.
 | <img src="parts/bar-halves-and-keys.jpg" width="160" alt="Two gray bar halves lying flat, next to three small curved keys"> | [bar-halves-and-keys.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/barbell-to-do-list-fidget-toy/parts/bar-halves-and-keys.stl) | 1 | 62 x 74 x 8 mm |
 | <img src="parts/rack.jpg" width="160" alt="Teal rack with a slanted front panel, two cradles and six slots"> | [rack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/barbell-to-do-list-fidget-toy/parts/rack.stl) | 1 | 65 x 75 x 45 mm |
 
-You also need these from the [Mini Barbell & Weight Plates](../mini-barbell-weight-plates/), but not its bar:
+You also need these from the [Mini Barbell & Weight Plates](../my-gym/mini-barbell-weight-plates/), but not its bar:
 
 - 1 big plate 2-pack
 - 1 middle plate 2-pack

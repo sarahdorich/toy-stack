@@ -9,7 +9,7 @@ description: >-
   A mini barbell with weight plates you can swap! Slide on the big, middle and small plates, then pinch on the star clips to hold them. Made for a toy gym, a pretend workout or anyone who loves weightlifting.
 tags: [barbell, weights, gym, workout, fitness, weightlifting, exercise, sports]
 special_instructions: >-
-  WARNING: CHOKING HAZARD, small parts. Not for children under 3. That includes the plates, clips and test pieces. Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. If your app has a strength or fill setting, use a strong one for the bar and clips. Print the fit test first. A grown-up slides the three rings and three clips onto the test bar end. The plates and clips match the ones with two dots. The ring should slide on without pushing, and the clip should push on with a thumb and pull off by hand. Then print the bar, lying flat the way it loads, and the plates and clips. Slide the big plates on first, then the middle ones, then push on a star clip by two of its points. Each end holds two plates and a clip, or all three plates with no clip. Don't put fingers in the plate holes. Throw away any piece that cracks.
+  WARNING: CHOKING HAZARD, small parts. Not for children under 3. That includes the plates, clips and test pieces. Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. If your app has a strength or fill setting, use a strong one for the bar and clips. Print the fit test first. A grown-up slides the three rings and three clips onto the test bar end. The plates and clips match the ones with two dots. The ring should slide on without pushing, and the clip should push on with a thumb and pull off by hand. Then print one bar, lying flat the way it loads, and the plates and clips. The round bar is for a My Gym lifter to hold. It has thin supports built in, so a grown-up should snap those off and smooth any rough bits. Slide the big plates on first, then the middle ones, then push on a star clip by two of its points. Each end holds two plates and a clip, or all three plates with no clip. Don't put fingers in the plate holes. Throw away any piece that cracks.
 original_source: My own design, https://www.shredstack.net
 license: CC BY-NC 4.0
 toybox_pending_url:
@@ -17,6 +17,8 @@ toybox_url:
 
 parts:
   - {file: parts/bar.stl, color: "#b9bfc8"}
+  # one piece, but it has hidden slits inside, which check.py counts as pieces
+  - {file: parts/round-bar.stl, color: "#b9bfc8", plate: true}
   - {file: parts/big-plate-2-pack.stl, color: "#e23b3b", plate: true}
   - {file: parts/middle-plate-2-pack.stl, color: "#2f6fe0", plate: true}
   - {file: parts/small-plate-2-pack.stl, color: "#f2b32c", plate: true}

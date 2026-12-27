@@ -23,10 +23,10 @@ parts:
   - {file: parts/5-plate.stl, color: "#19a7a0"}
 
 finished:
-  - {file: ../../mini-barbell-weight-plates/parts/bar.stl, color: "#b9bfc8", at: [0, 0, 14.17], rotate: [0, 0, 90]}
+  - {file: ../mini-barbell-weight-plates/parts/bar.stl, color: "#b9bfc8", at: [0, 0, 14.17], rotate: [0, 0, 90]}
   - {file: parts/35-plate.stl, color: "#8a56c9", at: [23.5, 0, 17], rotate: [90, 0, 90]}
   - {file: parts/5-plate.stl, color: "#19a7a0", at: [28, 0, 17], rotate: [90, 0, 90]}
-  - {file: ../../mini-barbell-weight-plates/parts/star-clip.stl, color: "#3dbb5c", at: [32, 0, 17], rotate: [90, 0, 90]}
+  - {file: ../mini-barbell-weight-plates/parts/star-clip.stl, color: "#3dbb5c", at: [32, 0, 17], rotate: [90, 0, 90]}
   - {file: parts/35-plate.stl, color: "#8a56c9", at: [-23.5, 0, 17], rotate: [90, 0, 270]}
   - {file: parts/5-plate.stl, color: "#19a7a0", at: [-28, 0, 17], rotate: [90, 0, 270]}
-  - {file: ../../mini-barbell-weight-plates/parts/star-clip.stl, color: "#3dbb5c", at: [-32, 0, 17], rotate: [90, 0, 270]}
+  - {file: ../mini-barbell-weight-plates/parts/star-clip.stl, color: "#3dbb5c", at: [-32, 0, 17], rotate: [90, 0, 270]}

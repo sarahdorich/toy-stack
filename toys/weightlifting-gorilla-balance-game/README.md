@@ -14,7 +14,7 @@ How much can the gorilla lift? Rest the barbell in its hands and take turns movi
 
 Click a file name to download it.
 
-You also need the bar and plates from the [Mini Barbell & Weight Plates](../mini-barbell-weight-plates/), without the star clips.
+You also need the bar and plates from the [Mini Barbell & Weight Plates](../my-gym/mini-barbell-weight-plates/), without the star clips.
 
 | | File | How many | Size |
 |---|---|---|---|

@@ -18,14 +18,14 @@ You also need the plates from the [Mini Barbell & Weight Plates](../mini-barbell
 
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="parts/sled.jpg" width="160" alt="Teal sled with a slot and a plate post"> | [sled.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-gym-push-sled/parts/sled.stl) | 1 | 53 x 74 x 16 mm |
-| <img src="parts/push-handle.jpg" width="160" alt="Yellow rounded handle lying flat"> | [push-handle.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-gym-push-sled/parts/push-handle.stl) | 1 | 46 x 64 x 11 mm |
+| <img src="parts/sled.jpg" width="160" alt="Teal sled with a slot and a plate post"> | [sled.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-gym-push-sled/parts/sled.stl) | 1 | 53 x 74 x 16 mm |
+| <img src="parts/push-handle.jpg" width="160" alt="Yellow rounded handle lying flat"> | [push-handle.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-gym-push-sled/parts/push-handle.stl) | 1 | 46 x 64 x 11 mm |
 
 ### Fit test
 
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="fit-test/tongue-test.jpg" width="160" alt="A short tongue with springy ends and a block with three slots marked with dots"> | [tongue-test.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/mini-gym-push-sled/fit-test/tongue-test.stl) | 1 | 49 x 45 x 11 mm |
+| <img src="fit-test/tongue-test.jpg" width="160" alt="A short tongue with springy ends and a block with three slots marked with dots"> | [tongue-test.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-gym-push-sled/fit-test/tongue-test.stl) | 1 | 49 x 45 x 11 mm |
 
 It's a little tongue and a block with three slots. One dot is the loosest and three dots is the tightest. The real sled matches two dots. The [squat rack](../mini-squat-rack-pull-up-bar/) uses the same test, so you only need to print it once.
 
@@ -38,7 +38,7 @@ It's a little tongue and a block with three slots. One dot is the loosest and th
 5. Print the fit test first. The tongue should go in with a thumb push and pull out by hand.
 6. If two dots wins, print the sled and the handle. If it doesn't, the sled needs a new size first.
 
-More in [printing tips](../../docs/printing-tips.md).
+More in [printing tips](../../../docs/printing-tips.md).
 
 ## How to put it together
 
@@ -60,4 +60,4 @@ I still need to check how the handle fits.
 
 Not for children under 3. The test pieces and most of the plates are small parts and a choking hazard. Pick it up after playing so nobody steps or kneels on the post. This is a home design and hasn't been safety tested. Check each print for loose or sharp bits, and throw it away if a piece cracks, because a broken post could be sharp.
 
-Not affiliated with Toybox. Shared under [CC BY-NC 4.0](../../LICENSE).
+Not affiliated with Toybox. Shared under [CC BY-NC 4.0](../../../LICENSE).

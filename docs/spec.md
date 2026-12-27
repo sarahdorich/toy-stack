@@ -28,6 +28,7 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
 | The two dinosaur volcanoes are one toy with two lids | The volcano file was the same in both |
 | The house kit uses the wall packs with thicker bars | They print well. The `thin-bar` packs are in `walls/` too, but they're still being tested |
 | `floor-tile.stl` and `plain-wall.stl` are the same tile | A parent looking for the floor should find it in `floor/` |
+| All the gym equipment is in `toys/my-gym/` | One place to look when you're printing a gym. Gym-themed toys that aren't equipment, like the kettlebell box and the workout dice, stay in `toys/` |
 | What I learn goes in `docs/designing.md`, with one row in its log for each surprise | A toy's README is for the person printing it. The numbers and mistakes need one home, so the next design starts from them |
 | Every part is an STL, not a 3MF, unless it needs several colors in one piece or parts held in position | 3MF wouldn't make these toys print any better. What I checked is in [file-formats.md](file-formats.md) |
 | No Git LFS | The biggest file is under 7 MB, and plain files are easier to download |
@@ -40,6 +41,7 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
       finished.jpg    the finished toy
       parts/          each STL has a picture with the same name
       fit-test/       small test pieces, when a toy needs them
+      photos/         real photos of the printed toy, when I have them
     docs/
       spec.md         this file
       naming.md       naming rules and how Toybox search works
@@ -58,7 +60,7 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
       render.py       makes the pictures
       check.py        checks everything before it goes in
 
-Figurines go one folder deeper, in `toys/toy-figurines/<toy>/`, with the same files inside. So does the My Gym set, in `toys/my-gym/<toy>/`, where each piece is its own toy and people print the ones they want. The website reads `toys/<toy>/`, so use the longer path there too.
+Figurines go one folder deeper, in `toys/toy-figurines/<toy>/`, with the same files inside. So does everything for the toy gym, in `toys/my-gym/<toy>/`, where each piece is its own toy and people print the ones they want. `toys/my-gym/README.md` is the list of what's there and what to print first, so add new gym equipment to it. The website reads `toys/<toy>/`, so use the longer path there too.
 
 The house kit is bigger, so it has `test-clips/`, `clips/`, `walls/`, `roof/` and `floor/` instead of `parts/`, each with a short README. Its `assembled/` folder is only used for the finished picture.
 
@@ -133,7 +135,7 @@ The [3D printing page](shredstack-3d-printing-page-spec.md) on my site shows the
     https://raw.githubusercontent.com/sarahdorich/toy-stack/main/toys/<toy>/finished.jpg
     https://raw.githubusercontent.com/sarahdorich/toy-stack/main/docs/all-toys.jpg
 
-Those links only work once this repo is public. After that, renaming a toy's folder, moving `finished.jpg` or `all-toys.jpg`, or renaming a field in `toy.yml` breaks the site, so change both together. A new toy only shows up there once its folder name is added to the list in the site's `src/lib/toy-stack.ts`.
+Those links only work once this repo is public. After that, renaming or moving a toy's folder, moving `finished.jpg` or `all-toys.jpg`, or renaming a field in `toy.yml` breaks the site, so change both together. A new toy only shows up there once its folder name is added to the list in the site's `src/lib/toy-stack.ts`.
 
 ## Keeping the lessons current
 

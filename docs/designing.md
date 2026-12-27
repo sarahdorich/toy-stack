@@ -172,6 +172,26 @@ Likely the first layer made it worse, because both bottom edges were sharp and i
 
 The floor had two flared tabs, 6 mm tall, that go up into pockets under the other half. It only goes together one way: the half with the pockets drops straight down over the tabs. It can't slide in from the side, so the steps have to say that.
 
+### Tabs with springy sides that drop together
+
+Not printed yet. It's on the big gym floor for the [squat rack](../toys/my-gym/squat-rack-lifting-platform/), and it replaced that floor's first joint, the 0.2 mm one above.
+
+| | Size |
+|---|---|
+| Tabs | 2 on one half, 11 mm long, 10 mm wide at the seam and 17 mm at the end, 6.4 mm tall |
+| Springy sides | 2.2 mm thick, with a 1 mm slit behind each one. The middle stays solid, so they can't bend too far |
+| Room around each tab | 0.3 mm. The looser half has 0.36 and the tighter one has 0.24 |
+| Ridges | One on each springy side, 0.4 mm, leaning in toward the top so the grip comes at the end |
+| Slope on top of the tabs | 1.8 mm, with a matching one inside the pockets |
+| Room above the tabs | 0.9 mm, because the pocket's flat roof can sag |
+| Bottom edges | Beveled 0.5 to 0.6 mm on both halves, and all along the seam |
+
+On paper it takes about 23 N to press together, or 54 N if the printer runs tight. If it runs loose, it goes together but doesn't grip, and that's what the tighter half is for. The sides bend about 0.6%, or 1.2% if it's tight.
+
+A solid tab has to be right within about 0.05 mm, and my printer can't promise that. Give the extra plastic somewhere to go.
+
+### Little hooks on a puzzle edge
+
 **Don't count on little hooks.** The half pipe's were 3 x 3 mm posts that printed standing up. They came out sunken or missing, and they only caught in one direction.
 
 ### Hook that runs the whole width
@@ -221,15 +241,28 @@ Not printed yet. The rails are wider at the front, so the sign can't pull off fo
 | Letter piece inside the frame | 0.35 mm around the block, 0.4 mm around each letter |
 | Letter piece over the rails | 0.5 mm, so it can sit a little off center and still clear them |
 
-### Rack foot that pushes into a platform
+### Peg that stands in a floor and holds plates
 
-Not printed yet. It's on the [squat rack platform](../toys/my-gym/squat-rack-lifting-platform/), with no glue. One wide foot replaced the two square ones.
+Not printed yet. It's on the same big gym floor. A post that's part of the floor prints standing up, and on paper a 67 N push on the side broke it at about 0.5 times that. Thick walls and holes underneath barely helped, because the layers just pull apart. So the peg is its own piece and prints lying down.
 
 | | Size |
 |---|---|
-| Foot | 39.4 x 12 mm |
-| Slot | 12.4 mm wide and 6.5 mm deep. The test block also has 12.5 and 12.3 |
-| Ridges | 4 on the front, each 0.4 mm |
+| Peg | 8.2 mm across with a flat side, 13 mm above the floor and 8.4 mm in it |
+| Hole | 0.25 mm of room on each side. Loose is fine, because the plates hold it up |
+
+On paper it takes 2.0 times the 67 N push at 13 mm tall. At 17 mm it was 1.4.
+
+### Rack foot that pushes into a platform
+
+It's on both floors of the [squat rack](../toys/my-gym/squat-rack-lifting-platform/), with no glue. One wide foot replaced the two square ones. I printed a short piece of the foot and tried it in three slots. The full rack isn't printed yet.
+
+| Slot, front to back, for a 12 mm foot | Result |
+|---|---|
+| 12.5 mm | Looser |
+| 12.4 mm | My first guess, not as good |
+| 12.3 mm | The winner, on both floors now |
+
+The slot is 6.5 mm deep. The foot is 39.4 mm wide with 4 ridges on the front, each 0.4 mm tall, so they squash about 0.1 mm.
 
 ### Hand that clicks onto a bar
 
@@ -259,7 +292,7 @@ There was about 0.3 mm on each side on paper. Likely the first layer closed it u
 
 ### Weight plate that slides on a bar
 
-Not printed yet. These are my starting numbers from the [mini barbell](../toys/mini-barbell-weight-plates/). The squat rack, push sled and gorilla use the same bar and plates, so they need the same numbers.
+I've printed these and the plates fit well. They're from the [mini barbell](../toys/my-gym/mini-barbell-weight-plates/). The squat rack, push sled and gorilla use the same bar and plates, so they need the same numbers.
 
 | | Size |
 |---|---|
@@ -297,7 +330,7 @@ It has one wide hole and no ridges, so it fits the same at every turn.
 
 ### Drawer with a springy click
 
-Not printed yet. It's on the [plyo box](../toys/plyo-box-with-secret-drawer/).
+Not printed yet. It's on the [plyo box](../toys/my-gym/plyo-box-with-secret-drawer/).
 
 | | Size |
 |---|---|
@@ -309,7 +342,7 @@ On paper it takes about 5 N to push out, and the tab stretches 0.6% at most. Kee
 
 ### Tongue with springy ends
 
-Not printed yet. The [squat rack](../toys/mini-squat-rack-pull-up-bar/) and the [push sled](../toys/mini-gym-push-sled/) both use it, with the same test piece. If this number changes, change both.
+Not printed yet. The [squat rack](../toys/my-gym/mini-squat-rack-pull-up-bar/) and the [push sled](../toys/my-gym/mini-gym-push-sled/) both use it, with the same test piece. If this number changes, change both.
 
 | | Size |
 |---|---|
@@ -323,7 +356,7 @@ On paper it takes about 13 N to push in and stretches 0.5%, or 0.7% if the print
 
 ### Seat that slides on a rail, and a T that drops in
 
-Not printed yet. Both are on the [rowing machine](../toys/otter-rowing-machine/), with 0.35 mm on each side from the sliding lid. The test has 0.45 and 0.25 too. The T has no click. A small ramp carries the rail when you lift the front half.
+Not printed yet. Both are on the [rowing machine](../toys/my-gym/otter-rowing-machine/), with 0.35 mm on each side from the sliding lid. The test has 0.45 and 0.25 too. The T has no click. A small ramp carries the rail when you lift the front half.
 
 ### Strings that something climbs
 
@@ -365,7 +398,7 @@ The first tail had almost nothing to spare. **Aim for a tail that breaks at abou
 
 ### Branch and floor that click on
 
-Not printed yet. Both are on the [tree house](../toys/tree-house-with-swing/). Print the click test and the branch first.
+Both are on the [tree house](../toys/tree-house-with-swing/), and it turned out fantastic. Start here for the next click like this.
 
 | | Size |
 |---|---|
@@ -484,6 +517,11 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 27, 2026 | My Gym squat rack | The tightest slot on the fit test, 12.3 mm, held the rack's foot best | My guess in the middle, 12.4 mm, likely left the ridges with nothing to press on | Let the ridges press in about 0.1 mm. The small test saved me from printing the wrong floor |
+| Dec 27, 2026 | My Gym floor | The small one-piece platform felt too small after I'd had the big floor | I shrank the floor to get rid of a bad joint | Fix the joint and keep the size. Now there are two floors to pick from |
+| Dec 27, 2026 | My Gym floor | The post for spare plates could have snapped off with a hard push. Caught on paper, after I'd printed the first floor | It was a thin post printed standing up, on top of loose infill | Print a peg lying down and drop it into a hole |
+| Dec 27, 2026 | Mini barbell | My lifter's hands didn't fit between the shoulders of the bar | They were 41 mm apart, and I never checked the hands against them | A round bar with 50 mm of room. Check hands against the bar before printing |
+| Dec 26, 2026 | Tree house | The click test took 45 minutes, a long time for a test | It was a big chunk of the tree and the floor | Test only the hole. If the part you'd change is the quick one, skip the test and use the real parts |
 | Dec 26, 2026 | Great white shark | The two front bottom teeth could have snapped off. Caught before printing | They were about 3 mm tall with little gum behind them. My first test pushed on a different tooth, and that one held | A taller gum behind them. Test every different tooth, not just one |
 | Dec 26, 2026 | Great white shark | He tipped over too easily. Caught before printing | His big head leans out past his body, and he only stood on his belly and tail | A flat puddle about 3 mm tall under him. On paper he can lean about 38 degrees before he goes over. It was 19 |
 | Dec 26, 2026 | Note-eating monster | His mouth could have pinched a child's fingertip hard. Caught before printing | It was an open pocket, 13 mm wide, that turned past his lip and closed to about 1.5 mm. I'd only checked if parts would break | A slot 4 mm high, with rounded lips. Check every moving gap with a 5 mm rod, all the way around |

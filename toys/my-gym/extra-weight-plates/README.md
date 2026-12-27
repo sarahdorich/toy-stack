@@ -14,7 +14,7 @@ Two more sizes of plates for your toy gym! The purple ones say 35 and the little
 
 Click a file name to download it.
 
-You also need the bar and star clips from the [Mini Barbell & Weight Plates](../../mini-barbell-weight-plates/). The 45, 25 and 10 plates are there too.
+You also need the bar and star clips from the [Mini Barbell & Weight Plates](../mini-barbell-weight-plates/). The 45, 25 and 10 plates are there too.
 
 | | File | How many | Size |
 |---|---|---|---|
@@ -30,7 +30,7 @@ You also need the bar and star clips from the [Mini Barbell & Weight Plates](../
 
 ## How to print them
 
-1. If you haven't yet, print the [fit test](../../mini-barbell-weight-plates/#fit-test) from the Mini Barbell. These plates go on the same bar.
+1. If you haven't yet, print the [fit test](../mini-barbell-weight-plates/#fit-test) from the Mini Barbell. These plates go on the same bar.
 2. Import each file at 100% size and keep the direction it loads in. The plates lie flat.
 3. Set **Support** to **None**. The Toybox app can turn supports on by itself.
 4. Use one color per print.
