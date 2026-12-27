@@ -41,7 +41,7 @@ jobs:
             -e "s|](../../|](https://github.com/$GITHUB_REPOSITORY/blob/$TAG/|g" \
             -e "s|^Click a file name to download it\.|The files are in this folder.|" \
             "$toy/README.md"
-          zip -r "../$TAG.zip" "$toy" -i '*.stl' '*.jpg' '*/README.md' -x '*/assembled/*'
+          zip -r "../$TAG.zip" "$toy" -i '*.stl' '*.jpg' '*/README.md' -x '*/assembled/*' '*/old-ramp/*'
           cd ..
           gh release create "$TAG" "$TAG.zip" --title "$name ${TAG##*-}" \
             --notes "Download the zip, unzip it, and open the README for printing steps. Not for children under 3: small parts are a choking hazard."

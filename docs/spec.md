@@ -65,7 +65,7 @@ Figurines go one folder deeper, in `toys/toy-figurines/<toy>/`, with the same fi
 
 The house kit is bigger, so it has `test-clips/`, `clips/`, `walls/`, `roof/` and `floor/` instead of `parts/`, each with a short README. Its `assembled/` folder is only used for the finished picture. The mini barbell, the sloth and the Girl Lifter have one too, for things like a bar without its supports or arms in a pose. Nobody prints those.
 
-The finger skateboard and half pipe is really a few toys in one, so its `parts/` is sorted into `skateboard/`, `scooter/` and `ramp/`. The first ramp, which didn't hold together, is in `old-ramp/`.
+The finger skateboard and half pipe is really a few toys in one, so its `parts/` is sorted into `skateboard/`, `scooter/` and `ramp/`. The first ramp, which didn't hold together, is in `old-ramp/` with its test pieces. It isn't listed in `toy.yml`, so it doesn't go on Toybox or in a release.
 
 ## toy.yml
 

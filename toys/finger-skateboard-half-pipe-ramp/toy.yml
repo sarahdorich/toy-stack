@@ -34,15 +34,6 @@ parts:
   - {file: fit-test/wheel-clip-test.stl, color: "#1e9c97"}
   - {file: fit-test/ramp-seam-test.stl, color: "#e8833a", plate: true}
   - {file: fit-test/scooter-fit-test.stl, color: "#3b6fd4"}
-  # the first ramp, which these replace
-  - {file: parts/old-ramp/ramp-half.stl, color: "#e8833a"}
-  - {file: parts/old-ramp/ramp-half-1-dot.stl, color: "#e8833a"}
-  - {file: parts/old-ramp/ramp-half-2-dots.stl, color: "#e8833a"}
-  - {file: parts/old-ramp/ramp-half-3-dots.stl, color: "#e8833a"}
-  - {file: parts/old-ramp/ramp-half-4-dots.stl, color: "#e8833a"}
-  - {file: fit-test/puzzle-seam-test-2-and-3-dots.stl, color: "#e8833a"}
-  - {file: fit-test/puzzle-seam-test-1-and-4-dots.stl, color: "#e8833a"}
-  - {file: fit-test/puzzle-seam-test.stl, color: "#e8833a"}
 
 finished:
   - {file: parts/ramp/ramp-first-half.stl, color: "#e8833a", at: [32.7, -25, 19.95], rotate: [0, 270, 270]}

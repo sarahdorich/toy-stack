@@ -87,7 +87,8 @@ def check_toy(folder, in_git):
             yield stl, "listed in toy.yml but the file is missing"
 
     for stl in sorted(folder.rglob("*.stl")):
-        if "assembled" not in stl.parts and stl not in parts:
+        # these folders hold files nobody should print
+        if not {"assembled", "old-ramp"} & set(stl.parts) and stl not in parts:
             yield stl, "not listed in toy.yml"
 
     # paid can't be missing by accident: check_listing makes sure it's there

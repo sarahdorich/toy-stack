@@ -8,7 +8,7 @@
 
 A strong girl who lifts a real little barbell! Her arms bend at the shoulders and the elbows, and they click into place.
 
-Printed and tested at home.
+**In progress.** I've printed a version of her that works, but not the final one yet, so the files might still change.
 
 ## Parts
 

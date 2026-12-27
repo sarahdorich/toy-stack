@@ -10,7 +10,7 @@ A mini fingerboard and a finger scooter with wheels that roll, and a half pipe t
 
 ## Parts
 
-Click a file name to download it. They're sorted into `parts/skateboard/`, `parts/scooter/` and `parts/ramp/`.
+Click a file name to download it. They're sorted into `parts/skateboard/`, `parts/scooter/` and `parts/ramp/`. Skip `parts/old-ramp/`. That's my first ramp and its test pieces, and it didn't hold together.
 
 ### Skateboard
 

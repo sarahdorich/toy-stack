@@ -15,7 +15,7 @@ This is the main set, in the order I'd print it. Each page has the files and the
 | 3 | **[Extra Plates for Mini Barbell](extra-weight-plates/)** | The 35 and 5 plates |
 | 4 | **[Girl Lifter](girl-lifter/)** | A girl with arms that bend, to lift the barbell |
 
-I'm still making the girl sturdier, and a Boy Lifter comes after that.
+I haven't printed the final girl yet. I'm still making her sturdier, and a Boy Lifter comes after that.
 
 Want someone to watch the workout? The [Yorkie puppy](../toy-figurines/yorkie-buddy/) and his [grouchy monster toy](../toy-figurines/buddys-toy-monster/) are with my other figurines.
 
