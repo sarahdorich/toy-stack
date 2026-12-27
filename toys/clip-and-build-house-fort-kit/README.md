@@ -6,7 +6,7 @@
 
 A building kit of square tiles that clip together, with no glue. Build a house, a dollhouse, a fort or anything you like, then take it apart and start over.
 
-**In progress.** The clips and the plain wall packs have printed well, but I haven't finished a whole house yet, so the files might still change.
+**In progress.** The clips and the plain walls with thin bars have printed well. The heart window and door came out thinner than those walls, so I made every tile that prints flat a little thicker. I haven't printed the thicker ones yet.
 
 The finished house is about 10.8 x 8.2 inches at the walls and 7.7 inches to the roof peak. The walls are 5.1 inches tall inside.
 
@@ -14,13 +14,13 @@ The finished house is about 10.8 x 8.2 inches at the walls and 7.7 inches to the
 
 | Step | Folder | How many prints |
 |---|---|---|
-| 1 | [test-clips](test-clips/) | 1 straight, 1 corner, and 1 `plain-wall.stl` from [walls](walls/) to try them on |
+| 1 | [test-clips](test-clips/) | 1 straight, 1 corner, and `plain-wall-2-pack.stl` and `heart-window-wall.stl` from [walls](walls/) to try them on |
 | 2 | [clips](clips/) | 4 straight packs, 1 corner pack, 1 roof peak pack |
 | 3 | [walls](walls/) | 1 ten-pack and 2 six-packs of plain walls, 5 windows, 1 heart window, 1 door |
 | 4 | [roof](roof/) | 4 side gables, 2 center gables, 20 roof tiles |
 | 5 | [floor](floor/) | Only if you want a floor: 12 tiles, plus 1 more straight clip pack and 2 more corner clip packs |
 
-Without the floor, the house uses 28 wall tiles, 6 gable pieces, 20 roof tiles and 81 clips (70 straight, 8 corner, 3 roof peak). The packs also give you 1 spare plain wall and a few spare clips. Each folder has a picture of every part.
+Without the floor, the house uses 28 wall tiles, 6 gable pieces, 20 roof tiles and 81 clips (70 straight, 8 corner, 3 roof peak). The packs also give you 1 spare plain wall and a few spare clips, plus the 2 walls you tested with. Each folder has a picture of every part.
 
 Start with the test clips. The clip slot was tuned on my printer, and 0.05 mm changed how it fit.
 
@@ -29,7 +29,7 @@ Start with the test clips. The clip slot was tuned on my printer, and 0.05 mm ch
 1. Import each file at 100% size and keep the direction it loads in. The only ones you turn are two of the four side gables, which get flipped upside down.
 2. Set **Support** to **None**. The Toybox app can turn supports on by itself.
 3. Use one color per print.
-4. Try the test clips on a wall tile before you print anything else.
+4. Try the test clips on a plain wall and the heart window wall before you print anything else.
 
 More in [printing tips](../../docs/printing-tips.md).
 
@@ -50,7 +50,8 @@ You can stop after the walls and play with it right away.
 ## What I learned
 
 - Tiny changes matter on a clip, so print the test clips before anything else.
-- The wall packs print well standing up, but the bars between the tiles need snipping. I'm testing a pack with thinner bars that should snap off by hand.
+- Thin bars between the walls worked way better than my first ones, which printed solid and had to be cut. Every pack has the thin ones now.
+- Two tiles can be the same thickness in the file and still print differently. The packs print standing up, and the heart window and door print flat, in layers. Likely that's why those two came out thinner. Flat tiles are 2.8 mm now, and the packs are still 2.5 mm.
 
 ## Safety
 

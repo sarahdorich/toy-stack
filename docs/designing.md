@@ -102,6 +102,8 @@ If something has to lift out, ribs should guide it and not grip it.
 | 2.55 mm | Held, but slipped |
 | 2.50 mm with 0.17 mm ridges on each side | The winner |
 
+**A tile that prints flat comes out thinner than one that prints standing up.** The house kit's heart window and door were 2.5 mm in the file, the same as the plain wall packs, and still came out thinner. Flat tiles are 2.8 mm now, 14 layers, and not printed yet. The packs are still 2.5 mm. 2.8 is my best guess, not a measurement, so try a clip on one tile first. If it's too tight, go to 2.6.
+
 Small ridges beat a smaller gap. They squash a bit going in, so they still work when a part prints unevenly. Keep holes and raised details at least 9 mm from a tile's edge so the clip has room.
 
 ### Axle that snaps in and rolls
@@ -494,7 +496,7 @@ Keep the teeth off the spots where hands and plates go. If a bar is too long for
 
 ### Bars that snap off
 
-Bars of 1.2 x 1.0 mm between parts printed solid and had to be cut. The new ones are 0.8 x 0.6 mm and narrow to 0.45 x 0.4 mm right where they meet the part. They're still being tested.
+Bars of 1.2 x 1.0 mm between parts printed solid and had to be cut. The new ones are 0.8 x 0.6 mm and narrow to 0.45 x 0.4 mm right where they meet the part. They worked way better, so every wall pack in the [house kit](../toys/clip-and-build-house-fort-kit/) uses them now.
 
 ## Test before you print the whole thing
 
@@ -548,6 +550,8 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 27, 2026 | House kit | The heart window and door came out thinner than the plain walls, and all of them were 2.5 mm in the file | Likely the direction they print. Those two print flat, and 2.5 mm isn't a whole number of 0.2 mm layers. The plain walls print standing up | Flat tiles are 2.8 mm now. Use whole layers for anything flat, and compare a flat part to a standing one before printing a lot of them |
+| Dec 27, 2026 | House kit | The thin bars between the walls worked way better than the first ones | They narrow right where they meet the wall | Use thin bars in every pack |
 | Dec 27, 2026 | My Gym lifter | It works! She holds a full bar over her head. I sometimes have to push an arm back in at the shoulder or elbow | Likely the springy parts are small. They had to fit the hole in the body I'd already printed | Leave room for bigger joints before printing a body |
 | Dec 27, 2026 | Mini barbell | The bar came out great, but its stand was hard to pull off. I needed scissors a couple of times | Not sure yet. Likely the ribs stuck to the bar in spots, or the little teeth are still too thick | Try a stand on a small piece before the whole bar, and check that it peels off by hand |
 | Dec 26, 2026 | Mini barbell | The flat side looked odd and made the bar hard to get into a hand | It ran the whole length, so the bar could print lying down | Print a round bar on a snap-off stand, with flats only where the hands go |

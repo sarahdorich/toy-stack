@@ -26,7 +26,8 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
 | This repo is the source of truth for the designs. I upload to Toybox from `toys/` | One place to look, so I never print an old version |
 | `toy.yml` and the pictures here are the only copy | shredstack.net reads them from this repo, so nothing has to be kept in sync |
 | The two dinosaur volcanoes are one toy with two lids | The volcano file was the same in both |
-| The house kit uses the wall packs with thicker bars | They print well. The `thin-bar` packs are in `walls/` too, but they're still being tested |
+| The house kit's wall packs all have thin bars between the walls | They worked way better than the thicker ones, so I took those out |
+| In the house kit, tiles that print flat are 2.8 mm and the packs that print standing up are 2.5 mm | The flat ones came out thinner. The printed plain walls are the guide, and the 2.8 mm tiles aren't printed yet |
 | `floor-tile.stl` and `plain-wall.stl` are the same tile | A parent looking for the floor should find it in `floor/` |
 | All the gym equipment is in `toys/my-gym/` | One place to look when you're printing a gym. Gym-themed toys that aren't equipment, like the kettlebell box and the workout dice, stay in `toys/` |
 | What I learn goes in `docs/designing.md`, with one row in its log for each surprise | A toy's README is for the person printing it. The numbers and mistakes need one home, so the next design starts from them |
@@ -154,7 +155,7 @@ Those links only work once this repo is public. After that, renaming or moving a
 - [ ] Confirm the newest version of each of these printed well, since they changed after the first print: the looser volcano, the mushroom roof with the open hole, and the looser false floor
 - [ ] Finish printing a whole house, then set `printed: true` on the kit
 - [ ] Finish printing the dragon egg and the sleeping cat, then set `printed: true` on each
-- [ ] Decide whether the thinner wall bars snap apart cleanly. If they do, keep only those packs and update the kit README
+- [ ] Print one 2.8 mm heart window wall for the house kit, and check it against a printed plain wall and a test clip before printing the other flat tiles
 - [ ] Upload the first toy to Toybox with [the runbook](toybox-upload.md), and add the form's exact license choices to it
 - [ ] Swap in photos of real prints
 - [ ] Go public (list below)
