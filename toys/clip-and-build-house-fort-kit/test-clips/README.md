@@ -1,6 +1,6 @@
 # Test clips
 
-Print these two first, plus one `plain-wall.stl` from [walls](../walls/). Push the wall tile into each slot. You want a firm thumb push to get it in, and then you should be able to lift the tile by the clip without it sliding out. If it won't go in or falls out, stop here and [tell me about it](https://github.com/sarahdorich/toy-stack/issues/new?template=print-report.yml).
+Print these two first, plus `plain-wall-2-pack.stl` and `heart-window-wall.stl` from [walls](../walls/). The plain walls print standing up and the heart window prints flat, so try both. Push each wall into each slot. You want a firm thumb push to get it in, and then you should be able to lift the tile by the clip without it sliding out. If it won't go in or falls out, stop here and [tell me about it](https://github.com/sarahdorich/toy-stack/issues/new?template=print-report.yml).
 
 Click a file name to download it.
 

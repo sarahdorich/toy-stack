@@ -18,10 +18,13 @@ This is a living document. When a print fails, or a fit surprises me, add a row 
 
 - The Toybox bed is 70 x 80 x 90 mm. Design to 65 x 75 x 88 mm, because the app is fussy near the edges.
 - One color per print. If a toy needs two colors, it needs two parts.
+- Put small parts of the same color on one plate, as many of each as the toy needs, with the test piece too if it fits. Leave about 6 mm between them. Keep the single files for printing one again.
 - No supports. Keep slopes at 45 degrees or steeper, and keep flat ceilings to about 5 mm.
 - Each part is one solid, watertight piece, flat on the bed, saved in the direction it prints.
 - Save it as an STL. Use a 3MF only if one piece has more than one color, or parts have to stay in an exact position together. [STL or 3MF?](file-formats.md) has the reasons, and what to change before adding the first one.
 - Use steps of 0.2 mm for flat toys. That's one layer.
+- Make a little figure one piece: body, head, hair, ears, eyes and feet. Gluing one together from small pieces didn't work.
+- If a hole or groove opens right on the bed, start it wider there. The first layer spreads into it.
 - If two toys share a joint, use the same numbers. Then one fix works for all of them.
 
 ## Numbers for joints
@@ -99,6 +102,8 @@ If something has to lift out, ribs should guide it and not grip it.
 | 2.55 mm | Held, but slipped |
 | 2.50 mm with 0.17 mm ridges on each side | The winner |
 
+**A tile that prints flat comes out thinner than one that prints standing up.** The house kit's heart window and door were 2.5 mm in the file, the same as the plain wall packs, and still came out thinner. Flat tiles are 2.8 mm now, 14 layers, and not printed yet. The packs are still 2.5 mm. 2.8 is my best guess, not a measurement, so try a clip on one tile first. If it's too tight, go to 2.6.
+
 Small ridges beat a smaller gap. They squash a bit going in, so they still work when a part prints unevenly. Keep holes and raised details at least 9 mm from a tile's edge so the clip has room.
 
 ### Axle that snaps in and rolls
@@ -169,6 +174,26 @@ Likely the first layer made it worse, because both bottom edges were sharp and i
 
 The floor had two flared tabs, 6 mm tall, that go up into pockets under the other half. It only goes together one way: the half with the pockets drops straight down over the tabs. It can't slide in from the side, so the steps have to say that.
 
+### Tabs with springy sides that drop together
+
+Not printed yet. It's on the big gym floor for the [squat rack](../toys/my-gym/squat-rack-lifting-platform/), and it replaced that floor's first joint, the 0.2 mm one above.
+
+| | Size |
+|---|---|
+| Tabs | 2 on one half, 11 mm long, 10 mm wide at the seam and 17 mm at the end, 6.4 mm tall |
+| Springy sides | 2.2 mm thick, with a 1 mm slit behind each one. The middle stays solid, so they can't bend too far |
+| Room around each tab | 0.3 mm. The looser half has 0.36 and the tighter one has 0.24 |
+| Ridges | One on each springy side, 0.4 mm, leaning in toward the top so the grip comes at the end |
+| Slope on top of the tabs | 1.8 mm, with a matching one inside the pockets |
+| Room above the tabs | 0.9 mm, because the pocket's flat roof can sag |
+| Bottom edges | Beveled 0.5 to 0.6 mm on both halves, and all along the seam |
+
+On paper it takes about 23 N to press together, or 54 N if the printer runs tight. If it runs loose, it goes together but doesn't grip, and that's what the tighter half is for. The sides bend about 0.6%, or 1.2% if it's tight.
+
+A solid tab has to be right within about 0.05 mm, and my printer can't promise that. Give the extra plastic somewhere to go.
+
+### Little hooks on a puzzle edge
+
 **Don't count on little hooks.** The half pipe's were 3 x 3 mm posts that printed standing up. They came out sunken or missing, and they only caught in one direction.
 
 ### Hook that runs the whole width
@@ -218,6 +243,41 @@ Not printed yet. The rails are wider at the front, so the sign can't pull off fo
 | Letter piece inside the frame | 0.35 mm around the block, 0.4 mm around each letter |
 | Letter piece over the rails | 0.5 mm, so it can sit a little off center and still clear them |
 
+### Peg that stands in a floor and holds plates
+
+Not printed yet. It's on the same big gym floor. A post that's part of the floor prints standing up, and on paper a 67 N push on the side broke it at about 0.5 times that. Thick walls and holes underneath barely helped, because the layers just pull apart. So the peg is its own piece and prints lying down.
+
+| | Size |
+|---|---|
+| Peg | 8.2 mm across with a flat side, 13 mm above the floor and 8.4 mm in it |
+| Hole | 0.25 mm of room on each side. Loose is fine, because the plates hold it up |
+
+On paper it takes 2.0 times the 67 N push at 13 mm tall. At 17 mm it was 1.4.
+
+### Rack foot that pushes into a platform
+
+It's on both floors of the [squat rack](../toys/my-gym/squat-rack-lifting-platform/), with no glue. One wide foot replaced the two square ones. I printed a short piece of the foot and tried it in three slots. The full rack isn't printed yet.
+
+| Slot, front to back, for a 12 mm foot | Result |
+|---|---|
+| 12.5 mm | Looser |
+| 12.4 mm | My first guess, not as good |
+| 12.3 mm | The winner, on both floors now |
+
+The slot is 6.5 mm deep. The foot is 39.4 mm wide with 4 ridges on the front, each 0.4 mm tall, so they squash about 0.1 mm.
+
+### Hand that turns to lock on a bar
+
+This one works. It's on the [Girl Lifter](../toys/my-gym/girl-lifter/). The bar goes in thin side first, and a quarter turn locks it.
+
+| | Size |
+|---|---|
+| Bar, the thin way | 7.83 mm |
+| Bar, the thick way | 10 mm |
+| Opening in the hand | 8.0 mm, easy to get on. 7.7 mm worked but was pretty tight |
+| Hole the bar sits in | 10.44 mm |
+| Fingers | 5 mm thick |
+
 ### Hand that clicks onto a bar
 
 Two springy fingers go around a 10 mm bar that has a flat side. The flat side sits against the palm. Turned the other way, the bar sits too far out and the fingers can't get around it.
@@ -231,28 +291,49 @@ Two springy fingers go around a 10 mm bar that has a flat side. The flat side si
 
 On paper the plastic stretches about 1.4% at the middle size, 1.1% at the lightest and 1.7% at the strongest. About 1.5% is the limit for clicking it in again and again, so pick the lightest one that holds.
 
+### Arms on a little figure
+
+Solved, but still a bit delicate. It's on the [Girl Lifter](../toys/my-gym/girl-lifter/). She holds a full bar over her head. I sometimes have to push an arm back in at the shoulder or the elbow, so I'd like the next one to hold tighter. The whole story is in [My Gym lifters](my-gym-lifters.md).
+
+| Shoulder | First try, wouldn't go on | Works |
+|---|---|---|
+| Pin | 4.65 mm across, with a flat side, held with glue | 5.2 mm across and round, with a groove near each end. It goes in a 5.7 mm hole. The test also had 4.8 and 5.0 |
+| Length of the pin | 34.4 mm | 36.6 mm. It stops about 0.25 mm from the end of the hole in each arm. 32.7 mm was too short, see below |
+| What holds the arm on | Glue | A springy tongue in the arm that drops into the groove in the pin |
+| What holds the pose | Nothing. The curved stop, 1.7 mm wide in a 2.3 mm groove, only kept the arm from turning too far | The ridge on her shoulder sits in a ring in the arm. The ring has deeper spots, and the arm lifts 0.4 mm to turn from one to the next |
+
+| Elbow | Too loose | Works |
+|---|---|---|
+| Room around the 7 mm post, on each side | 0.28 mm | 0.13 mm |
+| Click | 0.38 mm | 0.52 mm |
+
+**Give a pin something to stop against.** My first new pin was 2.2 mm short of the end of its hole. Pushing on the second arm likely shoved the pin deeper into the first one, so there was nothing left for the second arm to grab.
+
+**Arms sit wider than they're drawn.** Her hands were meant to be 40 mm apart, outside edge to outside edge. About half of one hand didn't fit in 41 mm.
+
 ### Weight plate that slides on a bar
 
-Not printed yet. These are my starting numbers from the [mini barbell](../toys/mini-barbell-weight-plates/). The squat rack, push sled and gorilla use the same bar and plates, so they need the same numbers.
+I've printed these and the plates fit well. They're from the [mini barbell](../toys/my-gym/mini-barbell-weight-plates/). The squat rack and push sled use the same bar or plates, so they need the same numbers. The gorilla uses the same plates with my old flat bar, because a round one could roll out of its hands.
 
 | | Size |
 |---|---|
-| End of the bar | 8 mm across, with a flat side for printing |
-| Hole in the plate | 8.7 mm, so 0.35 mm on each side. The test piece also has 8.5 and 8.9 |
+| End of the bar | 8 mm across, and round. My old bar had a flat side for printing |
+| Hole in the plate | 8.7 mm, so 0.35 mm on each side |
 | Middle of the bar | 10 mm across |
 
 ### Springy clip on a bar
 
-Not printed yet. It's a split ring with five small pads, so only the pads touch the 8 mm bar.
+It's a split ring with five small pads, so only the pads touch the 8 mm bar. I printed all four. The third was really good, but I wanted it just a bit tighter, and the fourth is the official one now.
 
-| | Size |
-|---|---|
-| Gap between the pads | 7.85 mm. The test piece also has 7.75 and 7.95 |
-| Ring | 1.4 mm thick |
-| Pads | 1.6 mm tall |
-| Split | 3 mm |
-
-On paper it takes about 17 to 22 N to push on and 4 to 8 N to pull off. If the printer runs tight, the ring could stretch far enough to crack after a few uses, so the test piece comes first.
+| | First try | A little tighter | Almost | The winner |
+|---|---|---|---|---|
+| Gap between the pads | 7.85 mm | 7.55 mm | 7.4 mm | 7.25 mm |
+| Ring | 1.4 mm thick | 1.6 mm | 1.6 mm | 1.6 mm |
+| Pads | 1.6 mm tall | The same | The same | The same |
+| Split | 3 mm | The same | The same | The same |
+| How it fit | Fell off easily | Worked well | Really good, but I wanted it a bit tighter | The keeper |
+| Hold, on paper | About 1 N | About 4 N | About 6 N | About 7.5 N |
+| How much the plastic bends, on paper. The limit is 1.5% | 0.2% | 0.6% | 0.8% | 1.0% |
 
 ### Lid that twists and locks
 
@@ -270,7 +351,7 @@ It has one wide hole and no ridges, so it fits the same at every turn.
 
 ### Drawer with a springy click
 
-Not printed yet. It's on the [plyo box](../toys/plyo-box-with-secret-drawer/).
+Not printed yet. It's on the [plyo box](../toys/my-gym/plyo-box-with-secret-drawer/).
 
 | | Size |
 |---|---|
@@ -282,7 +363,7 @@ On paper it takes about 5 N to push out, and the tab stretches 0.6% at most. Kee
 
 ### Tongue with springy ends
 
-Not printed yet. The [squat rack](../toys/mini-squat-rack-pull-up-bar/) and the [push sled](../toys/mini-gym-push-sled/) both use it, with the same test piece. If this number changes, change both.
+Not printed yet. The [squat rack](../toys/my-gym/mini-squat-rack-pull-up-bar/) and the [push sled](../toys/my-gym/mini-gym-push-sled/) both use it, with the same test piece. If this number changes, change both.
 
 | | Size |
 |---|---|
@@ -296,7 +377,7 @@ On paper it takes about 13 N to push in and stretches 0.5%, or 0.7% if the print
 
 ### Seat that slides on a rail, and a T that drops in
 
-Not printed yet. Both are on the [rowing machine](../toys/otter-rowing-machine/), with 0.35 mm on each side from the sliding lid. The test has 0.45 and 0.25 too. The T has no click. A small ramp carries the rail when you lift the front half.
+Not printed yet. Both are on the [rowing machine](../toys/my-gym/otter-rowing-machine/), with 0.35 mm on each side from the sliding lid. The test has 0.45 and 0.25 too. The T has no click. A small ramp carries the rail when you lift the front half.
 
 ### Strings that something climbs
 
@@ -338,7 +419,7 @@ The first tail had almost nothing to spare. **Aim for a tail that breaks at abou
 
 ### Branch and floor that click on
 
-Not printed yet. Both are on the [tree house](../toys/tree-house-with-swing/). Print the click test and the branch first.
+Both are on the [tree house](../toys/tree-house-with-swing/), and it turned out fantastic. Start here for the next click like this.
 
 | | Size |
 |---|---|
@@ -349,9 +430,73 @@ Not printed yet. Both are on the [tree house](../toys/tree-house-with-swing/). P
 
 On paper the branch takes about 22 N to push in.
 
+### Round bar in two halves with a springy key
+
+Not printed yet. It's on the [barbell to-do list](../toys/barbell-to-do-list-fidget-toy/). A round bar can't print lying down by itself, and one printed standing up snaps easily. So each half prints on its flat side, and the flats hide inside. A [snap-off stand](#snap-off-stand-under-a-round-bar) is the other way to do it.
+
+| | Size |
+|---|---|
+| Bar | 73.5 mm long, 13 mm in the middle with a 15 mm thumb band, 8 mm at the ends |
+| Slot in each half | 25.4 x 3 mm and 2.6 mm deep, only in the fat part. 0.4 mm wider on each side at the bed |
+| Key | A curved strip 25.1 mm long, 2.4 mm thick and 4.4 mm tall |
+| How far the curve presses in | 0.3 mm. The other two keys are 0.15 and 0.45 |
+| Bevel along the seam | 0.3 mm, so a spread first layer shouldn't leave a lip |
+| Hidden slits in each half | 0.3 mm wide. They're meant to make the slicer add walls, so a light print comes out almost solid |
+
+On paper, with no glue and a light print, it takes 1.4 times 67 N bent over two thumbs and 1.5 times on its very end. If the slicer skips the slits, it's only about 0.9. Super glue should about double it.
+
+### Round bar in an open cradle, and plates in slots
+
+Not printed yet. It's on the same toy's rack.
+
+| | Size |
+|---|---|
+| Cradle | 13.9 mm wide for the 13 mm bar, so 0.45 mm on each side. The test also has 14.2 and 13.6 |
+| Posts | As close to the plates as they'll go, so the bar shouldn't tip out when only one end is loaded |
+| Slot a plate stands in | 0.9 mm wider than the plate, with a round bottom. The test also has 1.2 and 0.6 |
+
+### Drum that turns and clicks
+
+Not printed yet. It's on the [note-eating monster](../toys/note-eating-monster-fidget-toy/).
+
+| | Size |
+|---|---|
+| Neck of the drum | 17 mm in a 17.7 mm notch, so 0.35 mm on each side. The test also has 0.45 and 0.25 |
+| Room around the drum | 0.8 mm |
+| Slot in the drum | 4 mm at the mouth and 3.4 mm at the back. Never 5 mm or more, to keep fingertips out |
+| Click spring | A strip 30.2 mm long, 3.4 mm wide and 1.0 mm thick. The soft one is 0.8 and the firm one is 1.2 |
+| What it clicks on | A six-sided end, 11.4 mm across, with 2 mm round corners |
+
+On paper the spring stretches 0.9% at the middle size, 0.7% on the soft one and 1.1% on the firm one.
+
+### Pins that hold a head on for good
+
+Not printed yet. They're on the same monster, four of them.
+
+| | Size |
+|---|---|
+| Pin | 6.6 x 3.6 mm, with a springy end each way |
+| Socket | 6.9 x 3.95 mm, so 0.15 to 0.18 mm on each side |
+| Springy legs | 1.4 mm thick |
+| Catches | 0.65 mm. The looser pin has 0.55 and the tighter one has 0.75 |
+
+On paper each pin takes about 9 N to push in, and the legs stretch 1.3%. It goes in once and stays.
+
+### Snap-off stand under a round bar
+
+Printed, and the bar came out great. The stand was a bit hard to pull off, though, and I needed scissors a couple of times. I'm working on one that comes off by hand. It's under the bar of the [mini barbell](../toys/my-gym/mini-barbell-weight-plates/), so the bar can print lying down with Support set to None.
+
+| | Size |
+|---|---|
+| Foot | 9 mm wide and 0.6 mm thick, as long as the bar |
+| Ribs | 0.8 mm thick, about 3 mm apart. They stop 0.2 mm short of the bar |
+| Teeth that hold the bar | 7, each 0.6 x 0.8 mm where it meets the bar |
+
+Keep the teeth off the spots where hands and plates go. If a bar is too long for the bed, lay it on a slant.
+
 ### Bars that snap off
 
-Bars of 1.2 x 1.0 mm between parts printed solid and had to be cut. The new ones are 0.8 x 0.6 mm and narrow to 0.45 x 0.4 mm right where they meet the part. They're still being tested.
+Bars of 1.2 x 1.0 mm between parts printed solid and had to be cut. The new ones are 0.8 x 0.6 mm and narrow to 0.45 x 0.4 mm right where they meet the part. They worked way better, so every wall pack in the [house kit](../toys/clip-and-build-house-fort-kit/) uses them now.
 
 ## Test before you print the whole thing
 
@@ -385,6 +530,8 @@ These are toys for kids, so check this on every design. It isn't a safety test, 
 - **Tug every piece that sticks out** on the finished print.
 - **Pull harder on paper than a kid would.** The US test for toys for ages 3 to 8 pulls with 15 pounds (67 N). I check arms, posts and fingers at that, at a strong setting and a light one.
 - **Look for anything a kid could fall on.** No bare poles or tall posts. Join two poles into one rounded handle, and keep posts short and round on top.
+- **Look for a gap that closes.** If part of a toy turns or slides past an edge, a finger can get caught. A gap a child can reach should start under 5 mm, or never close below 12 mm. Check it all the way around, with every lid and base off too.
+- **Bend it in your hands on paper.** Check a bar over two thumbs, not just a push on the end.
 - **Strings are 10 inches or shorter, with no loops.** Don't leave a hole that asks for a string.
 - **Poke it on paper.** A toy that stands up should stay up with a light poke from the front, the back and the side.
 
@@ -403,6 +550,29 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 27, 2026 | House kit | The heart window and door came out thinner than the plain walls, and all of them were 2.5 mm in the file | Likely the direction they print. Those two print flat, and 2.5 mm isn't a whole number of 0.2 mm layers. The plain walls print standing up | Flat tiles are 2.8 mm now. Use whole layers for anything flat, and compare a flat part to a standing one before printing a lot of them |
+| Dec 27, 2026 | House kit | The thin bars between the walls worked way better than the first ones | They narrow right where they meet the wall | Use thin bars in every pack |
+| Dec 27, 2026 | My Gym lifter | It works! She holds a full bar over her head. I sometimes have to push an arm back in at the shoulder or elbow | Likely the springy parts are small. They had to fit the hole in the body I'd already printed | Leave room for bigger joints before printing a body |
+| Dec 27, 2026 | Mini barbell | The bar came out great, but its stand was hard to pull off. I needed scissors a couple of times | Not sure yet. Likely the ribs stuck to the bar in spots, or the little teeth are still too thick | Try a stand on a small piece before the whole bar, and check that it peels off by hand |
+| Dec 26, 2026 | Mini barbell | The flat side looked odd and made the bar hard to get into a hand | It ran the whole length, so the bar could print lying down | Print a round bar on a snap-off stand, with flats only where the hands go |
+| Dec 26, 2026 | My Gym lifter | One arm went on great, and the second wouldn't stick at all | Likely the pin. Nothing stopped it from sliding too deep into the first arm | Make the pin reach almost to the end of its hole on both sides |
+| Dec 26, 2026 | My Gym lifter | The best shoulder, elbow, pin and hand were all different sizes on the test | Each joint is its own kind of fit | Put every joint on one test plate in 3 sizes, and pick each one by itself |
+| Dec 27, 2026 | My Gym squat rack | The tightest slot on the fit test, 12.3 mm, held the rack's foot best | My guess in the middle, 12.4 mm, likely left the ridges with nothing to press on | Let the ridges press in about 0.1 mm. The small test saved me from printing the wrong floor |
+| Dec 27, 2026 | My Gym floor | The small one-piece platform felt too small after I'd had the big floor | I shrank the floor to get rid of a bad joint | Fix the joint and keep the size. Now there are two floors to pick from |
+| Dec 27, 2026 | My Gym floor | The post for spare plates could have snapped off with a hard push. Caught on paper, after I'd printed the first floor | It was a thin post printed standing up, on top of loose infill | Print a peg lying down and drop it into a hole |
+| Dec 27, 2026 | Mini barbell | My lifter's hands didn't fit between the shoulders of the bar | They were 41 mm apart, and I never checked the hands against them | A round bar with 50 mm of room. Check hands against the bar before printing |
+| Dec 26, 2026 | Tree house | The click test took 45 minutes, a long time for a test | It was a big chunk of the tree and the floor | Test only the hole. If the part you'd change is the quick one, skip the test and use the real parts |
+| Dec 26, 2026 | Great white shark | The two front bottom teeth could have snapped off. Caught before printing | They were about 3 mm tall with little gum behind them. My first test pushed on a different tooth, and that one held | A taller gum behind them. Test every different tooth, not just one |
+| Dec 26, 2026 | Great white shark | He tipped over too easily. Caught before printing | His big head leans out past his body, and he only stood on his belly and tail | A flat puddle about 3 mm tall under him. On paper he can lean about 38 degrees before he goes over. It was 19 |
+| Dec 26, 2026 | Note-eating monster | His mouth could have pinched a child's fingertip hard. Caught before printing | It was an open pocket, 13 mm wide, that turned past his lip and closed to about 1.5 mm. I'd only checked if parts would break | A slot 4 mm high, with rounded lips. Check every moving gap with a 5 mm rod, all the way around |
+| Dec 26, 2026 | Barbell to-do list | The round bar could have snapped in the middle when bent over two thumbs. Caught before printing | Two halves with no glue bend one at a time, and the slot for the key was right there. I'd only checked a push on the end | A fat middle, 13 mm where it was 10. Check a bar by bending it in the middle too |
+| Dec 26, 2026 | Barbell to-do list | The ends of the bar were too weak. Caught before printing | The slot for the key ran all the way through them. Stopping it short didn't help by itself, because a light print fills the ends with loose infill | Keep the slot in the fat part, and add thin hidden slits so the slicer lays more walls. I haven't checked that my app does that |
+| Dec 26, 2026 | My Gym squat rack | A thin brace under each hook ended in a sharp point. Caught before printing | I'd only checked if the rack would break, not if it was sharp | Slice every tip on paper, half a millimeter and a millimeter back, and round off anything thin |
+| Dec 26, 2026 | My Gym monster | A hard push on a horn could still break it in a light print. Caught before printing | Likely the thin skin near the tip, because a wider root didn't help much | Short fat horns, and say to use the strongest setting |
+| Dec 26, 2026 | Star clips | They seemed great at first, but they aren't tight enough and fall off easily | Likely the gap. It was only 0.15 mm smaller than the bar, and a bar that prints a little thin uses that up | Make the gap 0.6 mm smaller than the bar, with a slightly thicker ring. I printed it and it fits really well. I wanted it just a bit tighter, so it's 0.75 mm smaller now, and that one's the keeper |
+| Dec 26, 2026 | My Gym lifter | The arms wouldn't go onto the one-piece body | Likely the first layer closed the pin hole and the groove, which both opened on the bed. The steps also didn't make it clear that a pin holds the arms on | Start openings wider on the bed, print a small shoulder test first, and don't count on glue. See [My Gym lifters](my-gym-lifters.md) |
+| Dec 25, 2026 | My Gym lifter and dog | Figures glued together from small pieces were a mess. The heads fell right off | The neck joint didn't fit tightly, and there were too many tiny pieces for this printer | Print each figure in one piece. It came out way better |
+| Dec 26, 2026 | Finger scooter | I had to start a new print for every wheel and axle | Each small part was its own file | One plate with all the small parts and the test piece. It isn't printed yet |
 | Dec 26, 2026 | Finger scooter | A pencil poked into an axle hole could have snapped the rail that holds the wheels. Caught before printing | The holes went all the way through, and the axle tips were right there to push on | Close the far end of an axle hole, and leave no gap a fingernail fits in |
 | Dec 25, 2026 | Finger scooter | The wheels didn't turn well, and it was almost as big as the half pipe | Likely the axles, 6 mm in a 14 mm wheel. The sides of the wheels likely rubbed too, with only 0.4 mm of room and a spread first layer. I also never checked its size next to the ramp | Thin axles, let only the middle of a wheel touch, and flare what starts on the bed. Print one wheel in a test piece first. Look at a new part next to what it goes with |
 | Dec 25, 2026 | Tree house | The branch that holds the swing could have snapped with a hard pull. Caught before printing | I'd only checked it at a strong setting, and the STL doesn't carry the setting | Check 67 N at 2 walls and 15% infill. Thin slots inside a part make the printer lay solid plastic there |
@@ -431,8 +601,8 @@ Newest first. "Likely" means I haven't proved it.
 | Dec 24, 2026 | Sleeping cat | The lid was much too tight and wouldn't go all the way on | Likely the ridges. The lid is round, so the ridges on the ring and in the lid only miss each other at some turns. The shark is an oval, so it never had this problem | Smooth ring on round boxes, with ridges only in the lid. Check the fit at every turn, not just one |
 | Dec 24, 2026 | Jumping cat | The tail stuck out past the back feet, so pushing on it would have tipped the cat over. Caught before printing | A push behind the last foot lifts the front | Back feet reach past the spot you push |
 | Dec 24, 2026 | Jumping cat | The first drawing was about 16 minutes on paper, and I wanted 9 or less. Caught before printing | A 1.8 mm body and four chunky feet | I thinned the body to 1.2 mm and added ribs, and that was a mistake. It broke, see above. A longer print beats a broken one |
-| Dec 24, 2026 | Reindeer bowl and plate | The plate filled the bed lying flat, so the bowl wouldn't fit with it. Caught before printing | One bed is only 70 x 80 mm | Stand a flat piece on a wide, straight edge behind the other one. Not printed yet, so watch that it stays put |
-| Dec 24, 2026 | Reindeer bowl and plate | The bowl's antlers could have snapped into small pieces. Caught before printing | 7 to 8 mm thick with 20 mm of antler above, pushed across the layers | About 10 mm at the bottom of an antler |
+| Dec 24, 2026 | Reindeer bowl and plate | The plate filled the bed lying flat, so the bowl wouldn't fit with it. Caught before printing | One bed is only 70 x 80 mm | Stand a flat piece on a wide, straight edge behind the other one. It printed great. The edge touches the bed about 14 mm deep, for a plate 87 mm tall |
+| Dec 24, 2026 | Reindeer bowl and plate | The bowl's antlers could have snapped into small pieces. Caught before printing | 7 to 8 mm thick with 20 mm of antler above, pushed across the layers | About 10 mm at the bottom of an antler. Printed on Dec 24, and very durable |
 | Dec 24, 2026 | Mini barbell | Star clips stretched too far to last. Caught before printing | The ring was too stiff, and it touched the bar all the way around | Thin ring with small pads, so it bends gently |
 | Dec 24, 2026 | Mini barbell | Solid clips would have come loose. Caught before printing | The bar has a flat side, so a round ring only grips at some angles | Split the ring so it springs onto the bar |
 | Dec 24, 2026 | Mini barbell | The bar could have snapped and left a sharp end. Caught before printing | 6 to 8 mm was too thin in the middle | 10 mm in the middle, and print it lying flat |

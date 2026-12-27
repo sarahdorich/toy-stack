@@ -1,0 +1,23 @@
+name: Great White Shark with Crown
+printed: false
+paid: false
+angle: 30
+tilt: 13
+alt: Blue great white shark rearing up with its jaws wide open, showing big teeth, an angry scowl, a chunky crown and a curled tail
+
+# what goes on the Toybox listing
+description: >-
+  The king of the ocean! This scary great white rears up with angry eyes, big teeth, wide open jaws and a chunky crown. It's a whole shark, from its nose to its curled tail, and it's a big figurine that stands up all by itself.
+tags: [shark, king, crown, ocean, sea, scary, animal, figurine]
+special_instructions: >-
+  Print it at 100% size, in the direction it loads, with Support set to None. Use one color. It's all one piece, so there's nothing to print first and nothing to put together. It nearly fills the printer, so check your roll before you start. Pick a stronger setting if the app lets you. Let it cool all the way, then hold it by the body to take it off. Don't pull on the crown, the fins or the tail. A grown-up should trim any strings or rough edges and gently tug the teeth, crown, fins and tail before a kid gets it. Throw it away if a piece breaks off. Keep it out of hot cars and the dishwasher. Not for children under 3, small parts if it breaks.
+original_source: My own design, https://www.shredstack.net
+license: CC BY-NC 4.0
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/shark.stl, color: "#5f8fb4"}
+
+finished:
+  - {file: parts/shark.stl, color: "#5f8fb4"}

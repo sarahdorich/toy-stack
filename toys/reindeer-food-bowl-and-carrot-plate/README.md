@@ -6,7 +6,13 @@
 
 A bowl and plate to leave out for Santa's reindeer on Christmas Eve! A smiling reindeer pops up on each one. The bowl holds reindeer food, and the plate holds a few baby carrots.
 
-**In progress.** I haven't printed this one yet, so the files might still change.
+Printed and tested at home. They turned out fantastic! My kids loved setting them out on Christmas Eve, and it's a new tradition for us.
+
+| Ready for the reindeer | Empty, from above |
+|---|---|
+| <img src="pictures/with-carrots-and-oats.jpg" width="380" alt="The bowl full of oats with red and green sprinkles, next to the plate with three baby carrots, in front of Christmas lights"> | <img src="pictures/hearts-inside.jpg" width="380" alt="The empty plate and bowl from above, each with a raised heart in the middle"> |
+
+*These are 3D renders too.*
 
 ## Parts
 
@@ -40,11 +46,9 @@ Dry oats and cold carrots only. This plastic goes soft with heat, so no hot food
 
 ## What I learned
 
-All of this was caught before printing.
+Lying flat, the plate would have taken up the whole bed. Standing it up leaves room for a bowl that holds a whole packet of oats. The bowl's first antlers were 7 to 8 mm thick, and a hard sideways push could have snapped them. I caught that before printing, and now they're about 10 mm at the bottom.
 
-Lying flat, the plate would have taken up the whole bed. Standing it up leaves room for a bowl that holds a whole packet of oats. The bowl's first antlers were 7 to 8 mm thick, and a hard sideways push could have snapped them. Now they're about 10 mm at the bottom.
-
-I still need to check that the plate stays put while it prints.
+Both pieces printed great together, and they're very durable. The ones I printed had names on them. These files have a big heart there instead, and everything else is the same.
 
 ## Safety
 

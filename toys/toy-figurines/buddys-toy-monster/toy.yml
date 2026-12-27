@@ -1,0 +1,24 @@
+name: Grouchy Monster Toy, Mini & Small
+printed: false
+paid: false
+angle: 20
+alt: Two purple monsters with stubby horns and grumpy frowns, one tiny and one a little bigger
+
+# what goes on the Toybox listing
+description: >-
+  A grouchy little monster with horns, a big frown and a stitched-on patch, like a stuffed animal that's been loved a lot! He comes in two sizes. The mini is smaller than a marble, and the small one is half as big again. He's a puppy's favorite toy in my set, so he goes with my Yorkie Puppy Dog Figurine.
+tags: [monster, mini, tiny, grumpy, cute, creature, figurine, miniature]
+special_instructions: >-
+  WARNING: CHOKING HAZARD. Both sizes are small parts. Not for children under 3, or for anyone who still puts toys in their mouth. Pick a size. Print it at 100% size, in the direction it loads, with Support set to None. Use one color. It's all one piece, so there's nothing to put together. Use the strongest setting your app has. It helps the horns, and the mini's horns can still snap off, so go easy on them. Let it cool all the way, then hold it by the body to take it off. A grown-up should trim any strings or rough edges. Throw it away if a horn breaks off.
+original_source: My own design, https://www.shredstack.net
+license: CC BY-NC 4.0
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/buddys-toy-monster-mini.stl, color: "#8a56c9"}
+  - {file: parts/buddys-toy-monster-small.stl, color: "#8a56c9"}
+
+finished:
+  - {file: parts/buddys-toy-monster-mini.stl, color: "#8a56c9", at: [-10, -2, 0]}
+  - {file: parts/buddys-toy-monster-small.stl, color: "#8a56c9", at: [8, 0, 0]}

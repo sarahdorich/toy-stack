@@ -26,8 +26,10 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
 | This repo is the source of truth for the designs. I upload to Toybox from `toys/` | One place to look, so I never print an old version |
 | `toy.yml` and the pictures here are the only copy | shredstack.net reads them from this repo, so nothing has to be kept in sync |
 | The two dinosaur volcanoes are one toy with two lids | The volcano file was the same in both |
-| The house kit uses the wall packs with thicker bars | They print well. The `thin-bar` packs are in `walls/` too, but they're still being tested |
+| The house kit's wall packs all have thin bars between the walls | They worked way better than the thicker ones, so I took those out |
+| In the house kit, tiles that print flat are 2.8 mm and the packs that print standing up are 2.5 mm | The flat ones came out thinner. The printed plain walls are the guide, and the 2.8 mm tiles aren't printed yet |
 | `floor-tile.stl` and `plain-wall.stl` are the same tile | A parent looking for the floor should find it in `floor/` |
+| All the gym equipment is in `toys/my-gym/` | One place to look when you're printing a gym. Gym-themed toys that aren't equipment, like the kettlebell box and the workout dice, stay in `toys/` |
 | What I learn goes in `docs/designing.md`, with one row in its log for each surprise | A toy's README is for the person printing it. The numbers and mistakes need one home, so the next design starts from them |
 | Every part is an STL, not a 3MF, unless it needs several colors in one piece or parts held in position | 3MF wouldn't make these toys print any better. What I checked is in [file-formats.md](file-formats.md) |
 | No Git LFS | The biggest file is under 7 MB, and plain files are easier to download |
@@ -40,10 +42,14 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
       finished.jpg    the finished toy
       parts/          each STL has a picture with the same name
       fit-test/       small test pieces, when a toy needs them
+      photos/         real photos of the printed toy, when I have them
+      pictures/       extra 3D renders, like a toy in use
     docs/
       spec.md         this file
       naming.md       naming rules and how Toybox search works
       designing.md    joint numbers, safety checks and the lessons log. Read before designing
+      my-gym-lifters.md  what I want from the My Gym lifters, what failed and the sizes
+      my-gym-lifter-body.jpg  render of the first one-piece body, for that page
       file-formats.md  why the parts are STLs, and when to use a 3MF
       printing-tips.md  the short version for anyone printing a toy
       printer-problems.md  what to check when a print goes wrong
@@ -56,9 +62,11 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
       render.py       makes the pictures
       check.py        checks everything before it goes in
 
-Figurines go one folder deeper, in `toys/toy-figurines/<toy>/`, with the same files inside. The website reads `toys/<toy>/`, so use the longer path there too.
+Figurines go one folder deeper, in `toys/toy-figurines/<toy>/`, with the same files inside. So does everything for the toy gym, in `toys/my-gym/<toy>/`, where each piece is its own toy and people print the ones they want. `toys/my-gym/README.md` is the list of what's there and what to print first, so add new gym equipment to it. The website reads `toys/<toy>/`, so use the longer path there too.
 
-The house kit is bigger, so it has `test-clips/`, `clips/`, `walls/`, `roof/` and `floor/` instead of `parts/`, each with a short README. Its `assembled/` folder is only used for the finished picture.
+The house kit is bigger, so it has `test-clips/`, `clips/`, `walls/`, `roof/` and `floor/` instead of `parts/`, each with a short README. Its `assembled/` folder is only used for the finished picture. The mini barbell, the sloth and the Girl Lifter have one too, for things like a bar without its supports or arms in a pose. Nobody prints those.
+
+The finger skateboard and half pipe is really a few toys in one, so its `parts/` is sorted into `skateboard/`, `scooter/` and `ramp/`. The first ramp, which didn't hold together, is in `old-ramp/` with its test pieces. It isn't listed in `toy.yml`, so it doesn't go on Toybox or in a release.
 
 ## toy.yml
 
@@ -67,7 +75,7 @@ The house kit is bigger, so it has `test-clips/`, `clips/`, `walls/`, `roof/` an
 | `name` | Store name. Follows [naming.md](naming.md) |
 | `printed` | `true` only if I printed it and it worked |
 | `paid` | `true` keeps the STLs out of git. New toys are `false` unless I say to hold one |
-| `angle`, `tilt` | Camera angle for the pictures, and how far it looks down. Flat toys need more tilt |
+| `angle`, `tilt` | Camera angle for the pictures, and how far it looks down. Flat toys need more tilt. A part can have its own |
 | `alt` | Describes the finished picture for people who can't see it |
 | `description`, `tags`, `special_instructions` | What goes on the Toybox listing |
 | `original_source` | Where the design came from. Toybox asks for it |
@@ -129,7 +137,7 @@ The [3D printing page](shredstack-3d-printing-page-spec.md) on my site shows the
     https://raw.githubusercontent.com/sarahdorich/toy-stack/main/toys/<toy>/finished.jpg
     https://raw.githubusercontent.com/sarahdorich/toy-stack/main/docs/all-toys.jpg
 
-Those links only work once this repo is public. After that, renaming a toy's folder, moving `finished.jpg` or `all-toys.jpg`, or renaming a field in `toy.yml` breaks the site, so change both together. A new toy only shows up there once its folder name is added to the list in the site's `src/lib/toy-stack.ts`.
+Those links only work once this repo is public. After that, renaming or moving a toy's folder, moving `finished.jpg` or `all-toys.jpg`, or renaming a field in `toy.yml` breaks the site, so change both together. A new toy only shows up there once its folder name is added to the list in the site's `src/lib/toy-stack.ts`.
 
 ## Keeping the lessons current
 
@@ -147,7 +155,7 @@ Those links only work once this repo is public. After that, renaming a toy's fol
 - [ ] Confirm the newest version of each of these printed well, since they changed after the first print: the looser volcano, the mushroom roof with the open hole, and the looser false floor
 - [ ] Finish printing a whole house, then set `printed: true` on the kit
 - [ ] Finish printing the dragon egg and the sleeping cat, then set `printed: true` on each
-- [ ] Decide whether the thinner wall bars snap apart cleanly. If they do, keep only those packs and update the kit README
+- [ ] Print one 2.8 mm heart window wall for the house kit, and check it against a printed plain wall and a test clip before printing the other flat tiles
 - [ ] Upload the first toy to Toybox with [the runbook](toybox-upload.md), and add the form's exact license choices to it
 - [ ] Swap in photos of real prints
 - [ ] Go public (list below)

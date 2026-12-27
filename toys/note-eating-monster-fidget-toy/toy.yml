@@ -1,0 +1,33 @@
+name: Note-Eating Monster Fidget Toy
+printed: false
+paid: false
+angle: 25
+tilt: 18
+alt: Purple monster with two stubby horns, big uneven eyes and a wide smile, with a coral tongue that has a slot in it and a coral knob on his cheek
+
+# what goes on the Toybox listing
+description: >-
+  A hungry little desk monster that eats your sticky notes! When a random thought pops up, write it down, fold it and pop it in his mouth. Roll the knob and he swallows it. Pull off his feet later to read them all. The knob clicks as it turns, so he's a quiet desk fidget between notes too. Made with busy ADHD brains in mind, for thoughts, worries or a to-do list.
+tags: [monster, fidget, desk, adhd, worry, sensory, clicker, office]
+special_instructions: >-
+  WARNING: CHOKING HAZARD, small parts. Not for children under 3. That includes the pins, the springs and the test pieces. A grown-up should put this together and test it. Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. Use the strongest setting your app has. Print the fit test and the pins and springs first. Push one end of each test pin into the block and pick the tightest one that goes in by hand, clicks and won't pull out. Try the three springs under the little knob and pick the click you like. The real pins match two dots. Then print the tongue drum. Fold a 3 inch sticky note in half three times, with the sticky strip holding the last fold shut, and crease it flat. Put it in the slot and turn the slot down. It should fall out by itself. If it does, print the body, the head and the base. Push a pin into each of the four sockets on top of the body until it clicks. Lower the drum in from the top, with the knob on the side that has the round cutout. Lay your spring in the channel on the other side, dots facing in, with the dotted end at the back. Push the head straight down over the pins until all four click. It doesn't come off again. Push the body down onto the base, with the feet in front. To feed him, slide a note all the way in and roll the front of the drum down two clicks. To empty him, hold the body and pull the feet straight down. Before a child gets him, pull the head, the horns and the knob hard, and drop him four times from about 3 feet onto a hard floor. Throw him away if anything but the feet comes loose or cracks. Keep fingers off his tongue while the knob turns.
+original_source: My own design, https://www.shredstack.net
+license: CC BY-NC 4.0
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/body.stl, color: "#7d5bbe"}
+  - {file: parts/head.stl, color: "#7d5bbe"}
+  - {file: parts/tongue-drum-with-knob.stl, color: "#f0695a", angle: 75}
+  - {file: parts/base-with-feet.stl, color: "#5b3f99"}
+  - {file: parts/pins-and-springs.stl, color: "#7d5bbe", plate: true}
+  - {file: parts/looser-pin-4-pack.stl, color: "#7d5bbe", plate: true}
+  - {file: parts/tighter-pin-4-pack.stl, color: "#7d5bbe", plate: true}
+  - {file: fit-test/pin-and-knob-test.stl, color: "#7d5bbe", plate: true}
+
+finished:
+  - {file: parts/base-with-feet.stl, color: "#5b3f99", at: [0, 0.71, 0]}
+  - {file: parts/body.stl, color: "#7d5bbe", at: [0, -3.03, 6]}
+  - {file: parts/head.stl, color: "#7d5bbe", at: [0, -2.78, 50.7]}
+  - {file: parts/tongue-drum-with-knob.stl, color: "#f0695a", at: [41, -4, 41.65], rotate: [90, -15, -90]}

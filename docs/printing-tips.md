@@ -13,7 +13,7 @@ What I've learned about getting parts to fit. If you want to design your own, th
 
 | What | Size |
 |---|---|
-| Clip slot for a 2.5 mm tile | 2.50 mm wide, with 0.17 mm ridges on each side |
+| Clip slot for a 2.5 mm tile that prints standing up | 2.50 mm wide, with 0.17 mm ridges on each side |
 | Ring on a box bottom | 1.2 mm thick, with a tapered top |
 | Gap outside the ring | 0.32 mm |
 | Gap inside the ring | 0.40 mm |

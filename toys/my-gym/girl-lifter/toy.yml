@@ -1,0 +1,35 @@
+name: Girl Lifter
+printed: false
+paid: false
+angle: 24
+tilt: 12
+alt: Yellow girl weightlifter with long wavy hair, standing on a small mat and holding a round barbell with red and blue weight plates over her head
+
+# what goes on the Toybox listing
+description: >-
+  A strong girl who lifts a real little barbell! Bend her arms at the shoulders and elbows to do different lifts, like a poseable gym doll. She holds the bar from my Mini Barbell & Weight Plates, so print that one too. She goes with the rest of my toy gym.
+tags: [girl, weightlifter, doll, gym, weightlifting, workout, figurine, poseable]
+special_instructions: >-
+  WARNING: CHOKING HAZARD, small parts. Not for children under 3. The arms come off, and so do the hands. You also need the bar, plates and clips from my Mini Barbell & Weight Plates. Print each part at 100% size, in the direction it loads, with Support set to None. Use one color per print. Use the strongest setting your app has. Print the arms and pin first. Then print the body, standing up. Clear any strings out of the hole through her shoulders. Push the pin into the open ring side of one upper arm as far as it goes. Slide the pin through her shoulders until the ridge on her shoulder sits inside the ring. Swing the other arm a bit forward and push it onto the pin, while you hold the first one. Push the ring of each hand over the round post at the elbow, flat side facing out. Slide the bar into both hands, flat spots first, then give it a quarter turn to lock it. If an arm or a hand slips, push it back in. Don't use glue or a hammer. Hold her mat down when the bar is loaded, because she can tip. Throw away any piece that cracks.
+original_source: My own design, https://www.shredstack.net
+license: CC BY-NC 4.0
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/body.stl, color: "#f6c945"}
+  - {file: parts/arms-and-pin.stl, color: "#f6c945", angle: 20, tilt: 50, plate: true}
+  - {file: parts/upper-arm.stl, color: "#f6c945", angle: 35, tilt: 40}
+  - {file: parts/hand.stl, color: "#f6c945", angle: 35, tilt: 40}
+  - {file: parts/shoulder-pin.stl, color: "#f6c945", angle: 50, tilt: 30}
+
+finished:
+  - {file: parts/body.stl, color: "#f6c945"}
+  - {file: assembled/arms-overhead.stl, color: "#f6c945"}
+  - {file: ../mini-barbell-weight-plates/assembled/bar.stl, color: "#b9bfc8", at: [0, 4, 84.3], rotate: [90, 0, 0]}
+  - {file: ../mini-barbell-weight-plates/parts/big-plate.stl, color: "#e23b3b", at: [28, 4, 84.3], rotate: [90, 0, 90]}
+  - {file: ../mini-barbell-weight-plates/parts/middle-plate.stl, color: "#2f6fe0", at: [33, 4, 84.3], rotate: [90, 0, 90]}
+  - {file: ../mini-barbell-weight-plates/parts/star-clip.stl, color: "#3dbb5c", at: [37.5, 4, 84.3], rotate: [90, 0, 90]}
+  - {file: ../mini-barbell-weight-plates/parts/big-plate.stl, color: "#e23b3b", at: [-28, 4, 84.3], rotate: [90, 0, 270]}
+  - {file: ../mini-barbell-weight-plates/parts/middle-plate.stl, color: "#2f6fe0", at: [-33, 4, 84.3], rotate: [90, 0, 270]}
+  - {file: ../mini-barbell-weight-plates/parts/star-clip.stl, color: "#3dbb5c", at: [-37.5, 4, 84.3], rotate: [90, 0, 270]}

@@ -1,5 +1,5 @@
 name: Reindeer Food Bowl & Carrot Plate
-printed: false
+printed: true
 paid: false
 angle: 12
 tilt: 38
@@ -7,13 +7,13 @@ alt: Brown bowl with a smiling reindeer peeking over the back, next to a matchin
 
 # what goes on the Toybox listing
 description: >-
-  A bowl and plate to leave out for Santa's reindeer on Christmas Eve! A smiling reindeer peeks over each one, with a heart in the middle. Fill the bowl with oats or reindeer food, and put baby carrots on the plate. Both print at the same time.
+  A bowl and plate to leave out for Santa's reindeer on Christmas Eve! A smiling reindeer peeks over each one, with a heart in the middle. Fill the bowl with oats or reindeer food, and put baby carrots on the plate. Both print at the same time. The pictures are 3D renders.
 tags: [reindeer, christmas, santa, bowl, plate, carrot, holiday, antlers]
 special_instructions: >-
-  Print at 100% size, in the direction it loads, with Support set to None. Use one color. The bowl and plate print together in one file, and the plate prints standing up. Start with a clean bed, watch the first few layers stick, and stop the print if the plate wobbles. There is nothing to put together. Dry oats and cold carrots only. No hot food, microwave or dishwasher, and keep it away from candles and the fireplace. It isn't food safe, so don't eat from it. Not for children under 3, small parts if an antler breaks.
+  Print at 100% size, in the direction it loads, with Support set to None. Use one color. Print the bowl and plate file, which has both pieces. The plate prints standing up. The separate bowl and plate files are spares, for printing one again. Start with a clean bed, watch the first few layers stick, and stop the print if the plate wobbles. There is nothing to put together. Dry oats and cold carrots only. No hot food, microwave or dishwasher, and keep it away from candles and the fireplace. It isn't food safe, so don't eat from it. Not for children under 3, small parts if an antler breaks.
 original_source: My own design, https://www.shredstack.net
 license: CC BY-NC 4.0
-toybox_pending_url:
+toybox_pending_url: https://www.make.toys/creator-portal/add-toy?pendingId=LeheF26if3GD9pkEA
 toybox_url:
 
 parts:
