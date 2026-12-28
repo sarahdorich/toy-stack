@@ -8,7 +8,7 @@
 
 A mini barbell with weight plates you can swap! Slide on the big, middle and small plates, then pinch on the star clips to hold them.
 
-**In progress.** I've printed the bar, the plates and the star clips, and they fit well together. I'm still making the bar better, so its file might change.
+**In progress.** I've printed the plates and the star clips, and they fit well on my last bar. The bar here is a new, rounder one with the same size ends. I've only printed a short piece of it so far, so its file might change.
 
 ## Parts
 
