@@ -10,11 +10,13 @@ A strong girl who lifts a real little barbell! Her arms bend at the shoulders an
 
 **In progress.** I've printed a test of her joints, and these files use the sizes that fit best. I haven't printed the whole girl yet.
 
+Making her a floor and a rack too? [My Gym](../#print-the-girl-her-floor-and-her-rack) has everything in print order.
+
 ## Parts
 
 Click a file name to download it. You need one body and one arms and pin sheet.
 
-You also need the bar, plates and clips from the [Mini Barbell & Weight Plates](../mini-barbell-weight-plates/).
+You also need the bar, plates and clips from the [Mini Barbell & Weight Plates](../mini-barbell-weight-plates/). If you printed that set before, print the new bar. It's round all the way, and the old one with flat spots doesn't fit her hands. The old plates and clips are fine.
 
 | | File | How many | Size |
 |---|---|---|---|

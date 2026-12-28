@@ -335,17 +335,19 @@ These are the numbers from the first girl. She worked, but I had to push an arm 
 
 ### Foot that clips onto a brick, and a head that pops off
 
-Not printed yet. These are my starting numbers from the [clip-on space hero](../toys/brick-figurines/clip-on-space-hero/). A brick's studs are 4.8 mm across, about 1.8 mm tall and 8 mm apart.
+No size works yet. I printed the first test for the [clip-on space hero](../toys/brick-figurines/clip-on-space-hero/), and every size was too tight. The new test is looser, and I haven't printed it yet. A brick's studs are 4.8 mm across, about 1.8 mm tall and 8 mm apart.
 
 | | Size |
 |---|---|
-| Hole for a stud | Square, 5.0 mm wide and 2.4 mm deep. The test piece also has 4.9 and 5.1 |
+| Hole for a stud | Square and 2.4 mm deep. 4.9, 5.0 and 5.1 mm wide were all too tight. The new test has 5.2 to 5.7, in steps of 0.1 |
 | Neck post | 6.4 mm across, round |
-| Hole for the neck | 6.6 mm wide, square with round corners. The test piece also has 6.5 and 6.7 |
+| Hole for the neck | Square with round corners. 6.5, 6.6 and 6.7 mm wide were all too tight. The new test has 6.8 to 7.3, in steps of 0.1 |
 | Flare at the bottom of each hole | 0.3 mm on each side, 0.4 mm tall |
 | Foot | Up to 5.2 mm in front of the middle of the stud, so it clears the next row |
 
-On paper both holes are 0.2 mm wider than what goes in them, so nothing touches. I'm counting on the holes printing a little small, and that's a guess until I print the test. I made them square so a round post would only touch in four spots, with less to jam on than a round hole.
+The space hero's file still has 5.0 mm feet and a 6.6 mm neck hole, so he needs new sizes before anyone prints him. Past about 5.5 mm, the wall between each foot hole and the gap between his legs gets thin, so close that gap at the bottom.
+
+The holes likely print smaller than they're drawn, because even 0.3 mm of room was too tight. I made them square so a round post would only touch in four spots, with less to jam on than a round hole.
 
 ### Weight plate that slides on a bar
 
@@ -592,6 +594,7 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 28, 2026 | Clip-on space hero | All three sizes on the fit test were too tight, for the feet and the neck | Likely the holes print smaller than they're drawn. My sizes were also too close together, with only 0.1 to 0.3 mm of room | For a joint I've never printed, test a wide range of sizes, so one is sure to be too loose. The new test has six, with 0.4 to 0.9 mm of room |
 | Dec 28, 2026 | Space hero | He was about twice the size of a brick figure, and his flat base couldn't clip onto a brick | I never checked his size or his feet against a real brick | Pick the size from what it has to fit, before drawing it. There's a small one now that clips on |
 | Dec 28, 2026 | Clip-on space hero | A stud-size neck could have snapped with a sideways yank. Caught before printing | 4.8 mm is thin, and the layers run across it | 6.4 mm neck, which takes less than half the strain on paper |
 | Dec 28, 2026 | Space hero | His raised arm could have snapped with a hard pull. Caught before printing | It was about 9 mm thick at the hand and chest, and the long blaster gave a pull more leverage | About 11 mm thick, a shorter blaster, and the arm joined right into the chest. On paper it holds 67 N with about 1.8 times to spare |
