@@ -13,9 +13,9 @@ This is the main set, in the order I'd print it. Each page has the files and the
 | 1 | **[Mini Barbell & Weight Plates](mini-barbell-weight-plates/)** | The bar, the 45, 25 and 10 plates, and the star clips. |
 | 2 | **[Squat Rack & Lifting Platform](squat-rack-lifting-platform/)** | The rack with a heart in it, and the floor. Pick the small one-piece platform or the big two-piece floor |
 | 3 | **[Extra Plates for Mini Barbell](extra-weight-plates/)** | The 35 and 5 plates |
-| 4 | **[Girl Lifter](girl-lifter/)** | A girl with arms that bend, to lift the barbell |
+| 4 | **[Girl Lifter](girl-lifter/)** | A girl with arms that bend, to lift the barbell. Pick braids or wavy hair |
 
-I haven't printed the final girl yet. I'm still making her sturdier, and a Boy Lifter comes after that.
+I haven't printed the new, sturdier girl yet. A Boy Lifter comes after she prints well.
 
 Want someone to watch the workout? The [Yorkie puppy](../toy-figurines/yorkie-buddy/) and his [grouchy monster toy](../toy-figurines/buddys-toy-monster/) are with my other figurines.
 

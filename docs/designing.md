@@ -268,7 +268,7 @@ The slot is 6.5 mm deep. The foot is 39.4 mm wide with 4 ridges on the front, ea
 
 ### Hand that turns to lock on a bar
 
-This one works. It's on the [Girl Lifter](../toys/my-gym/girl-lifter/). The bar goes in thin side first, and a quarter turn locks it.
+This one worked on my first Girl Lifter. The bar goes in thin side first, and a quarter turn locks it. The new girl has a [hand that snaps onto a round bar](#hand-that-snaps-onto-a-round-bar) instead, so her bar has no flat spots.
 
 | | Size |
 |---|---|
@@ -277,6 +277,16 @@ This one works. It's on the [Girl Lifter](../toys/my-gym/girl-lifter/). The bar 
 | Opening in the hand | 8.0 mm, easy to get on. 7.7 mm worked but was pretty tight |
 | Hole the bar sits in | 10.44 mm |
 | Fingers | 5 mm thick |
+
+### Hand that snaps onto a round bar
+
+It's on the [Girl Lifter](../toys/my-gym/girl-lifter/). The bar pushes straight into the front of the hand, at any angle, and still turns. I printed one hand and a bar in three sizes.
+
+| Bar | Result |
+|---|---|
+| 9.88 mm | The winner. A bit tight, which should help it last |
+| 10.0 mm | Not picked |
+| 10.12 mm | Not picked |
 
 ### Hand that clicks onto a bar
 
@@ -293,7 +303,15 @@ On paper the plastic stretches about 1.4% at the middle size, 1.1% at the lighte
 
 ### Arms on a little figure
 
-Solved, but still a bit delicate. It's on the [Girl Lifter](../toys/my-gym/girl-lifter/). She holds a full bar over her head. I sometimes have to push an arm back in at the shoulder or the elbow, so I'd like the next one to hold tighter. The whole story is in [My Gym lifters](my-gym-lifters.md).
+The new joints are on the [Girl Lifter](../toys/my-gym/girl-lifter/). They're bigger than the first ones and meant to stay put. I've printed a test of them, but not the whole girl yet. The whole story is in [My Gym lifters](my-gym-lifters.md).
+
+| Joint | How it works | Fit test |
+|---|---|---|
+| Shoulder pin | 36 mm long with two springy legs at each end. A nub on each leg clicks into eight dips in the arm, so it stops every 45 degrees | Both sizes fit well. Nubs that reach 5.98 mm from the middle were a bit snugger than 6.22, so that's the size now |
+| Elbow | The ring only goes on when the arm is bent to 105 degrees. Then it turns and it's locked on, with a click every 30 degrees | The middle post was just right. 0.16 mm thinner or fatter across didn't work as well |
+
+These are the numbers from the first girl. She worked, but I had to push an arm back in sometimes.
+
 
 | Shoulder | First try, wouldn't go on | Works |
 |---|---|---|
@@ -484,7 +502,7 @@ On paper each pin takes about 9 N to push in, and the legs stretch 1.3%. It goes
 
 ### Snap-off stand under a round bar
 
-Printed, and the bar came out great. The stand was a bit hard to pull off, though, and I needed scissors a couple of times. I'm working on one that comes off by hand. It's under the bar of the [mini barbell](../toys/my-gym/mini-barbell-weight-plates/), so the bar can print lying down with Support set to None.
+Printed, and the bar came out great. The stand was a bit hard to pull off, though, and I needed scissors a couple of times. The new one is lighter, touches only the bottom of the bar and has a tab to pull. I haven't printed the whole thing yet. It's under the bar of the [mini barbell](../toys/my-gym/mini-barbell-weight-plates/), so the bar can print lying down with Support set to None.
 
 | | Size |
 |---|---|
@@ -556,6 +574,7 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 28, 2026 | My Gym lifter | The new shoulder, elbow and hand all fit on the first test plate. The thinnest bar and the middle elbow won, and both pin sizes worked | Likely the bigger joints. They didn't have to fit a body I'd already printed | Use these sizes for every lifter, and give the Boy Lifter the same arms |
 | Dec 27, 2026 | House kit | The heart window and door came out thinner than the plain walls, and all of them were 2.5 mm in the file | Likely the direction they print. Those two print flat, and 2.5 mm isn't a whole number of 0.2 mm layers. The plain walls print standing up | Flat tiles are 2.8 mm now. Use whole layers for anything flat, and compare a flat part to a standing one before printing a lot of them |
 | Dec 27, 2026 | House kit | The thin bars between the walls worked way better than the first ones | They narrow right where they meet the wall | Use thin bars in every pack |
 | Dec 27, 2026 | My Gym lifter | It works! She holds a full bar over her head. I sometimes have to push an arm back in at the shoulder or elbow | Likely the springy parts are small. They had to fit the hole in the body I'd already printed | Leave room for bigger joints before printing a body |

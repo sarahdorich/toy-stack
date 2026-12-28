@@ -16,7 +16,7 @@ Click a file name to download it.
 
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="parts/bar.jpg" width="160" alt="Round bar lying corner to corner, with thin supports under it"> | [bar.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/parts/bar.stl) | 1 | 64 x 64 x 14 mm |
+| <img src="parts/bar.jpg" width="160" alt="Round bar lying corner to corner, with thin supports under it"> | [bar.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/parts/bar.stl) | 1 | 65 x 72 x 15 mm |
 | <img src="parts/big-plate-2-pack.jpg" width="160" alt="Two big plates"> | [big-plate-2-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/parts/big-plate-2-pack.stl) | 1 | 34 x 71 x 5 mm |
 | <img src="parts/middle-plate-2-pack.jpg" width="160" alt="Two middle plates"> | [middle-plate-2-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/parts/middle-plate-2-pack.stl) | 1 | 31 x 65 x 4.5 mm |
 | <img src="parts/small-plate-2-pack.jpg" width="160" alt="Two small plates"> | [small-plate-2-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/parts/small-plate-2-pack.stl) | 1 | 28 x 59 x 4 mm |
@@ -26,7 +26,7 @@ The clip sheet has two to use and two spares.
 
 ### About the bar
 
-It's round, with small flat spots where a toy lifter's hands go. The bar slides into the hands flat spots first, and a quarter turn locks it. It's 83 mm long, so it loads corner to corner.
+It's round all the way, so a toy lifter can hold it at any angle. It pushes straight into the front of her hands. It's 85 mm long, so it loads corner to corner. I've printed a short piece of it to pick the size, but not the whole bar yet.
 
 ### One at a time
 
@@ -45,7 +45,7 @@ These are the same plates and clip, if you want to try one before a whole sheet.
 2. Set **Support** to **None**. The Toybox app can turn supports on by itself.
 3. Use one color per print.
 4. Print the bar lying down, corner to corner, the way it loads. Don't turn it, or it won't fit. Standing up, it would snap easily. It has thin supports built in, so still leave **Support** set to **None**.
-5. Let the bar cool. A grown-up should bend the supports away from one end, peel them off and smooth any rough bits. Mine needed scissors in a couple of spots. Throw the scraps away.
+5. Let the bar cool. A grown-up should pull the tab, peel the supports off and smooth any rough bits. Throw the scraps away.
 6. If your app has a strength or fill setting, use a strong one for the bar and the clips.
 
 More in [printing tips](../../../docs/printing-tips.md).
