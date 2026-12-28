@@ -345,7 +345,7 @@ Not printed yet. These are my starting numbers from the [clip-on space hero](../
 | Flare at the bottom of each hole | 0.3 mm on each side, 0.4 mm tall |
 | Foot | Up to 5.2 mm in front of the middle of the stud, so it clears the next row |
 
-A square hole touches a round stud in four spots, so it has less to jam on than a round one.
+On paper both holes are 0.2 mm wider than what goes in them, so nothing touches. I'm counting on the holes printing a little small, and that's a guess until I print the test. I made them square so a round post would only touch in four spots, with less to jam on than a round hole.
 
 ### Weight plate that slides on a bar
 
