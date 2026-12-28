@@ -16,7 +16,7 @@ Click a file name to download it.
 |---|---|---|---|
 | <img src="parts/space-hero.jpg" width="160" alt="Blocky blue space hero holding up a little ray blaster"> | [space-hero.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/brick-figurines/space-hero-with-ray-blaster/parts/space-hero.stl) | 1 | 56 x 42 x 84 mm |
 
-It's all one piece, so there's nothing to put together. His arms and legs don't move, and the blaster doesn't come out of his hand. He's brick-style, but he doesn't snap onto building bricks.
+It's all one piece, so there's nothing to put together. His arms and legs don't move, and the blaster doesn't come out of his hand. He's brick-style, but he doesn't snap onto building bricks. The [clip-on space hero](../clip-on-space-hero/) is made for that.
 
 ## How to print it
 

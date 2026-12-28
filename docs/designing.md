@@ -311,6 +311,20 @@ Solved, but still a bit delicate. It's on the [Girl Lifter](../toys/my-gym/girl-
 
 **Arms sit wider than they're drawn.** Her hands were meant to be 40 mm apart, outside edge to outside edge. About half of one hand didn't fit in 41 mm.
 
+### Foot that clips onto a brick, and a head that pops off
+
+Not printed yet. These are my starting numbers from the [clip-on space hero](../toys/brick-figurines/clip-on-space-hero/). A brick's studs are 4.8 mm across, about 1.8 mm tall and 8 mm apart.
+
+| | Size |
+|---|---|
+| Hole for a stud | Square, 5.0 mm wide and 2.4 mm deep. The test piece also has 4.9 and 5.1 |
+| Neck post | 6.4 mm across, round |
+| Hole for the neck | 6.6 mm wide, square with round corners. The test piece also has 6.5 and 6.7 |
+| Flare at the bottom of each hole | 0.3 mm on each side, 0.4 mm tall |
+| Foot | Up to 5.2 mm in front of the middle of the stud, so it clears the next row |
+
+A square hole touches a round stud in four spots, so it has less to jam on than a round one.
+
 ### Weight plate that slides on a bar
 
 I've printed these and the plates fit well. They're from the [mini barbell](../toys/my-gym/mini-barbell-weight-plates/). The squat rack and push sled use the same bar or plates, so they need the same numbers. The gorilla uses the same plates with my old flat bar, because a round one could roll out of its hands.
@@ -550,6 +564,8 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 28, 2026 | Space hero | He was about twice the size of a brick figure, and his flat base couldn't clip onto a brick | I never checked his size or his feet against a real brick | Pick the size from what it has to fit, before drawing it. There's a small one now that clips on |
+| Dec 28, 2026 | Clip-on space hero | A stud-size neck could have snapped with a sideways yank. Caught before printing | 4.8 mm is thin, and the layers run across it | 6.4 mm neck, which takes less than half the strain on paper |
 | Dec 28, 2026 | Space hero | His raised arm could have snapped with a hard pull. Caught before printing | It was about 9 mm thick at the hand and chest, and the long blaster gave a pull more leverage | About 11 mm thick, a shorter blaster, and the arm joined right into the chest. On paper it holds 67 N with about 1.8 times to spare |
 | Dec 27, 2026 | House kit | The heart window and door came out thinner than the plain walls, and all of them were 2.5 mm in the file | Likely the direction they print. Those two print flat, and 2.5 mm isn't a whole number of 0.2 mm layers. The plain walls print standing up | Flat tiles are 2.8 mm now. Use whole layers for anything flat, and compare a flat part to a standing one before printing a lot of them |
 | Dec 27, 2026 | House kit | The thin bars between the walls worked way better than the first ones | They narrow right where they meet the wall | Use thin bars in every pack |
