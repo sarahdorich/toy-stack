@@ -123,10 +123,10 @@ Solid legs worked out to over 200 N to push the axle in, far too stiff for a per
 
 It's on the scooter that goes with the [half pipe](../toys/finger-skateboard-half-pipe-ramp/).
 
-| | First try, printed, didn't turn well | Now, not printed yet |
+| | First try, printed, didn't turn well | Now, new axle not printed yet |
 |---|---|---|
 | Wheel | 14 mm across | 13 mm across |
-| Axle | 6 mm | 3.2 mm |
+| Axle | 6 mm | 2.8 mm. It was 3.2, and that was too tight for the deck |
 | Hole in the wheel | 6.7 mm | 4.1 mm |
 | Room beside the wheel | 0.4 mm all the way out to the rim | 0.4 mm in the middle, 0.8 mm at the rim |
 | Slot the wheel sits in | Straight down to the bed | Flared at the bottom, so a spread first layer can't rub |
@@ -137,16 +137,20 @@ It's on the scooter that goes with the [half pipe](../toys/finger-skateboard-hal
 
 ### Rail with two axles that clicks in
 
-Not printed yet. One rail holds both of the scooter's axles, and two springy legs in the middle click through the deck.
+One rail holds both of the scooter's axles, and two springy legs in the middle click through the deck. I printed the first one. The legs fit fine, but the axles were way too tight to go in.
 
-| | Size |
-|---|---|
-| Holes in the deck for the axles | 3.9 mm, for the 3.2 mm axles |
-| Springy legs | 1.8 mm thick |
-| Catches | 0.95 mm |
-| Gap over the rail | About 0.35 mm, too small for a fingernail |
+| | First try, axles much too tight | Now, not printed yet |
+|---|---|---|
+| Holes in the deck for the axles | 3.9 mm with a flat top | The same, so it fits a deck I've already printed |
+| Axles | 3.2 mm | 2.8 mm, with longer pointed tips |
+| Room beside each axle | 0.35 mm | 0.55 mm |
+| Room over each axle, under the flat top | 0.25 mm | 0.45 mm |
+| Springy legs | 1.8 mm thick, fit fine | The same |
+| Catches | 0.95 mm | The same |
 
-On paper it takes about 5 N to push in, or 35 N if the printer runs tight.
+Only the legs should click. The axles should slide in with no push.
+
+**Don't go thinner than 2.8 mm in these holes.** On paper a 2.8 mm axle holds about twice a 75 N push on a wheel, down from 3 times. At 2.5 mm it drops to 1.6 times, and I want at least 2. If 2.8 is still tight, open up the holes in the deck.
 
 ### Stem that clicks into a socket
 
@@ -597,6 +601,7 @@ Newest first. "Likely" means I haven't proved it.
 | Dec 26, 2026 | Star clips | They seemed great at first, but they aren't tight enough and fall off easily | Likely the gap. It was only 0.15 mm smaller than the bar, and a bar that prints a little thin uses that up | Make the gap 0.6 mm smaller than the bar, with a slightly thicker ring. I printed it and it fits really well. I wanted it just a bit tighter, so it's 0.75 mm smaller now, and that one's the keeper |
 | Dec 26, 2026 | My Gym lifter | The arms wouldn't go onto the one-piece body | Likely the first layer closed the pin hole and the groove, which both opened on the bed. The steps also didn't make it clear that a pin holds the arms on | Start openings wider on the bed, print a small shoulder test first, and don't count on glue. See [My Gym lifters](my-gym-lifters.md) |
 | Dec 25, 2026 | My Gym lifter and dog | Figures glued together from small pieces were a mess. The heads fell right off | The neck joint didn't fit tightly, and there were too many tiny pieces for this printer | Print each figure in one piece. It came out way better |
+| Dec 28, 2026 | Finger scooter | The two axles on the rail were way too tight to go into the deck. The middle legs fit fine | Likely the flat tops of the holes sagged and the first layer of the axles spread, with only 0.25 to 0.35 mm of room | Leave about 0.45 mm or more around a long pin in a sideways hole, and point its tip. Change the rail, not the deck, because it's the quick one to print |
 | Dec 26, 2026 | Finger scooter | I had to start a new print for every wheel and axle | Each small part was its own file | One plate with all the small parts and the test piece. It isn't printed yet |
 | Dec 26, 2026 | Finger scooter | A pencil poked into an axle hole could have snapped the rail that holds the wheels. Caught before printing | The holes went all the way through, and the axle tips were right there to push on | Close the far end of an axle hole, and leave no gap a fingernail fits in |
 | Dec 25, 2026 | Finger scooter | The wheels didn't turn well, and it was almost as big as the half pipe | Likely the axles, 6 mm in a 14 mm wheel. The sides of the wheels likely rubbed too, with only 0.4 mm of room and a spread first layer. I also never checked its size next to the ramp | Thin axles, let only the middle of a wheel touch, and flare what starts on the bed. Print one wheel in a test piece first. Look at a new part next to what it goes with |
