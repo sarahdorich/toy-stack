@@ -4,7 +4,7 @@ Read this and [designing.md](designing.md) before designing a lifter for My Gym.
 
 My Gym is a collection of toys you can mix and match: boys, girls and gym equipment. Every piece is its own print, so a kid can pick what they want.
 
-The [first girl](../toys/my-gym/girl-lifter/) works! Her arms bend and she holds a full bar over her head. She's still a bit delicate, and the boy comes after she's perfected. This page is what I know so far, so the next design doesn't start from zero.
+The [first girl](../toys/my-gym/girl-lifter/) works! Her arms bend and she holds a full bar over her head. She was still a bit delicate, so there's a sturdier one now, with bigger joints and two looks. I've printed a test of the new joints, but not the whole girl yet. The boy comes after she prints well. This page is what I know so far, so the next design doesn't start from zero.
 
 ![The first one-piece girl body from the front, side, corner and back, with no arms](my-gym-lifter-body.jpg)
 
@@ -27,6 +27,7 @@ The [first girl](../toys/my-gym/girl-lifter/) works! Her arms bend and she holds
 | 1. Glued from small pieces: head, hair, outfit, legs, shoes, and beads for eyes | It didn't work at all. The neck and head didn't fit tightly and fell right off, and small pieces came out messy |
 | 2. Body all in one piece, with separate arms and a pin | The body prints way better, and I love how it looks. The arms wouldn't go on |
 | 3. The same body with new arms that bend at the elbow | It works! I have to push the arms back in at the shoulder and the elbow sometimes |
+| 4. A sturdier girl with bigger joints and a round bar, with braids or wavy hair | The joint test fit great. I haven't printed the whole girl yet |
 
 **About the arms in version 2.** They were never meant to snap. A pin went through the shoulders and into both arms, and glue held it. The steps didn't make that clear, and it isn't what I want anyway.
 
@@ -36,7 +37,22 @@ They also had only one joint, at the shoulder, with no elbow. A straight arm can
 
 **About the arms in version 3.** They had to fit the body I'd already printed, so the joints are small. A round pin goes through her, and a springy tongue in each arm clicks into it. The ridge on her shoulder holds the pose. The elbows click too. The numbers are in [designing.md](designing.md#arms-on-a-little-figure).
 
-## Sizes of the one-piece girl
+## Sizes of the sturdier girl
+
+Boy Lifter should use the same arms, pin and mat.
+
+| | Size |
+|---|---|
+| Whole body, with the mat | 29.6 x 33.6 mm, and 74 mm tall with braids or 76 mm with wavy hair |
+| Middle of the shoulder joint | 44 mm above the top of the mat |
+| Shoulders, flat side to flat side | 22 mm |
+| Shoulder pin | 35.9 mm long and 8.6 mm thick |
+| Widest the hair goes beside the arms | 21.4 mm |
+| Upper arm | 21 x 37 x 12 mm |
+| Forearm with the hand | 21 x 34 x 11 mm |
+| Shoulder joint to elbow | 18.5 mm |
+
+## Sizes of the first one-piece girl
 
 | | Size |
 |---|---|
@@ -48,7 +64,7 @@ They also had only one joint, at the shoulder, with no elbow. A straight arm can
 | Stop ridge on each shoulder | Sticks out 1.5 mm |
 | Widest the hair goes beside the arms | 21.4 mm |
 
-## Sizes of the arms that work
+## Sizes of the first girl's arms
 
 | | Size |
 |---|---|
@@ -73,8 +89,8 @@ Both arms are the same part, and so are both hands.
 
 | | Size |
 |---|---|
-| Bar, where the hands go | 10 mm across and round, with two flats at each hand, 7.83 mm across. 50 mm between the collars |
-| Whole bar | 83 mm long |
+| Bar, where the hands go | 9.88 mm across and round. 52 mm between the collars |
+| Whole bar | 85 mm long |
 | Ends of the bar, where the plates go | 8 mm across |
 | Room on the printer | Design to 65 x 75 x 88 mm |
 
@@ -88,7 +104,7 @@ The [small platform and the big two-piece floor](../toys/my-gym/squat-rack-lifti
 - **Which lifts.** With only a shoulder joint, it's a deadlift hang, a front raise and overhead. Holding the bar at the shoulders or behind the neck takes an elbow that bends, or a second pair of arms that's already bent. A squat takes bent legs, so that's a different body.
 - **Moving elbows or arms that swap.** I picked elbows. One pair of arms does every lift, and there are no spares to lose.
 - **What holds a pose.** The joint has to turn by hand and still hold up the bar and plates. A joint that just spins will drop the bar.
-- **How the hands hold the bar.** The first hand was loose, with no click. The one that works [turns to lock](designing.md#hand-that-turns-to-lock-on-a-bar), so it needs a bar with flat spots. A totally round bar needs a new hand.
+- **How the hands hold the bar.** The first hand was loose, with no click. The first girl's [turns to lock](designing.md#hand-that-turns-to-lock-on-a-bar), so it needs a bar with flat spots. The new one [snaps onto a round bar](designing.md#hand-that-snaps-onto-a-round-bar).
 - **Whether they stand up.** With a full bar straight out in front, the girl could tip over on paper unless her mat is held down.
 - **Strength.** Little arms are the easiest thing to snap. Check them the way [designing.md](designing.md#safety) says, at a light setting too, and say so plainly if they can't pass.
 
