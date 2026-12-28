@@ -123,10 +123,10 @@ Solid legs worked out to over 200 N to push the axle in, far too stiff for a per
 
 It's on the scooter that goes with the [half pipe](../toys/finger-skateboard-half-pipe-ramp/).
 
-| | First try, printed, didn't turn well | Now, not printed yet |
+| | First try, printed, didn't turn well | Now, new axle not printed yet |
 |---|---|---|
 | Wheel | 14 mm across | 13 mm across |
-| Axle | 6 mm | 3.2 mm |
+| Axle | 6 mm | 2.8 mm. It was 3.2, and that was too tight for the deck |
 | Hole in the wheel | 6.7 mm | 4.1 mm |
 | Room beside the wheel | 0.4 mm all the way out to the rim | 0.4 mm in the middle, 0.8 mm at the rim |
 | Slot the wheel sits in | Straight down to the bed | Flared at the bottom, so a spread first layer can't rub |
@@ -137,16 +137,20 @@ It's on the scooter that goes with the [half pipe](../toys/finger-skateboard-hal
 
 ### Rail with two axles that clicks in
 
-Not printed yet. One rail holds both of the scooter's axles, and two springy legs in the middle click through the deck.
+One rail holds both of the scooter's axles, and two springy legs in the middle click through the deck. I printed the first one. The legs fit fine, but the axles were way too tight to go in.
 
-| | Size |
-|---|---|
-| Holes in the deck for the axles | 3.9 mm, for the 3.2 mm axles |
-| Springy legs | 1.8 mm thick |
-| Catches | 0.95 mm |
-| Gap over the rail | About 0.35 mm, too small for a fingernail |
+| | First try, axles much too tight | Now, not printed yet |
+|---|---|---|
+| Holes in the deck for the axles | 3.9 mm with a flat top | The same, so it fits a deck I've already printed |
+| Axles | 3.2 mm | 2.8 mm, with longer pointed tips |
+| Room beside each axle | 0.35 mm | 0.55 mm |
+| Room over each axle, under the flat top | 0.25 mm | 0.45 mm |
+| Springy legs | 1.8 mm thick, fit fine | The same |
+| Catches | 0.95 mm | The same |
 
-On paper it takes about 5 N to push in, or 35 N if the printer runs tight.
+Only the legs should click. The axles should slide in with no push.
+
+**Don't go thinner than 2.8 mm in these holes.** On paper a 2.8 mm axle holds about twice a 75 N push on a wheel, down from 3 times. At 2.5 mm it drops to 1.6 times, and I want at least 2. If 2.8 is still tight, open up the holes in the deck.
 
 ### Stem that clicks into a socket
 
@@ -268,7 +272,7 @@ The slot is 6.5 mm deep. The foot is 39.4 mm wide with 4 ridges on the front, ea
 
 ### Hand that turns to lock on a bar
 
-This one works. It's on the [Girl Lifter](../toys/my-gym/girl-lifter/). The bar goes in thin side first, and a quarter turn locks it.
+This one worked on my first Girl Lifter. The bar goes in thin side first, and a quarter turn locks it. The new girl has a [hand that snaps onto a round bar](#hand-that-snaps-onto-a-round-bar) instead, so her bar has no flat spots.
 
 | | Size |
 |---|---|
@@ -277,6 +281,16 @@ This one works. It's on the [Girl Lifter](../toys/my-gym/girl-lifter/). The bar 
 | Opening in the hand | 8.0 mm, easy to get on. 7.7 mm worked but was pretty tight |
 | Hole the bar sits in | 10.44 mm |
 | Fingers | 5 mm thick |
+
+### Hand that snaps onto a round bar
+
+It's on the [Girl Lifter](../toys/my-gym/girl-lifter/). The bar pushes straight into the front of the hand, at any angle, and still turns. I printed one hand and a bar in three sizes.
+
+| Bar | Result |
+|---|---|
+| 9.88 mm | The winner. A bit tight, which should help it last |
+| 10.0 mm | Not picked |
+| 10.12 mm | Not picked |
 
 ### Hand that clicks onto a bar
 
@@ -293,7 +307,15 @@ On paper the plastic stretches about 1.4% at the middle size, 1.1% at the lighte
 
 ### Arms on a little figure
 
-Solved, but still a bit delicate. It's on the [Girl Lifter](../toys/my-gym/girl-lifter/). She holds a full bar over her head. I sometimes have to push an arm back in at the shoulder or the elbow, so I'd like the next one to hold tighter. The whole story is in [My Gym lifters](my-gym-lifters.md).
+The new joints are on the [Girl Lifter](../toys/my-gym/girl-lifter/). They're bigger than the first ones and meant to stay put. I've printed a test of them, but not the whole girl yet. The whole story is in [My Gym lifters](my-gym-lifters.md).
+
+| Joint | How it works | Fit test |
+|---|---|---|
+| Shoulder pin | 36 mm long with two springy legs at each end. A nub on each leg clicks into eight dips in the arm, so it stops every 45 degrees | Both sizes fit well. Nubs that reach 5.98 mm from the middle were a bit snugger than 6.22, so that's the size now |
+| Elbow | The ring only goes on when the arm is bent to 105 degrees. Then it turns and it's locked on, with a click every 30 degrees | The middle post was just right. 0.16 mm thinner or fatter across didn't work as well |
+
+These are the numbers from the first girl. She worked, but I had to push an arm back in sometimes.
+
 
 | Shoulder | First try, wouldn't go on | Works |
 |---|---|---|
@@ -498,7 +520,7 @@ On paper each pin takes about 9 N to push in, and the legs stretch 1.3%. It goes
 
 ### Snap-off stand under a round bar
 
-Printed, and the bar came out great. The stand was a bit hard to pull off, though, and I needed scissors a couple of times. I'm working on one that comes off by hand. It's under the bar of the [mini barbell](../toys/my-gym/mini-barbell-weight-plates/), so the bar can print lying down with Support set to None.
+Printed, and the bar came out great. The stand was a bit hard to pull off, though, and I needed scissors a couple of times. The new one is lighter, touches only the bottom of the bar and has a tab to pull. I haven't printed the whole thing yet. It's under the bar of the [mini barbell](../toys/my-gym/mini-barbell-weight-plates/), so the bar can print lying down with Support set to None.
 
 | | Size |
 |---|---|
@@ -510,7 +532,13 @@ Keep the teeth off the spots where hands and plates go. If a bar is too long for
 
 ### Bars that snap off
 
-Bars of 1.2 x 1.0 mm between parts printed solid and had to be cut. The new ones are 0.8 x 0.6 mm and narrow to 0.45 x 0.4 mm right where they meet the part. They worked way better, so every wall pack in the [house kit](../toys/clip-and-build-house-fort-kit/) uses them now.
+Bars of 1.2 x 1.0 mm between parts printed solid and had to be cut. The new ones are 0.8 x 0.6 mm and narrow to 0.45 x 0.4 mm right where they meet the part. They worked way better, so every wall and roof pack in the [house kit](../toys/clip-and-build-house-fort-kit/) uses them now.
+
+- Tiles are 4 mm apart, with 6 bars in each gap.
+- Land each bar on solid wall, away from holes and from the middle of an edge, where the clip goes.
+- Turn each tile so its holes print well standing up. A heart goes upside down, so its point is the ceiling. Raised lines run up and down.
+
+The window, heart window and roof 4-packs aren't printed yet. The window panes break my 5 mm ceiling rule. Each one has a flat top 12.5 mm across, held at both ends, so check that one for drooping.
 
 ## Test before you print the whole thing
 
@@ -567,6 +595,7 @@ Newest first. "Likely" means I haven't proved it.
 | Dec 28, 2026 | Space hero | He was about twice the size of a brick figure, and his flat base couldn't clip onto a brick | I never checked his size or his feet against a real brick | Pick the size from what it has to fit, before drawing it. There's a small one now that clips on |
 | Dec 28, 2026 | Clip-on space hero | A stud-size neck could have snapped with a sideways yank. Caught before printing | 4.8 mm is thin, and the layers run across it | 6.4 mm neck, which takes less than half the strain on paper |
 | Dec 28, 2026 | Space hero | His raised arm could have snapped with a hard pull. Caught before printing | It was about 9 mm thick at the hand and chest, and the long blaster gave a pull more leverage | About 11 mm thick, a shorter blaster, and the arm joined right into the chest. On paper it holds 67 N with about 1.8 times to spare |
+| Dec 28, 2026 | My Gym lifter | The new shoulder, elbow and hand all fit on the first test plate. The thinnest bar and the middle elbow won, and both pin sizes worked | Likely the bigger joints. They didn't have to fit a body I'd already printed | Use these sizes for every lifter, and give the Boy Lifter the same arms |
 | Dec 27, 2026 | House kit | The heart window and door came out thinner than the plain walls, and all of them were 2.5 mm in the file | Likely the direction they print. Those two print flat, and 2.5 mm isn't a whole number of 0.2 mm layers. The plain walls print standing up | Flat tiles are 2.8 mm now. Use whole layers for anything flat, and compare a flat part to a standing one before printing a lot of them |
 | Dec 27, 2026 | House kit | The thin bars between the walls worked way better than the first ones | They narrow right where they meet the wall | Use thin bars in every pack |
 | Dec 27, 2026 | My Gym lifter | It works! She holds a full bar over her head. I sometimes have to push an arm back in at the shoulder or elbow | Likely the springy parts are small. They had to fit the hole in the body I'd already printed | Leave room for bigger joints before printing a body |
@@ -589,6 +618,7 @@ Newest first. "Likely" means I haven't proved it.
 | Dec 26, 2026 | Star clips | They seemed great at first, but they aren't tight enough and fall off easily | Likely the gap. It was only 0.15 mm smaller than the bar, and a bar that prints a little thin uses that up | Make the gap 0.6 mm smaller than the bar, with a slightly thicker ring. I printed it and it fits really well. I wanted it just a bit tighter, so it's 0.75 mm smaller now, and that one's the keeper |
 | Dec 26, 2026 | My Gym lifter | The arms wouldn't go onto the one-piece body | Likely the first layer closed the pin hole and the groove, which both opened on the bed. The steps also didn't make it clear that a pin holds the arms on | Start openings wider on the bed, print a small shoulder test first, and don't count on glue. See [My Gym lifters](my-gym-lifters.md) |
 | Dec 25, 2026 | My Gym lifter and dog | Figures glued together from small pieces were a mess. The heads fell right off | The neck joint didn't fit tightly, and there were too many tiny pieces for this printer | Print each figure in one piece. It came out way better |
+| Dec 28, 2026 | Finger scooter | The two axles on the rail were way too tight to go into the deck. The middle legs fit fine | Likely the flat tops of the holes sagged and the first layer of the axles spread, with only 0.25 to 0.35 mm of room | Leave about 0.45 mm or more around a long pin in a sideways hole, and point its tip. Change the rail, not the deck, because it's the quick one to print |
 | Dec 26, 2026 | Finger scooter | I had to start a new print for every wheel and axle | Each small part was its own file | One plate with all the small parts and the test piece. It isn't printed yet |
 | Dec 26, 2026 | Finger scooter | A pencil poked into an axle hole could have snapped the rail that holds the wheels. Caught before printing | The holes went all the way through, and the axle tips were right there to push on | Close the far end of an axle hole, and leave no gap a fingernail fits in |
 | Dec 25, 2026 | Finger scooter | The wheels didn't turn well, and it was almost as big as the half pipe | Likely the axles, 6 mm in a 14 mm wheel. The sides of the wheels likely rubbed too, with only 0.4 mm of room and a spread first layer. I also never checked its size next to the ramp | Thin axles, let only the middle of a wheel touch, and flare what starts on the bed. Print one wheel in a test piece first. Look at a new part next to what it goes with |

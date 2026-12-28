@@ -6,7 +6,7 @@
 
 A building kit of square tiles that clip together, with no glue. Build a house, a dollhouse, a fort or anything you like, then take it apart and start over.
 
-**In progress.** The clips and the plain walls with thin bars have printed well. The heart window and door came out thinner than those walls, so I made every tile that prints flat a little thicker. I haven't printed the thicker ones yet.
+**In progress.** The clips and the plain walls with thin bars have printed well. The heart window and door came out thinner than those walls, so I made every tile that prints flat a little thicker. I haven't printed the thicker ones yet, or the new 4-packs of windows, heart windows and roof tiles.
 
 The finished house is about 10.8 x 8.2 inches at the walls and 7.7 inches to the roof peak. The walls are 5.1 inches tall inside.
 
@@ -16,8 +16,8 @@ The finished house is about 10.8 x 8.2 inches at the walls and 7.7 inches to the
 |---|---|---|
 | 1 | [test-clips](test-clips/) | 1 straight, 1 corner, and `plain-wall-2-pack.stl` and `heart-window-wall.stl` from [walls](walls/) to try them on |
 | 2 | [clips](clips/) | 4 straight packs, 1 corner pack, 1 roof peak pack |
-| 3 | [walls](walls/) | 1 ten-pack and 2 six-packs of plain walls, 5 windows, 1 heart window, 1 door |
-| 4 | [roof](roof/) | 4 side gables, 2 center gables, 20 roof tiles |
+| 3 | [walls](walls/) | 1 ten-pack and 2 six-packs of plain walls, 1 four-pack of windows and 1 single window, 1 heart window, 1 door |
+| 4 | [roof](roof/) | 4 side gables, 2 center gables, 5 four-packs of roof tiles |
 | 5 | [floor](floor/) | Only if you want a floor: 12 tiles, plus 1 more straight clip pack and 2 more corner clip packs |
 
 Without the floor, the house uses 28 wall tiles, 6 gable pieces, 20 roof tiles and 81 clips (70 straight, 8 corner, 3 roof peak). The packs also give you 1 spare plain wall and a few spare clips, plus the 2 walls you tested with. Each folder has a picture of every part.

@@ -71,4 +71,4 @@ First person, warm and direct. Plain words, short sentences, an exclamation mark
 
 ## Keep it simple
 
-Plain functions, one docstring per script, no classes or frameworks. A script over about 150 lines is doing too much. Branches are `sd-short-topic-YYYYMMDD`. Commits are small and plain, like "add shark treasure box".
+Plain functions, one docstring per script, no classes or frameworks. A script over about 150 lines is doing too much. Work on my current branch. Don't create a new one unless I say so. When I do, name it `sd-short-topic-YYYYMMDD`. Commits are small and plain, like "add shark treasure box".

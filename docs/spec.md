@@ -156,6 +156,7 @@ Those links only work once this repo is public. After that, renaming or moving a
 - [ ] Finish printing a whole house, then set `printed: true` on the kit
 - [ ] Finish printing the dragon egg and the sleeping cat, then set `printed: true` on each
 - [ ] Print one 2.8 mm heart window wall for the house kit, and check it against a printed plain wall and a test clip before printing the other flat tiles
+- [ ] Print one window 4-pack and one roof 4-pack for the house kit. Check the tops of the window panes for drooping, and try a clip on each
 - [ ] Upload the first toy to Toybox with [the runbook](toybox-upload.md), and add the form's exact license choices to it
 - [ ] Swap in photos of real prints
 - [ ] Go public (list below)
