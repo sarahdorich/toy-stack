@@ -550,6 +550,7 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 28, 2026 | Space hero | His raised arm could have snapped with a hard pull. Caught before printing | It was about 9 mm thick at the hand and chest, and the long blaster gave a pull more leverage | About 11 mm thick, a shorter blaster, and the arm joined right into the chest. On paper it holds 67 N with about 1.8 times to spare |
 | Dec 27, 2026 | House kit | The heart window and door came out thinner than the plain walls, and all of them were 2.5 mm in the file | Likely the direction they print. Those two print flat, and 2.5 mm isn't a whole number of 0.2 mm layers. The plain walls print standing up | Flat tiles are 2.8 mm now. Use whole layers for anything flat, and compare a flat part to a standing one before printing a lot of them |
 | Dec 27, 2026 | House kit | The thin bars between the walls worked way better than the first ones | They narrow right where they meet the wall | Use thin bars in every pack |
 | Dec 27, 2026 | My Gym lifter | It works! She holds a full bar over her head. I sometimes have to push an arm back in at the shoulder or elbow | Likely the springy parts are small. They had to fit the hole in the body I'd already printed | Leave room for bigger joints before printing a body |

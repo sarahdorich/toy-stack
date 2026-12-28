@@ -62,7 +62,7 @@ It should look like one person's well-kept project. Small, clear, no ceremony.
       render.py       makes the pictures
       check.py        checks everything before it goes in
 
-Figurines go one folder deeper, in `toys/toy-figurines/<toy>/`, with the same files inside. So does everything for the toy gym, in `toys/my-gym/<toy>/`, where each piece is its own toy and people print the ones they want. `toys/my-gym/README.md` is the list of what's there and what to print first, so add new gym equipment to it. The website reads `toys/<toy>/`, so use the longer path there too.
+Figurines go one folder deeper, in `toys/toy-figurines/<toy>/`, or `toys/brick-figurines/<toy>/` for blocky brick-style people, with the same files inside. So does everything for the toy gym, in `toys/my-gym/<toy>/`, where each piece is its own toy and people print the ones they want. `toys/my-gym/README.md` is the list of what's there and what to print first, so add new gym equipment to it. The website reads `toys/<toy>/`, so use the longer path there too.
 
 The house kit is bigger, so it has `test-clips/`, `clips/`, `walls/`, `roof/` and `floor/` instead of `parts/`, each with a short README. Its `assembled/` folder is only used for the finished picture. The mini barbell, the sloth and the Girl Lifter have one too, for things like a bar without its supports or arms in a pose. Nobody prints those.
 
