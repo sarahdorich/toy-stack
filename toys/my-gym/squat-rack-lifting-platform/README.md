@@ -10,6 +10,8 @@ A squat rack with a heart in it, and two floors to pick from! Rest the barbell o
 
 **In progress.** I've printed a test of how the rack fits the floor, but not the whole thing yet, so the files might still change.
 
+Making the whole set with a lifter? [My Gym](../#print-the-girl-her-floor-and-her-rack) has everything in print order.
+
 ## Parts
 
 Click a file name to download it.
@@ -30,28 +32,33 @@ You also need the bar, plates and clips from the [Mini Barbell & Weight Plates](
 |---|---|---|---|
 | <img src="parts/platform.jpg" width="160" alt="Dark blue platform with a long slot at the back and a sunken square in the middle"> | [platform.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/platform.stl) | 1 | 64 x 74 x 11 mm |
 
-**Big gym floor.** It's 106 x 75 mm when it's together, with room beside the rack for extra plates and a friend. It's two halves that press together, plus a peg that holds a stack of plates.
+**Big gym floor.** It's 106 x 75 mm when it's together, with room beside the rack for extra plates and a friend. It's two halves that press together, plus a peg that holds a stack of plates. Print it in this order.
 
-| | File | How many | Size |
-|---|---|---|---|
-| <img src="parts/big-floor-left-half.jpg" width="160" alt="Left half of a cream floor, with a slot for the rack, a sunken square and two tabs on the side"> | [big-floor-left-half.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/big-floor-left-half.stl) | 1 | 64 x 75 x 12 mm |
-| <img src="parts/big-floor-right-half.jpg" width="160" alt="Right half of a cream floor, with a round hole for the peg"> | [big-floor-right-half.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/big-floor-right-half.stl) | 1 | 53 x 75 x 12 mm |
-| <img src="parts/plate-peg.jpg" width="160" alt="Short round peg lying on its flat side"> | [plate-peg.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/plate-peg.stl) | 1, or use the one that prints with the fit test | 21 x 8 x 7 mm |
-
-The fit test tells you which right half to print. These two are the same as the one above, with a bit more or less room around the tabs.
-
-| | File | When to use it | Size |
-|---|---|---|---|
-| <img src="parts/big-floor-right-half-looser.jpg" width="160" alt="Right half of a cream floor, with a round hole for the peg"> | [big-floor-right-half-looser.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/big-floor-right-half-looser.stl) | One dot won | 53 x 75 x 12 mm |
-| <img src="parts/big-floor-right-half-tighter.jpg" width="160" alt="Right half of a cream floor, with a round hole for the peg"> | [big-floor-right-half-tighter.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/big-floor-right-half-tighter.stl) | Three dots won | 53 x 75 x 12 mm |
-
-### Fit test, only for the big floor
+**1. The fit test.** It's small, and it tells you which right half to print. It's one tab, a block with three pockets, and the peg for your floor. One dot is the loosest and three dots is the tightest.
 
 | | File | How many | Size |
 |---|---|---|---|
 | <img src="fit-test/big-floor-test-and-peg.jpg" width="160" alt="A block with three pockets marked with dots, one tab with springy sides, and a round peg"> | [big-floor-test-and-peg.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/fit-test/big-floor-test-and-peg.stl) | 1 | 46 x 65 x 11 mm |
 
-It's one tab and a block with three pockets. One dot is the loosest and three dots is the tightest. The regular right half matches two dots.
+**2. The left half.** It's the same whichever pocket wins.
+
+| | File | How many | Size |
+|---|---|---|---|
+| <img src="parts/big-floor-left-half.jpg" width="160" alt="Left half of a cream floor, with a slot for the rack, a sunken square and two tabs on the side"> | [big-floor-left-half.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/big-floor-left-half.stl) | 1 | 64 x 75 x 12 mm |
+
+**3. One right half.** Print only the one that won.
+
+| | File | Print it if | Size |
+|---|---|---|---|
+| <img src="parts/big-floor-right-half-1-dot.jpg" width="160" alt="Right half of a cream floor, with a round hole for the peg"> | [big-floor-right-half-1-dot.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/big-floor-right-half-1-dot.stl) | One dot won | 53 x 75 x 12 mm |
+| <img src="parts/big-floor-right-half-2-dots.jpg" width="160" alt="Right half of a cream floor, with a round hole for the peg"> | [big-floor-right-half-2-dots.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/big-floor-right-half-2-dots.stl) | Two dots won | 53 x 75 x 12 mm |
+| <img src="parts/big-floor-right-half-3-dots.jpg" width="160" alt="Right half of a cream floor, with a round hole for the peg"> | [big-floor-right-half-3-dots.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/big-floor-right-half-3-dots.stl) | Three dots won | 53 x 75 x 12 mm |
+
+The peg comes with the fit test. If you lose it, here's a spare.
+
+| | File | How many | Size |
+|---|---|---|---|
+| <img src="parts/plate-peg.jpg" width="160" alt="Short round peg lying on its flat side"> | [plate-peg.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/plate-peg.stl) | Only if you need one | 21 x 8 x 7 mm |
 
 ## How to print it
 
@@ -60,7 +67,7 @@ It's one tab and a block with three pockets. One dot is the loosest and three do
 3. Use one color per print.
 4. Use the strongest setting your app has. It takes longer, but a light print is much easier to snap.
 5. Print the rack and a floor.
-6. For the big floor, print its fit test first. Hold the block with the dots on top and press it down over the tab, one pocket at a time. Pick the one that goes on with a push, sits flat and doesn't wiggle. Then print the right half that goes with it.
+6. For the big floor, print its fit test before either half. Hold the block with the dots on top and press it down over the tab, one pocket at a time. Pick the one that goes on with a push, sits flat and doesn't wiggle. Then print the left half, and the right half with that number of dots in its name. If no pocket fits, don't print the halves.
 
 More in [printing tips](../../../docs/printing-tips.md).
 
@@ -70,7 +77,7 @@ If you printed the big floor, put it together first:
 
 1. Set the left half on a table, with its two tabs pointing right.
 2. Hold the right half above the tabs and lower it straight down. It can't slide in from the side.
-3. Press down near the seam until the top is level. **If it won't go, don't use a hammer.** Check for strings or a rough bottom edge, then try the looser right half.
+3. Press down near the seam until the top is level. **If it won't go, don't use a hammer.** Check for strings or a rough bottom edge, then try a right half with fewer dots.
 4. Drop the peg into the round hole, flat side to the front. It's meant to be a little loose. Stack up to three plates on it.
 
 To take it apart, hold the left half down and lift the right half straight up.
