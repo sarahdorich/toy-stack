@@ -88,7 +88,7 @@ Only print the tests for the parts you're making. Print the clip test with the s
 
 1. Print the scooter small parts. It's one print with two wheels, the axle rail, the handlebar and the fit test. The fit test is only for checking, so throw it away after.
 2. Slide a wheel onto a loose axle and flick it. It should spin. If it drags, clear any strings from its hole and file off any bumps.
-3. Put a wheel in the fit test, push the rail in from the grooved side until it clicks, and flick the wheel again. To take the rail out, pinch its two middle tips together on the far side and push only on those.
+3. Put a wheel in the fit test, push the rail in from the grooved side until it clicks, and flick the wheel again. The two ends should slide in easily, and only the middle should click. If an end is tight, clear its hole and don't force it. To take the rail out, pinch its two middle tips together on the far side and push only on those.
 4. Push the handlebar into the test's socket until it clicks. To take it out, press both catches in through the windows with a pen tip and pull.
 5. Print the scooter deck at the strongest setting your app has. The neck needs it. The little holes in it are on purpose. They make the printer add solid walls inside.
 
@@ -128,7 +128,9 @@ My first wheel clips worked out much too stiff to push together by hand, so I re
 
 My first puzzle edge had four little hooks, only 3 mm thick. They came out sunken or missing, and they only caught in one direction, so the two halves didn't really hold. Changing the gap didn't help. Now one hook runs the whole width of the ramp, and it's drawn from the side so it prints as plain straight walls. I still need to print this one.
 
-I printed the first scooter, and the wheels didn't turn well. It was also almost as big as the half pipe! The axles were likely too fat, at 6 mm in a 14 mm wheel, so the wheels slid when they should have rolled. The sides of the wheels likely rubbed too. The new scooter is about a third shorter, with 3.2 mm axles, and only the middle of each wheel can touch the sides. I still need to print this one.
+I printed the first scooter, and the wheels didn't turn well. It was also almost as big as the half pipe! The axles were likely too fat, at 6 mm in a 14 mm wheel, so the wheels slid when they should have rolled. The sides of the wheels likely rubbed too. The new scooter is about a third shorter, with much thinner axles, and only the middle of each wheel can touch the sides.
+
+I printed that one too, and the axle rail wouldn't go in! The middle legs were fine, but the two axles were way too tight for their holes. They were 3.2 mm in a 3.9 mm hole, and the flat tops of the holes likely sagged a little. The axles are 2.8 mm now, with pointed tips and more room on top. They fit the same deck, so you only need a new rail. I still need to print it.
 
 I also check on paper what could break. An early neck stood on a strip only 8 mm wide and would have snapped with a hard push sideways, so now it's as wide as the deck. That's why it looks a bit like a little moped! On the smaller one, a pencil poked into an axle hole could have snapped the rail, so the holes are closed on the far side now.
 
