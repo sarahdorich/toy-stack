@@ -29,8 +29,8 @@ Want a bigger one to color in? There's a [3 1/4 inch space hero](../space-hero-w
 ## How to print it
 
 1. Print the clip and neck test. Push each little foot onto two studs of a brick, and each ring onto the posts.
-2. The figure uses the middle size, with 2 dots. If a different size fits better, [tell me](https://github.com/sarahdorich/toy-stack/issues/new?template=print-report.yml).
-3. Import the body and head at 100% size and keep the direction they load in. They print together in one go.
+2. The figure uses the middle size, with 2 dots. If 2 dots is too tight or too loose, stop there, because he'll fit the same way, and [tell me](https://github.com/sarahdorich/toy-stack/issues/new?template=print-report.yml) which size fits.
+3. If 2 dots fits, import the body and head at 100% size and keep the direction they load in. They print together in one go.
 4. Set **Support** to **None**. The Toybox app can turn supports on by itself, and they'd fill in the holes.
 5. Use one color. Pick white or something light if you want to color him in.
 6. Use the strongest setting the app gives you.
