@@ -64,7 +64,7 @@ My first star clip fell off easily. I printed two tighter ones, and both worked 
 
 The rest was caught before printing. My first bar was 6 mm thick. On paper, a hard push could have snapped it and left a jagged end, so the middle is 10 mm now. The clips started out as solid rings, and those would have come loose because the bar had a flat side then. Now they're split, so they spring open and grip.
 
-My lifter's hands didn't fit between the shoulders of my old bar, and I didn't like its flat side. This round one fixed both, and it's by far the best one yet!
+My lifter's hands didn't fit between the shoulders of my old bar, and I didn't like its flat side. My first round one fixed both, and it's by far the best one I've printed! The bar here is the next step from it, made for the new girl's hands.
 
 ## Safety
 

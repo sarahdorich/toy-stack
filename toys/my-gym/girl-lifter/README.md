@@ -64,7 +64,7 @@ She took a lot of tries!
 
 My first lifter was glued together from small pieces, and her head fell right off. Making her body all one piece fixed that. The next girl worked, but I had to keep pushing her arms back in, because her joints had to fit a body I'd already printed.
 
-This one has bigger joints, so the forearms lock on and the hands hold a round bar at any angle. I printed one small plate with three sizes of each joint. The thinnest bar, the middle elbow and the smaller shoulder pin fit best.
+This one has bigger joints, so the forearms lock on and the hands hold a round bar at any angle. I printed one small plate with three sizes of the bar and the elbow, and two of the shoulder pin. The thinnest bar, the middle elbow and the smaller shoulder pin fit best.
 
 Her hair, headband and braids are part of her body, so there's nothing tiny to glue on. The braids lie flat on her chest all the way down.
 
