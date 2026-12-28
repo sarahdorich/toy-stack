@@ -1,0 +1,23 @@
+name: Space Hero Figurine with Ray Blaster
+printed: false
+paid: false
+angle: 25
+tilt: 13
+alt: Blocky blue space hero with spiky hair, wraparound shades and lightning bolt armor, one hand on his hip and the other holding up a chunky little ray blaster
+
+# what goes on the Toybox listing
+description: >-
+  A super cool space hero you can color in yourself! This blocky brick-style toy figure has spiky hair, wraparound shades, lightning bolt armor and a jet pack, and he's holding up a chunky pretend ray blaster. He stands on a flat base and doesn't clip onto building bricks.
+tags: [space, hero, astronaut, figurine, blaster, coloring, jetpack]
+special_instructions: >-
+  Check your roll first, because it takes about 33 g of filament. Print it at 100% size, in the direction it loads, with Support set to None. Use one color, and pick white or something light if you want to color it in. It's all one piece, so there's nothing to print first and nothing to put together. The arms and legs don't move, and the blaster doesn't come out. Pick the strongest setting the app gives you. Let it cool all the way, then hold it by the legs to take it off. Don't pull on the hair or the raised arm. A grown-up should trim any strings or rough edges and gently tug the hair, arm and blaster before a kid gets it. Throw it away if a piece breaks off. Keep it out of hot cars and the dishwasher. Not for children under 3, small parts if it breaks.
+original_source: My own design, https://www.shredstack.net
+license: CC BY-NC 4.0
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/space-hero.stl, color: "#6fa3c7"}
+
+finished:
+  - {file: parts/space-hero.stl, color: "#6fa3c7"}
