@@ -13,7 +13,6 @@ What I've learned about getting parts to fit. If you want to design your own, th
 
 | What | Size |
 |---|---|
-| Clip slot for a 2.5 mm tile that prints standing up | 2.50 mm wide, with 0.17 mm ridges on each side |
 | Ring on a box bottom | 1.2 mm thick, with a tapered top |
 | Gap outside the ring | 0.32 mm |
 | Gap inside the ring | 0.40 mm |
@@ -24,8 +23,8 @@ Gaps are per side. Small rings, around 34 mm across, need a little more room.
 ## What I'd tell a friend
 
 - Print a small test piece first. One clip and two tiles taught me more than any math.
-- When two sizes both fit, pick the tighter one. Kids loosen things up.
-- Tiny changes matter. On the clips, 0.05 mm changed how they fit.
+- When two sizes both fit, pick the tighter one, as long as a kid can do it. Kids loosen things up.
+- Tiny changes matter. On the house kit's clips, 0.05 mm changed how they fit. My first ones held well but were too hard for a kid to push on, so there's a [looser test](../toys/clip-and-build-house-fort-kit/test-clips/) now.
 - Don't force a tight lid. A thin ring will crack before it gives. Have a grown-up sand the small ridges on the ring, a few strokes at a time, and try it again.
 - Check that you can see the opening under a lid in the app before you print. If it looks filled in, supports are probably on.
 - The app remembers settings for each saved toy. Look in the **Build** tab to see if Support is on.

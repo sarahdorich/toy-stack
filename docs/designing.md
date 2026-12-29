@@ -29,7 +29,7 @@ This is a living document. When a print fails, or a fit surprises me, add a row 
 
 ## Numbers for joints
 
-**A number only counts for the kind of joint it was tested on.** The house clips need almost no gap. I used that to guess at the box lids, and the first shark was so tight it wouldn't close.
+**A number only counts for the kind of joint it was tested on.** The house clips needed almost no gap to hold. I used that to guess at the box lids, and the first shark was so tight it wouldn't close.
 
 All gaps are per side.
 
@@ -100,9 +100,25 @@ If something has to lift out, ribs should guide it and not grip it.
 | 2.85 mm | Loose |
 | 2.70 mm | Still loose |
 | 2.55 mm | Held, but slipped |
-| 2.50 mm with 0.17 mm ridges on each side | The winner |
+| 2.50 mm with 0.17 mm ridges on each side | Holds, but really hard to push on, especially on the roof pieces. Too tight for a kid |
 
-**A tile that prints flat comes out thinner than one that prints standing up.** The house kit's heart window and door were 2.5 mm in the file, the same as the plain wall packs, and still came out thinner. Flat tiles are 2.8 mm now, 14 layers, and not printed yet. The packs are still 2.5 mm. 2.8 is my best guess, not a measurement, so try a clip on one tile first. If it's too tight, go to 2.6.
+A new test has all three kinds of clip in four sizes. Not printed yet.
+
+| | First clips, too tight | New test |
+|---|---|---|
+| Slot | 2.50 mm | 2.90 mm, so a 2.8 mm tile goes all the way in |
+| Space between the ridges near the mouth, which do the gripping | 2.16 mm | 2.10, 2.25, 2.40 and 2.55 mm, for 1 to 4 dots |
+| Space between the ridges deeper in | 2.16 mm | 2.75 mm. They just keep the tile steady |
+| Way in | Square edges | A gentle slope from the mouth to the first ridge |
+| Bottom of the slot | Straight down to the bed | 0.3 mm wider on each side for the first 0.4 mm |
+| Arms | 1.6 mm thick | 1.4 mm thick, so the outside is the same size |
+| Roof peak clip | Solid underneath, so only the top arm bends | Open underneath, so both arms bend |
+
+On paper, the first peak clip gripped a 2.5 mm tile about 5 times as hard as the first straight one. Now all three kinds are about the same. A 2.8 mm tile in the 1 dot size bends the arms about 1.9%, over the 1.5% limit, so start with 4 dots and don't force it.
+
+**Grip near the mouth of a slot.** An arm hardly bends close to where it's attached, so a ridge back there just jams.
+
+**A tile that prints flat comes out thinner than one that prints standing up.** The house kit's heart window and door were 2.5 mm in the file, the same as the plain wall packs, and still came out thinner. Flat tiles are 2.8 mm now, 14 layers, and not printed yet. The packs are still 2.5 mm. 2.8 is my best guess, not a measurement, so try a clip on one tile first. If the best clip for the walls is too tight on these, go to 2.6.
 
 Small ridges beat a smaller gap. They squash a bit going in, so they still work when a part prints unevenly. Keep holes and raised details at least 9 mm from a tile's edge so the clip has room.
 
@@ -605,6 +621,7 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 29, 2026 | House kit | The clips are really hard to push on, especially on the roof pieces | Likely three things. The flat tiles are 2.8 mm and the slot is 2.5, half the ridges sit deep in the slot where the arms can't bend, and the peak clip is solid underneath. I also picked the fit by how well it held, not by how hard it was to push on | Let a kid try the fit test. Grip near the mouth, leave room behind it, and make sure both arms can bend. The new test has all three clips in four sizes |
 | Dec 28, 2026 | My Gym floor | The peg only held three spare plates, and I have six. Caught before printing the right half | I made it short because of my math, and never counted the plates. The taller post on my first floor was super strong | Count everything a holder has to hold before picking its size. When a real print holds up better than the math, go by the print |
 | Dec 28, 2026 | My Gym floor | The middle pocket on the fit test, 0.3 mm of room on each side, fit the new tabs best | Likely the springy sides. The old solid tabs had 0.2 mm and needed a hammer | Start at 0.3 mm for a tab with springy sides. The small test picked the size before two long prints |
 | Dec 28, 2026 | Clip-on space hero | All three sizes on the fit test were too tight, for the feet and the neck | Likely the holes print smaller than they're drawn. My sizes were also too close together, with only 0.1 to 0.3 mm of room | For a joint I've never printed, test a wide range of sizes, so one is sure to be too loose. The new test has six, with 0.4 to 0.9 mm of room |

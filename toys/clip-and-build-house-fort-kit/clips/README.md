@@ -1,5 +1,7 @@
 # Clips
 
+**Don't print these yet.** They're really hard to push on, especially on the roof pieces. Print the [looser clip test](../test-clips/) for now. These packs will change once I know which size is best.
+
 The clips print standing up. That's 72 straight clips (you need 70), 9 corner clips (you need 8) and 4 roof peak clips (you need 3).
 
 Click a file name to download it.
