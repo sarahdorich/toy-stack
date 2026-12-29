@@ -8,7 +8,7 @@
 
 A mini barbell with weight plates you can swap! Slide on the big, middle and small plates, then pinch on the star clips to hold them.
 
-**In progress.** I've printed the plates, the star clips and the whole round bar. The bar looks fantastic, but I couldn't get the supports off! The bar here is the same shape with new supports that should come off a lot easier. I haven't printed those yet, so print the little peel test first.
+**In progress.** I've printed the plates, the star clips and the whole round bar. The bar looks fantastic, but I couldn't get the supports off! The bar here is the same shape with new supports that should come off a lot easier. I haven't printed those yet, so print the little peel test first. The 45 plates were super tight on the bar, so all the plates have bigger holes now. I haven't printed those yet either.
 
 ## Parts
 
@@ -55,7 +55,8 @@ These are the same plates and clip, if you want to try one before a whole sheet.
 4. Print the peel test first and let it cool. Pull the tab on each piece. The supports should come off by hand, and the round side should still look good. If two dots wins, print the bar. If it doesn't, the bar needs different supports first.
 5. Print the bar lying down, corner to corner, the way it loads. Don't turn it, or it won't fit. Standing up, it would snap easily. It has thin supports built in, so still leave **Support** set to **None**.
 6. Let the bar cool. A grown-up should hold the bar, bend the tab down and away from it, and keep peeling to the other end. The ribs should let go one at a time. Sand any little bumps off the bottom of the bar, so it fits a lifter's hands and the plates. Throw the scraps away.
-7. If your app has a strength or fill setting, use a strong one for the bar and the clips.
+7. Print one big plate before the whole sheets. It should slide onto the bar with no push. If it's tight, check the bar for bumps left from the supports.
+8. If your app has a strength or fill setting, use a strong one for the bar and the clips.
 
 More in [printing tips](../../../docs/printing-tips.md).
 
@@ -70,6 +71,8 @@ Each end holds two plates and a clip, or all three plates with no clip.
 ## What I learned
 
 My first star clip fell off easily. I printed two tighter ones, and both worked well. I still wanted the best one just a bit tighter, so the clip here is one small step past it. I've printed that one too, and it's the keeper.
+
+The plates should slide on easily and let the clips do the holding, like at a real gym. But my 45s were so tight I had to push really hard. The holes likely print a little smaller than I draw them. They were 8.7 mm for an 8 mm bar, and now they're 9.2 on every plate. The clips are the same, because they grip the bar and not the plates.
 
 The rest was caught before printing. My first bar was 6 mm thick. On paper, a hard push could have snapped it and left a jagged end, so the middle is 10 mm now. The clips started out as solid rings, and those would have come loose because the bar had a flat side then. Now they're split, so they spring open and grip.
 

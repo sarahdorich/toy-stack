@@ -158,6 +158,7 @@ Those links only work once this repo is public. After that, renaming or moving a
 - [ ] Print the house kit's looser clip test, and pick the best size for each kind of clip on a wall and on a roof piece. Then change the three clip packs and the finished picture to match
 - [ ] Print one 2.8 mm heart window wall for the house kit, and check it against a printed plain wall and a test clip before printing the other flat tiles
 - [ ] Print one window 4-pack and one roof 4-pack for the house kit. Check the tops of the window panes for drooping, and try a clip on each
+- [ ] Print one 45 plate with the bigger hole, and try it on the barbell and the gym floor's peg before printing the rest of the plates
 - [ ] Upload the first toy to Toybox with [the runbook](toybox-upload.md), and add the form's exact license choices to it
 - [ ] Swap in photos of real prints
 - [ ] Go public (list below)

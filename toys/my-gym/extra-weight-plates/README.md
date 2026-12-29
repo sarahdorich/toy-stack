@@ -33,6 +33,7 @@ You also need the bar and star clips from the [Mini Barbell & Weight Plates](../
 1. Import each file at 100% size and keep the direction it loads in. The plates lie flat.
 2. Set **Support** to **None**. The Toybox app can turn supports on by itself.
 3. Use one color per print.
+4. If you haven't printed any plates yet, try one 35 on the bar first. It should slide on with no push.
 
 More in [printing tips](../../../docs/printing-tips.md).
 
@@ -45,7 +46,7 @@ When they're off the bar, they stack on the tall peg of the big floor in the [Sq
 
 ## What I learned
 
-The holes match the plates on the Mini Barbell, so one test covers them all. I still need to check that the little 5s are easy to read.
+The holes match the plates on the Mini Barbell, so one test covers them all. The 45s in that set were super tight, so the holes on all of these are bigger now too, 9.2 mm for an 8 mm bar. I still need to check that the little 5s are easy to read.
 
 ## Safety
 

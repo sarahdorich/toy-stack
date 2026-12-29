@@ -278,7 +278,7 @@ It's on the same big gym floor, and it's part of the right half, so it prints st
 |---|---|
 | Peg | 8.2 mm across at the bottom, about 7.8 mm at the top, and 25 mm tall. The first floor's post was the same, but 21 mm tall |
 | Flare at the bottom | 0.6 mm out and 0.6 mm tall. It fits inside the bevel under a plate's hole, so the plate still sits flat |
-| Room in a plate's 8.7 mm hole | 0.25 mm on each side at the bottom, more at the top |
+| Room in a plate's 9.2 mm hole | 0.5 mm on each side at the bottom, 0.7 mm at the top. It was 0.25 mm at the bottom with the old 8.7 mm hole, and the 45s were super tight |
 
 On paper a 67 N push on the side breaks a standing peg at about 0.5 times that at 21 mm tall, and about 0.4 at 25 mm. Thick walls and holes underneath barely helped, because the layers just pull apart.
 
@@ -379,13 +379,15 @@ The holes likely print smaller than they're drawn, because even 0.3 mm of room w
 
 ### Weight plate that slides on a bar
 
-I've printed these and the plates fit well. They're from the [mini barbell](../toys/my-gym/mini-barbell-weight-plates/). The squat rack and push sled use the same bar or plates, so they need the same numbers. The gorilla uses the same plates with my old flat bar, because a round one could roll out of its hands.
+They're from the [mini barbell](../toys/my-gym/mini-barbell-weight-plates/). A plate should slide on with no push, and the [star clip](#springy-clip-on-a-bar) does all the holding. The 45s were super tight, on the bar and on the [floor's peg](#peg-that-stands-in-a-floor-and-holds-plates), so every plate has a bigger hole now. The racks, the push sled and the gym floor use the same bar or plates, so they need the same numbers. The gorilla uses the same plates with my old flat bar, because a round one could roll out of its hands.
 
-| | Size |
-|---|---|
-| End of the bar | 8 mm across, and round. My old bar had a flat side for printing |
-| Hole in the plate | 8.7 mm, so 0.35 mm on each side |
-| Middle of the bar | 10 mm across |
+| Hole in the plate | Room on each side of the 8 mm bar | Result |
+|---|---|---|
+| 8.7 mm | 0.35 mm | Super tight on the 45s |
+| 8.9 mm, likely the 35s I tried | 0.45 mm | Better |
+| 9.2 mm, on every plate now | 0.6 mm | Not printed yet |
+
+The end of the bar is 8 mm across and round, and the middle is 10 mm. The hole has a 0.6 mm bevel at both ends. Change the plates before the bar or the peg, because they're the quick part to print.
 
 ### Springy clip on a bar
 
@@ -634,6 +636,7 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 29, 2026 | Mini barbell | The 45 plates were super tight on the bar and on the floor's peg. The 35s were better | Likely the holes print smaller than they're drawn, like the brick feet did. The 45s had 8.7 mm holes, and an older 35 file had 8.9 | 9.2 mm holes in every plate. A part that should slide on by itself needs about 0.5 mm or more on each side, and the clip does the holding |
 | Dec 29, 2026 | Mini barbell | The new bar looks fantastic, but I couldn't get its stand off at all | Likely the ribs. There were 29 of them, up to 6.8 mm wide, and they followed the bar's curve just one layer away. The bar's plastic likely sagged onto them and stuck. I'd made the stand lighter, but I never printed a small piece to see if it peeled | Keep ribs two layers away and let only small teeth touch. Slice it on paper and add up everything within one layer of the part, not just what touches. There's a peel test now |
 | Dec 29, 2026 | My Gym lifter | The shoulders on the girl were quite hard to get in, but super durable once they were | Likely the nubs on the pin. The test told me the size fit, but not how hard it is to push on when the pin is already in her body | Keep the size, because it stays put. Say in the steps that it takes force, and to start at a bit of an angle and wiggle |
 | Dec 29, 2026 | My Gym floor | The loose peg for spare plates was an extra part I didn't need. Changed before printing the floor | I went by my math, even after the one-piece post on my first floor was super strong | Build the peg into the floor, with a small flare at the bottom. Split a part only when a real print shows it has to be |
