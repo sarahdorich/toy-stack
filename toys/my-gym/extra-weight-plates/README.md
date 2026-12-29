@@ -41,7 +41,7 @@ More in [printing tips](../../../docs/printing-tips.md).
 1. Slide a 35 onto each end, then a 5.
 2. Push on a star clip by two of its points.
 
-The 5s also hang on the pegs of the [Squat Rack & Lifting Platform](../squat-rack-lifting-platform/).
+When they're off the bar, they stack on the tall peg of the big floor in the [Squat Rack & Lifting Platform](../squat-rack-lifting-platform/). The 5s also hang on the rack.
 
 ## What I learned
 

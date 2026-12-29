@@ -180,19 +180,26 @@ The floor had two flared tabs, 6 mm tall, that go up into pockets under the othe
 
 ### Tabs with springy sides that drop together
 
-Not printed yet. It's on the big gym floor for the [squat rack](../toys/my-gym/squat-rack-lifting-platform/), and it replaced that floor's first joint, the 0.2 mm one above.
+It's on the big gym floor for the [squat rack](../toys/my-gym/squat-rack-lifting-platform/), and it replaced that floor's first joint, the 0.2 mm one above. I printed one tab and tried it in three pockets. The full floor isn't printed yet.
+
+| Room around the tab, on each side | Result |
+|---|---|
+| 0.36 mm | Not picked |
+| 0.3 mm | The winner, on the floor now |
+| 0.24 mm | Not picked |
+
+The rest of its sizes:
 
 | | Size |
 |---|---|
 | Tabs | 2 on one half, 11 mm long, 10 mm wide at the seam and 17 mm at the end, 6.4 mm tall |
 | Springy sides | 2.2 mm thick, with a 1 mm slit behind each one. The middle stays solid, so they can't bend too far |
-| Room around each tab | 0.3 mm. The looser half has 0.36 and the tighter one has 0.24 |
 | Ridges | One on each springy side, 0.4 mm, leaning in toward the top so the grip comes at the end |
 | Slope on top of the tabs | 1.8 mm, with a matching one inside the pockets |
 | Room above the tabs | 0.9 mm, because the pocket's flat roof can sag |
 | Bottom edges | Beveled 0.5 to 0.6 mm on both halves, and all along the seam |
 
-On paper it takes about 23 N to press together, or 54 N if the printer runs tight. If it runs loose, it goes together but doesn't grip, and that's what the tighter half is for. The sides bend about 0.6%, or 1.2% if it's tight.
+On paper it takes about 23 N to press together, or 54 N if the printer runs tight. If it runs loose, it goes together but doesn't grip. The sides bend about 0.6%, or 1.2% if it's tight.
 
 A solid tab has to be right within about 0.05 mm, and my printer can't promise that. Give the extra plastic somewhere to go.
 
@@ -249,14 +256,18 @@ Not printed yet. The rails are wider at the front, so the sign can't pull off fo
 
 ### Peg that stands in a floor and holds plates
 
-Not printed yet. It's on the same big gym floor. A post that's part of the floor prints standing up, and on paper a 67 N push on the side broke it at about 0.5 times that. Thick walls and holes underneath barely helped, because the layers just pull apart. So the peg is its own piece and prints lying down.
+It's on the same big gym floor. I printed a short one, 13 mm above the floor, but haven't tried it in the floor yet. A post that's part of the floor prints standing up, and on paper a 67 N push on the side broke it at about 0.5 times that. Thick walls and holes underneath barely helped, because the layers just pull apart. So the peg is its own piece and prints lying down.
 
 | | Size |
 |---|---|
-| Peg | 8.2 mm across with a flat side, 13 mm above the floor and 8.4 mm in it |
+| Peg | 8.2 mm across with a flat side, 25 mm above the floor and 8.4 mm in it |
 | Hole | 0.25 mm of room on each side. Loose is fine, because the plates hold it up |
 
-On paper it takes 2.0 times the 67 N push at 13 mm tall. At 17 mm it was 1.4.
+On paper it takes 2.0 times the 67 N push at 13 mm tall, and 1.4 at 17 mm.
+
+**The real post did better than my math.** The one on my first floor was 21 mm tall and printed standing up, and it was super strong. So the peg is 25 mm tall now, even though it's only about 1.0 times the push on paper, and about 0.7 in a light print. Lying down, it should be stronger than that post was. Print it at the strongest setting.
+
+It holds six spares, two each of the 35s, 10s and 5s. They stack 23 mm high. The tall peg isn't printed yet.
 
 ### Rack foot that pushes into a platform
 
@@ -594,6 +605,8 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 28, 2026 | My Gym floor | The peg only held three spare plates, and I have six. Caught before printing the right half | I made it short because of my math, and never counted the plates. The taller post on my first floor was super strong | Count everything a holder has to hold before picking its size. When a real print holds up better than the math, go by the print |
+| Dec 28, 2026 | My Gym floor | The middle pocket on the fit test, 0.3 mm of room on each side, fit the new tabs best | Likely the springy sides. The old solid tabs had 0.2 mm and needed a hammer | Start at 0.3 mm for a tab with springy sides. The small test picked the size before two long prints |
 | Dec 28, 2026 | Clip-on space hero | All three sizes on the fit test were too tight, for the feet and the neck | Likely the holes print smaller than they're drawn. My sizes were also too close together, with only 0.1 to 0.3 mm of room | For a joint I've never printed, test a wide range of sizes, so one is sure to be too loose. The new test has six, with 0.4 to 0.9 mm of room |
 | Dec 28, 2026 | Space hero | He was about twice the size of a brick figure, and his flat base couldn't clip onto a brick | I never checked his size or his feet against a real brick | Pick the size from what it has to fit, before drawing it. There's a small one now that clips on |
 | Dec 28, 2026 | Clip-on space hero | A stud-size neck could have snapped with a sideways yank. Caught before printing | 4.8 mm is thin, and the layers run across it | 6.4 mm neck, which takes less than half the strain on paper |
