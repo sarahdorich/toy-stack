@@ -4,7 +4,7 @@
 
 *This is a 3D render, not a photo.*
 
-**WARNING: CHOKING HAZARD. Small parts, not for children under 3.** That includes the peg, the clips and the weight plates.
+**WARNING: CHOKING HAZARD. Small parts, not for children under 3.** That includes the clips and the weight plates.
 
 A squat rack with a heart in it, and two floors to pick from! Rest the barbell on the two hooks, and hang two little 5 plates on its pegs. The big floor has a tall peg that stores six more plates. Both floors have a flat spot in front of the rack for a toy lifter.
 
@@ -32,13 +32,12 @@ You also need the bar, plates and clips from the [Mini Barbell & Weight Plates](
 |---|---|---|---|
 | <img src="parts/platform.jpg" width="160" alt="Dark blue platform with a long slot at the back and a sunken square in the middle"> | [platform.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/platform.stl) | 1 | 64 x 74 x 11 mm |
 
-**Big gym floor.** It's 106 x 75 mm when it's together, with room beside the rack for extra plates and a friend. It's two halves that press together, plus a tall peg that holds six spare plates. Print one of each.
+**Big gym floor.** It's 106 x 75 mm when it's together, with room beside the rack for extra plates and a friend. It's two halves that press together, and the right half has a tall peg that holds six spare plates. Print one of each.
 
 | | File | How many | Size |
 |---|---|---|---|
 | <img src="parts/big-floor-left-half.jpg" width="160" alt="Left half of a cream floor, with a slot for the rack, a sunken square and two tabs on the side"> | [big-floor-left-half.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/big-floor-left-half.stl) | 1 | 64 x 75 x 12 mm |
-| <img src="parts/big-floor-right-half.jpg" width="160" alt="Right half of a cream floor, with a round hole for the peg"> | [big-floor-right-half.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/big-floor-right-half.stl) | 1 | 53 x 75 x 12 mm |
-| <img src="parts/plate-peg.jpg" width="160" alt="Long round peg lying on its flat side"> | [plate-peg.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/plate-peg.stl) | 1 | 33 x 8 x 7 mm |
+| <img src="parts/big-floor-right-half.jpg" width="160" alt="Right half of a cream floor, with a tall round peg standing on it"> | [big-floor-right-half.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/big-floor-right-half.stl) | 1 | 53 x 75 x 37 mm |
 
 ## How to print it
 
@@ -46,7 +45,7 @@ You also need the bar, plates and clips from the [Mini Barbell & Weight Plates](
 2. Set **Support** to **None**. The Toybox app can turn supports on by itself.
 3. Use one color per print.
 4. Use the strongest setting your app has. It takes longer, but a light print is much easier to snap.
-5. Print the rack and a floor. The big floor is the left half, the right half and the peg.
+5. Print the rack and a floor. The big floor is the left half and the right half.
 
 More in [printing tips](../../../docs/printing-tips.md).
 
@@ -55,12 +54,11 @@ More in [printing tips](../../../docs/printing-tips.md).
 If you printed the big floor, put it together first:
 
 1. Set the left half on a table, with its two tabs pointing right.
-2. Hold the right half above the tabs and lower it straight down. It can't slide in from the side.
+2. Hold the right half above the tabs and lower it straight down. Hold it by the floor, not the peg. It can't slide in from the side.
 3. Press down near the seam until the top is level. **If it won't go, don't use a hammer.** Check for strings or a rough bottom edge, clean them off and try again.
-4. Drop the peg into the round hole, flat side to the front. It's meant to be a little loose.
-5. Stack the spare plates on it, biggest on the bottom. Two 35s, two 10s and two 5s all fit.
+4. Stack the spare plates on the peg, biggest on the bottom. Two 35s, two 10s and two 5s all fit.
 
-To take it apart, hold the left half down and lift the right half straight up.
+To take it apart, hold the left half down and lift the right half straight up by its edges.
 
 Then, for either floor:
 
@@ -84,9 +82,9 @@ My first floor was two halves that locked together, and I loved how big it was. 
 
 The big floor here has a new joint. The old tabs were solid, with sharp corners and only 0.2 mm of room, so there was nowhere for extra plastic to go. The new ones have sloped tops, more room and springy sides that bend a little. On paper it takes a push of about 23 N, or 54 N if the printer runs tight. I printed one tab and a block with three pockets to try it on, and the middle one fit best. That's the size on the floor now, but I haven't printed the whole floor yet. The rack's slot is all in one half now, so the seam can't open it up.
 
-On the old floor, the post for spare plates was part of the floor and printed standing up. On paper, a hard sideways push could have snapped it off at about half the push I check for, but the real one was super strong. Now it's a separate peg that prints lying down, which should be stronger still.
+On the old floor, the post for spare plates was part of the floor and printed standing up. On paper, a hard sideways push could have snapped it off at about half the push I check for, but the real one was super strong. I still made it a separate peg for a while, printed lying down so its layers run the long way. That's stronger on paper, but it was one more small piece to print and lose. The real post held up, so the peg is part of the floor again.
 
-I made the new peg short at first, and it only held three plates. I have six spares, so it's 25 mm tall now, a little taller than the old post. I haven't printed the tall one yet.
+It's as thick as the old post, 8.2 mm, and 4 mm taller, so all six of my spares fit. The bottom flares out a little, because that's where a peg snaps. On paper the extra height makes it a bit easier to break than the old one, and I haven't printed it yet.
 
 My first rack had two little square feet, and they were way too loose. This rack has one wide foot, with small ridges that squash a bit to stop the wobble.
 
@@ -96,6 +94,6 @@ I printed a small piece of the rack's foot and a block with three slots to try i
 
 ## Safety
 
-Not for children under 3. The peg, clips and plates are small parts and a choking hazard. The rack is only for the toy barbell and plates, so don't lean on it or hang anything else from it. Don't put fingers in the plate holes. The rack isn't glued, so it can pull out of the floor. Lift the big floor with a hand under each half. The springy sides of its tabs could snap if someone pries on them, so keep the halves together, and throw that half away if one breaks. Pick it up after playing so nobody steps on it. This is a home design and hasn't been safety tested. Check each print for loose or sharp bits, and throw it away if a piece cracks, because a broken hook could be sharp.
+Not for children under 3. The clips and plates are small parts and a choking hazard, and so is the peg if it ever snaps off. The rack is only for the toy barbell and plates, so don't lean on it or hang anything else from it. Don't put fingers in the plate holes. The rack isn't glued, so it can pull out of the floor. Lift the big floor with a hand under each half, never by the peg. If the peg cracks, throw that half away. The springy sides of its tabs could snap if someone pries on them, so keep the halves together, and throw that half away if one breaks. Pick it up after playing so nobody steps on it. This is a home design and hasn't been safety tested. Check each print for loose or sharp bits, and throw it away if a piece cracks, because a broken hook could be sharp.
 
 Not affiliated with Toybox. Shared under [CC BY-NC 4.0](../../../LICENSE).

@@ -29,7 +29,7 @@ This is a living document. When a print fails, or a fit surprises me, add a row 
 
 ## Numbers for joints
 
-**A number only counts for the kind of joint it was tested on.** The house clips need almost no gap. I used that to guess at the box lids, and the first shark was so tight it wouldn't close.
+**A number only counts for the kind of joint it was tested on.** The house clips needed almost no gap to hold. I used that to guess at the box lids, and the first shark was so tight it wouldn't close.
 
 All gaps are per side.
 
@@ -100,9 +100,25 @@ If something has to lift out, ribs should guide it and not grip it.
 | 2.85 mm | Loose |
 | 2.70 mm | Still loose |
 | 2.55 mm | Held, but slipped |
-| 2.50 mm with 0.17 mm ridges on each side | The winner |
+| 2.50 mm with 0.17 mm ridges on each side | Holds, but really hard to push on, especially on the roof pieces. Too tight for a kid |
 
-**A tile that prints flat comes out thinner than one that prints standing up.** The house kit's heart window and door were 2.5 mm in the file, the same as the plain wall packs, and still came out thinner. Flat tiles are 2.8 mm now, 14 layers, and not printed yet. The packs are still 2.5 mm. 2.8 is my best guess, not a measurement, so try a clip on one tile first. If it's too tight, go to 2.6.
+A new test has all three kinds of clip in four sizes. Not printed yet.
+
+| | First clips, too tight | New test |
+|---|---|---|
+| Slot | 2.50 mm | 2.90 mm, so a 2.8 mm tile goes all the way in |
+| Space between the ridges near the mouth, which do the gripping | 2.16 mm | 2.10, 2.25, 2.40 and 2.55 mm, for 1 to 4 dots |
+| Space between the ridges deeper in | 2.16 mm | 2.75 mm. They just keep the tile steady |
+| Way in | Square edges | A gentle slope from the mouth to the first ridge |
+| Bottom of the slot | Straight down to the bed | 0.3 mm wider on each side for the first 0.4 mm |
+| Arms | 1.6 mm thick | 1.4 mm thick, so the outside is the same size |
+| Roof peak clip | Solid underneath, so only the top arm bends | Open underneath, so both arms bend |
+
+On paper, the first peak clip gripped a 2.5 mm tile about 5 times as hard as the first straight one. Now all three kinds are about the same. A 2.8 mm tile in the 1 dot size bends the arms about 1.9%, over the 1.5% limit, so start with 4 dots and don't force it.
+
+**Grip near the mouth of a slot.** An arm hardly bends close to where it's attached, so a ridge back there just jams.
+
+**A tile that prints flat comes out thinner than one that prints standing up.** The house kit's heart window and door were 2.5 mm in the file, the same as the plain wall packs, and still came out thinner. Flat tiles are 2.8 mm now, 14 layers, and not printed yet. The packs are still 2.5 mm. 2.8 is my best guess, not a measurement, so try a clip on one tile first. If the best clip for the walls is too tight on these, go to 2.6.
 
 Small ridges beat a smaller gap. They squash a bit going in, so they still work when a part prints unevenly. Keep holes and raised details at least 9 mm from a tile's edge so the clip has room.
 
@@ -256,18 +272,19 @@ Not printed yet. The rails are wider at the front, so the sign can't pull off fo
 
 ### Peg that stands in a floor and holds plates
 
-It's on the same big gym floor. I printed a short one, 13 mm above the floor, but haven't tried it in the floor yet. A post that's part of the floor prints standing up, and on paper a 67 N push on the side broke it at about 0.5 times that. Thick walls and holes underneath barely helped, because the layers just pull apart. So the peg is its own piece and prints lying down.
+It's on the same big gym floor, and it's part of the right half, so it prints standing up. My first floor had a post like that, and it was super strong. This one isn't printed yet.
 
 | | Size |
 |---|---|
-| Peg | 8.2 mm across with a flat side, 25 mm above the floor and 8.4 mm in it |
-| Hole | 0.25 mm of room on each side. Loose is fine, because the plates hold it up |
+| Peg | 8.2 mm across at the bottom, about 7.8 mm at the top, and 25 mm tall. The first floor's post was the same, but 21 mm tall |
+| Flare at the bottom | 0.6 mm out and 0.6 mm tall. It fits inside the bevel under a plate's hole, so the plate still sits flat |
+| Room in a plate's 9.2 mm hole | 0.5 mm on each side at the bottom, 0.7 mm at the top. It was 0.25 mm at the bottom with the old 8.7 mm hole, and the 45s were super tight |
 
-On paper it takes 2.0 times the 67 N push at 13 mm tall, and 1.4 at 17 mm.
+On paper a 67 N push on the side breaks a standing peg at about 0.5 times that at 21 mm tall, and about 0.4 at 25 mm. Thick walls and holes underneath barely helped, because the layers just pull apart.
 
-**The real post did better than my math.** The one on my first floor was 21 mm tall and printed standing up, and it was super strong. So the peg is 25 mm tall now, even though it's only about 1.0 times the push on paper, and about 0.7 in a light print. Lying down, it should be stronger than that post was. Print it at the strongest setting.
+**The real post did better than my math.** So I went by the print and made the peg part of the floor. For a while it was a loose peg that printed lying down and dropped into a hole. That's stronger on paper, about 1.0 times the push at 25 mm, but it was one more small part to print and lose. If the one-piece peg ever snaps, go back to that. Print it at the strongest setting.
 
-It holds six spares, two each of the 35s, 10s and 5s. They stack 23 mm high. The tall peg isn't printed yet.
+It holds six spares, two each of the 35s, 10s and 5s. They stack 23 mm high.
 
 ### Rack foot that pushes into a platform
 
@@ -318,11 +335,11 @@ On paper the plastic stretches about 1.4% at the middle size, 1.1% at the lighte
 
 ### Arms on a little figure
 
-The new joints are on the [Girl Lifter](../toys/my-gym/girl-lifter/). They're bigger than the first ones and meant to stay put. I've printed a test of them, but not the whole girl yet. The whole story is in [My Gym lifters](my-gym-lifters.md).
+The new joints are on the [Girl Lifter](../toys/my-gym/girl-lifter/). They're bigger than the first ones and meant to stay put. The whole story is in [My Gym lifters](my-gym-lifters.md).
 
 | Joint | How it works | Fit test |
 |---|---|---|
-| Shoulder pin | 36 mm long with two springy legs at each end. A nub on each leg clicks into eight dips in the arm, so it stops every 45 degrees | Both sizes fit well. Nubs that reach 5.98 mm from the middle were a bit snugger than 6.22, so that's the size now |
+| Shoulder pin | 36 mm long with two springy legs at each end. A nub on each leg clicks into eight dips in the arm, so it stops every 45 degrees | Both sizes fit well. Nubs that reach 5.98 mm from the middle were a bit snugger than 6.22, so that's the size now. On the real girl it was quite hard to get in. I had to start at a bit of an angle and wiggle, with force. It's super durable once it's in, so I'm keeping it |
 | Elbow | The ring only goes on when the arm is bent to 105 degrees. Then it turns and it's locked on, with a click every 30 degrees | The middle post was just right. 0.16 mm thinner or fatter across didn't work as well |
 
 These are the numbers from the first girl. She worked, but I had to push an arm back in sometimes.
@@ -362,13 +379,15 @@ The holes likely print smaller than they're drawn, because even 0.3 mm of room w
 
 ### Weight plate that slides on a bar
 
-I've printed these and the plates fit well. They're from the [mini barbell](../toys/my-gym/mini-barbell-weight-plates/). The squat rack and push sled use the same bar or plates, so they need the same numbers. The gorilla uses the same plates with my old flat bar, because a round one could roll out of its hands.
+They're from the [mini barbell](../toys/my-gym/mini-barbell-weight-plates/). A plate should slide on with no push, and the [star clip](#springy-clip-on-a-bar) does all the holding. The 45s were super tight, on the bar and on the [floor's peg](#peg-that-stands-in-a-floor-and-holds-plates), so every plate has a bigger hole now. The racks, the push sled and the gym floor use the same bar or plates, so they need the same numbers. The gorilla uses the same plates with my old flat bar, because a round one could roll out of its hands.
 
-| | Size |
-|---|---|
-| End of the bar | 8 mm across, and round. My old bar had a flat side for printing |
-| Hole in the plate | 8.7 mm, so 0.35 mm on each side |
-| Middle of the bar | 10 mm across |
+| Hole in the plate | Room on each side of the 8 mm bar | Result |
+|---|---|---|
+| 8.7 mm | 0.35 mm | Super tight on the 45s |
+| 8.9 mm, likely the 35s I tried | 0.45 mm | Better |
+| 9.2 mm, on every plate now | 0.6 mm | Not printed yet |
+
+The end of the bar is 8 mm across and round, and the middle is 10 mm. The hole has a 0.6 mm bevel at both ends. Change the plates before the bar or the peg, because they're the quick part to print.
 
 ### Springy clip on a bar
 
@@ -533,15 +552,27 @@ On paper each pin takes about 9 N to push in, and the legs stretch 1.3%. It goes
 
 ### Snap-off stand under a round bar
 
-Printed, and the bar came out great. The stand was a bit hard to pull off, though, and I needed scissors a couple of times. The new one is lighter, touches only the bottom of the bar and has a tab to pull. I haven't printed the whole thing yet. It's under the bar of the [mini barbell](../toys/my-gym/mini-barbell-weight-plates/), so the bar can print lying down with Support set to None.
+I've printed two, and both bars came out great. The first stand was hard to pull off, and I needed scissors a couple of times. The second was lighter and had a tab to pull, and I couldn't get it off at all. There's a third one now, and it isn't printed yet. It's under the bar of the [mini barbell](../toys/my-gym/mini-barbell-weight-plates/), so the bar can print lying down with Support set to None.
 
-| | Size |
-|---|---|
-| Foot | 9 mm wide and 0.6 mm thick, as long as the bar |
-| Ribs | 0.8 mm thick, about 3 mm apart. They stop 0.2 mm short of the bar |
-| Teeth that hold the bar | 7, each 0.6 x 0.8 mm where it meets the bar |
+| | Second try, stuck for good | Now, not printed yet |
+|---|---|---|
+| Foot | 9 mm wide and 0.6 mm thick, as long as the bar | The same width, 0.8 mm thick so it shouldn't tear while it peels |
+| Ribs | 29, each 0.8 mm thick, about 3 mm apart | 18, each 0.8 mm thick, 4 to 5 mm apart |
+| Room between a rib and the bar | 0.2 mm, one layer | 0.4 mm, two layers |
+| Teeth that hold the bar | 7 spots, each tooth 0.6 x 0.8 mm where it meets the bar | 3 on every rib, each 0.5 x 0.7 mm. The test also has 2 teeth, and one long 3.3 mm tooth |
+| Height under the middle of the bar | 3.3 mm | 4.3 mm, so there's more room to bend it |
 
-Keep the teeth off the spots where hands and plates go. If a bar is too long for the bed, lay it on a slant.
+Slicing both on paper, in 0.2 mm layers:
+
+| | Second try | Now |
+|---|---|---|
+| Stand that touches the bar | 12 mm² | 19 mm² |
+| Stand just one layer below the bar, where it can stick | 130 mm² | None |
+| Most at any one rib | 9.6 mm² | About 1 mm² |
+
+**One layer is not a gap.** Plastic printed over it sags and sticks. Leave two layers, and let small teeth do all the holding.
+
+The bar's underside has to cross from rib to rib, so keep the ribs under 5 mm apart. The teeth are under the hands and plates now too, so sand that line smooth. If a bar is too long for the bed, lay it on a slant.
 
 ### Bars that snap off
 
@@ -605,6 +636,11 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 29, 2026 | Mini barbell | The 45 plates were super tight on the bar and on the floor's peg. The 35s were better | Likely the holes print smaller than they're drawn, like the brick feet did. The 45s had 8.7 mm holes, and an older 35 file had 8.9 | 9.2 mm holes in every plate. A part that should slide on by itself needs about 0.5 mm or more on each side, and the clip does the holding |
+| Dec 29, 2026 | Mini barbell | The new bar looks fantastic, but I couldn't get its stand off at all | Likely the ribs. There were 29 of them, up to 6.8 mm wide, and they followed the bar's curve just one layer away. The bar's plastic likely sagged onto them and stuck. I'd made the stand lighter, but I never printed a small piece to see if it peeled | Keep ribs two layers away and let only small teeth touch. Slice it on paper and add up everything within one layer of the part, not just what touches. There's a peel test now |
+| Dec 29, 2026 | My Gym lifter | The shoulders on the girl were quite hard to get in, but super durable once they were | Likely the nubs on the pin. The test told me the size fit, but not how hard it is to push on when the pin is already in her body | Keep the size, because it stays put. Say in the steps that it takes force, and to start at a bit of an angle and wiggle |
+| Dec 29, 2026 | My Gym floor | The loose peg for spare plates was an extra part I didn't need. Changed before printing the floor | I went by my math, even after the one-piece post on my first floor was super strong | Build the peg into the floor, with a small flare at the bottom. Split a part only when a real print shows it has to be |
+| Dec 29, 2026 | House kit | The clips are really hard to push on, especially on the roof pieces | Likely three things. The flat tiles are 2.8 mm and the slot is 2.5, half the ridges sit deep in the slot where the arms can't bend, and the peak clip is solid underneath. I also picked the fit by how well it held, not by how hard it was to push on | Let a kid try the fit test. Grip near the mouth, leave room behind it, and make sure both arms can bend. The new test has all three clips in four sizes |
 | Dec 28, 2026 | My Gym floor | The peg only held three spare plates, and I have six. Caught before printing the right half | I made it short because of my math, and never counted the plates. The taller post on my first floor was super strong | Count everything a holder has to hold before picking its size. When a real print holds up better than the math, go by the print |
 | Dec 28, 2026 | My Gym floor | The middle pocket on the fit test, 0.3 mm of room on each side, fit the new tabs best | Likely the springy sides. The old solid tabs had 0.2 mm and needed a hammer | Start at 0.3 mm for a tab with springy sides. The small test picked the size before two long prints |
 | Dec 28, 2026 | Clip-on space hero | All three sizes on the fit test were too tight, for the feet and the neck | Likely the holes print smaller than they're drawn. My sizes were also too close together, with only 0.1 to 0.3 mm of room | For a joint I've never printed, test a wide range of sizes, so one is sure to be too loose. The new test has six, with 0.4 to 0.9 mm of room |
@@ -621,7 +657,7 @@ Newest first. "Likely" means I haven't proved it.
 | Dec 26, 2026 | My Gym lifter | The best shoulder, elbow, pin and hand were all different sizes on the test | Each joint is its own kind of fit | Put every joint on one test plate in 3 sizes, and pick each one by itself |
 | Dec 27, 2026 | My Gym squat rack | The tightest slot on the fit test, 12.3 mm, held the rack's foot best | My guess in the middle, 12.4 mm, likely left the ridges with nothing to press on | Let the ridges press in about 0.1 mm. The small test saved me from printing the wrong floor |
 | Dec 27, 2026 | My Gym floor | The small one-piece platform felt too small after I'd had the big floor | I shrank the floor to get rid of a bad joint | Fix the joint and keep the size. Now there are two floors to pick from |
-| Dec 27, 2026 | My Gym floor | The post for spare plates could have snapped off with a hard push. Caught on paper, after I'd printed the first floor | It was a thin post printed standing up, on top of loose infill | Print a peg lying down and drop it into a hole |
+| Dec 27, 2026 | My Gym floor | The post for spare plates could have snapped off with a hard push. Caught on paper, after I'd printed the first floor | It was a thin post printed standing up, on top of loose infill | I made it a loose peg that printed lying down. It's part of the floor again now, because the real post held up |
 | Dec 27, 2026 | Mini barbell | My lifter's hands didn't fit between the shoulders of the bar | They were 41 mm apart, and I never checked the hands against them | A round bar with 50 mm of room. Check hands against the bar before printing |
 | Dec 26, 2026 | Tree house | The click test took 45 minutes, a long time for a test | It was a big chunk of the tree and the floor | Test only the hole. If the part you'd change is the quick one, skip the test and use the real parts |
 | Dec 26, 2026 | Great white shark | The two front bottom teeth could have snapped off. Caught before printing | They were about 3 mm tall with little gum behind them. My first test pushed on a different tooth, and that one held | A taller gum behind them. Test every different tooth, not just one |

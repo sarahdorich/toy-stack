@@ -4,7 +4,7 @@ Read this and [designing.md](designing.md) before designing a lifter for My Gym.
 
 My Gym is a collection of toys you can mix and match: boys, girls and gym equipment. Every piece is its own print, so a kid can pick what they want.
 
-The [first girl](../toys/my-gym/girl-lifter/) works! Her arms bend and she holds a full bar over her head. She was still a bit delicate, so there's a sturdier one now, with bigger joints and two looks. I've printed a test of the new joints, but not the whole girl yet. The boy comes after she prints well. This page is what I know so far, so the next design doesn't start from zero.
+The [first girl](../toys/my-gym/girl-lifter/) works! Her arms bend and she holds a full bar over her head. She was still a bit delicate, so there's a sturdier one now, with bigger joints and two looks. Her shoulders are hard to get in, but super durable once they are. The boy comes after she prints well. This page is what I know so far, so the next design doesn't start from zero.
 
 ![The first one-piece girl body from the front, side, corner and back, with no arms](my-gym-lifter-body.jpg)
 
@@ -27,7 +27,7 @@ The [first girl](../toys/my-gym/girl-lifter/) works! Her arms bend and she holds
 | 1. Glued from small pieces: head, hair, outfit, legs, shoes, and beads for eyes | It didn't work at all. The neck and head didn't fit tightly and fell right off, and small pieces came out messy |
 | 2. Body all in one piece, with separate arms and a pin | The body prints way better, and I love how it looks. The arms wouldn't go on |
 | 3. The same body with new arms that bend at the elbow | It works! I have to push the arms back in at the shoulder and the elbow sometimes |
-| 4. A sturdier girl with bigger joints and a round bar, with braids or wavy hair | The joint test fit great. I haven't printed the whole girl yet |
+| 4. A sturdier girl with bigger joints and a round bar, with braids or wavy hair | The joint test fit great. On the real girl, the shoulders were quite hard to get in. I had to start at a bit of an angle and wiggle, with force. That's fine, because they're super durable once they're in |
 
 **About the arms in version 2.** They were never meant to snap. A pin went through the shoulders and into both arms, and glue held it. The steps didn't make that clear, and it isn't what I want anyway.
 

@@ -8,7 +8,7 @@
 
 A strong girl who lifts a real little barbell! Her arms bend at the shoulders and the elbows, and they click into place. She comes with two looks: braids with a barbell, heart and lightning bolt headband, or long wavy hair with a big bow.
 
-**In progress.** I've printed a test of her joints, and these files use the sizes that fit best. I haven't printed the whole girl yet.
+**In progress.** I printed a test of her joints, and these files use the sizes that fit best. Her shoulders are hard to get in, but they're super durable once they are. I'm still trying her out, so the files might change.
 
 Making her a floor and a rack too? [My Gym](../#print-the-girl-her-floor-and-her-rack) has everything in print order.
 
@@ -48,11 +48,11 @@ More in [printing tips](../../../docs/printing-tips.md).
 
 ## How to put it together
 
-There's no glue and no hammer. A firm thumb push should do it.
+There's no glue and no hammer. **The shoulders are a tight fit, so they take some force.** That part is a job for a grown-up. It's OK that they're hard to get in, because it's what makes them so durable. The rest should go together with a firm thumb push.
 
 1. Clear any strings out of the hole through her shoulders.
 2. Push the shoulder pin through the hole, with its flat sides to her front and back. Stop when the same amount sticks out on each side.
-3. Push an upper arm onto each end until it clicks. The elbow post faces out.
+3. Push an upper arm onto each end until it clicks. The elbow post faces out. If it won't go straight on, start it at a bit of an angle and wiggle it while you push hard.
 4. Bend a forearm a little past a square corner and push its ring flat onto the elbow post. If it won't drop in, bend it the other way. Then straighten it, and it's locked on.
 5. Push the bar straight into the front of both hands.
 
@@ -67,6 +67,8 @@ She took a lot of tries!
 My first lifter was glued together from small pieces, and her head fell right off. Making her body all one piece fixed that. The next girl worked, but I had to keep pushing her arms back in, because her joints had to fit a body I'd already printed.
 
 This one has bigger joints, so the forearms lock on and the hands hold a round bar at any angle. I printed one small plate with three sizes of the bar and the elbow, and two of the shoulder pin. The thinnest bar, the middle elbow and the smaller shoulder pin fit best.
+
+On the real girl, the shoulders were quite hard to get in. I had to start at a bit of an angle and wiggle, with some force. Once they're in they're super durable, so I'm keeping that size.
 
 Her hair, headband and braids are part of her body, so there's nothing tiny to glue on. The braids lie flat on her chest all the way down.
 
