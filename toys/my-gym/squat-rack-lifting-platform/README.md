@@ -96,6 +96,6 @@ I printed a small piece of the rack's foot and a block with three slots to try i
 
 ## Safety
 
-Not for children under 3. The peg, clips and plates are small parts and a choking hazard. It's for the toy barbell, so don't lean on it or hang things from it. Don't put fingers in the plate holes. The rack isn't glued, so it can pull out of the floor. Lift the big floor with a hand under each half. The springy sides of its tabs could snap if someone pries on them, so keep the halves together, and throw that half away if one breaks. Pick it up after playing so nobody steps on it. This is a home design and hasn't been safety tested. Check each print for loose or sharp bits, and throw it away if a piece cracks, because a broken hook could be sharp.
+Not for children under 3. The peg, clips and plates are small parts and a choking hazard. The rack is only for the toy barbell and plates, so don't lean on it or hang anything else from it. Don't put fingers in the plate holes. The rack isn't glued, so it can pull out of the floor. Lift the big floor with a hand under each half. The springy sides of its tabs could snap if someone pries on them, so keep the halves together, and throw that half away if one breaks. Pick it up after playing so nobody steps on it. This is a home design and hasn't been safety tested. Check each print for loose or sharp bits, and throw it away if a piece cracks, because a broken hook could be sharp.
 
 Not affiliated with Toybox. Shared under [CC BY-NC 4.0](../../../LICENSE).
