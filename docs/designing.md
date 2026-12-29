@@ -256,14 +256,18 @@ Not printed yet. The rails are wider at the front, so the sign can't pull off fo
 
 ### Peg that stands in a floor and holds plates
 
-I haven't tried it in the floor yet. It's on the same big gym floor. A post that's part of the floor prints standing up, and on paper a 67 N push on the side broke it at about 0.5 times that. Thick walls and holes underneath barely helped, because the layers just pull apart. So the peg is its own piece and prints lying down.
+It's on the same big gym floor. I printed a short one, 13 mm above the floor, but haven't tried it in the floor yet. A post that's part of the floor prints standing up, and on paper a 67 N push on the side broke it at about 0.5 times that. Thick walls and holes underneath barely helped, because the layers just pull apart. So the peg is its own piece and prints lying down.
 
 | | Size |
 |---|---|
-| Peg | 8.2 mm across with a flat side, 13 mm above the floor and 8.4 mm in it |
+| Peg | 8.2 mm across with a flat side, 25 mm above the floor and 8.4 mm in it |
 | Hole | 0.25 mm of room on each side. Loose is fine, because the plates hold it up |
 
-On paper it takes 2.0 times the 67 N push at 13 mm tall. At 17 mm it was 1.4.
+On paper it takes 2.0 times the 67 N push at 13 mm tall, and 1.4 at 17 mm.
+
+**The real post did better than my math.** The one on my first floor was 21 mm tall and printed standing up, and it was super strong. So the peg is 25 mm tall now, even though it's only about 1.0 times the push on paper, and about 0.7 in a light print. Lying down, it should be stronger than that post was. Print it at the strongest setting.
+
+It holds six spares, two each of the 35s, 10s and 5s. They stack 23 mm high. The tall peg isn't printed yet.
 
 ### Rack foot that pushes into a platform
 
@@ -601,6 +605,7 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 28, 2026 | My Gym floor | The peg only held three spare plates, and I have six. Caught before printing the right half | I made it short because of my math, and never counted the plates. The taller post on my first floor was super strong | Count everything a holder has to hold before picking its size. When a real print holds up better than the math, go by the print |
 | Dec 28, 2026 | My Gym floor | The middle pocket on the fit test, 0.3 mm of room on each side, fit the new tabs best | Likely the springy sides. The old solid tabs had 0.2 mm and needed a hammer | Start at 0.3 mm for a tab with springy sides. The small test picked the size before two long prints |
 | Dec 28, 2026 | Clip-on space hero | All three sizes on the fit test were too tight, for the feet and the neck | Likely the holes print smaller than they're drawn. My sizes were also too close together, with only 0.1 to 0.3 mm of room | For a joint I've never printed, test a wide range of sizes, so one is sure to be too loose. The new test has six, with 0.4 to 0.9 mm of room |
 | Dec 28, 2026 | Space hero | He was about twice the size of a brick figure, and his flat base couldn't clip onto a brick | I never checked his size or his feet against a real brick | Pick the size from what it has to fit, before drawing it. There's a small one now that clips on |

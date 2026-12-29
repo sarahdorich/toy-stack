@@ -17,14 +17,14 @@ Here's the whole set in the order to print it. Her arms come first, because they
 | 5 | **Right half of the floor**<br>[big-floor-right-half.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/big-floor-right-half.stl) | `squat-rack-lifting-platform/parts` | It presses straight down over the left half's tabs and sits flat |
 | 6 | **Peg for spare plates**<br>[plate-peg.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/plate-peg.stl) | `squat-rack-lifting-platform/parts` | It drops into the round hole, a little loose |
 | 7 | **Squat rack**<br>[rack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/rack.stl) | `squat-rack-lifting-platform/parts` | It pushes into the slot, hooks facing the girl |
+| 8 | **Plates and clips for the bar**<br>[big-plate-2-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/parts/big-plate-2-pack.stl)<br>[middle-plate-2-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/parts/middle-plate-2-pack.stl)<br>[star-clip-4-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/parts/star-clip-4-pack.stl) | `mini-barbell-weight-plates/parts` | The 45s and 25s slide onto the bar, and a clip holds them on |
+| 9 | **Spare plates: 35s, 10s and 5s**<br>[35-plate-2-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/extra-weight-plates/parts/35-plate-2-pack.stl)<br>[small-plate-2-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/parts/small-plate-2-pack.stl)<br>[5-plate-2-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/extra-weight-plates/parts/5-plate-2-pack.stl) | `extra-weight-plates/parts`, and `mini-barbell-weight-plates/parts` for the 10s | All six stack on the floor's peg, biggest on the bottom |
 
-You also need plates and clips for the bar: [big-plate-2-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/parts/big-plate-2-pack.stl), [middle-plate-2-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/parts/middle-plate-2-pack.stl) and [star-clip-4-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/parts/star-clip-4-pack.stl). They're in `mini-barbell-weight-plates/parts`.
-
-Want a smaller floor? Print [platform.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/platform.stl) and skip steps 4, 5 and 6. It's one piece, so there's nothing to put together.
+Want a smaller floor? Print [platform.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/platform.stl) and skip steps 4, 5 and 6. It's one piece, so there's nothing to put together. It has no peg for spare plates, but the 5s still hang on the rack.
 
 How to put it together is on the [Girl Lifter](girl-lifter/#how-to-put-it-together) and [Squat Rack & Lifting Platform](squat-rack-lifting-platform/#how-to-put-it-together) pages. Color the girl before you put her arms on for good.
 
-**In progress.** I printed a small test of how the big floor's halves fit together, and the files here have the size that fit best. I haven't printed the new girl, the whole bar, the big floor or the rack yet. A Boy Lifter comes after she prints well.
+**In progress.** I printed a small test of how the big floor's halves fit together, and the files here have the size that fit best. I haven't printed the new girl, the whole bar, the big floor, the rack or the 35 and 5 plates yet. A Boy Lifter comes after she prints well.
 
 ## What's in each folder
 
@@ -34,8 +34,8 @@ These four go together.
 |---|---|
 | **[girl-lifter](girl-lifter/)** | A girl with arms that bend, to lift the barbell. Pick braids or wavy hair |
 | **[mini-barbell-weight-plates](mini-barbell-weight-plates/)** | The bar, the 45, 25 and 10 plates, and the star clips |
-| **[squat-rack-lifting-platform](squat-rack-lifting-platform/)** | The rack with a heart in it, the big two-piece floor with a peg for plates, and the small platform |
-| **[extra-weight-plates](extra-weight-plates/)** | The 35 and 5 plates. The 5s hang on the rack's pegs |
+| **[squat-rack-lifting-platform](squat-rack-lifting-platform/)** | The rack with a heart in it, the big two-piece floor with a tall peg for spare plates, and the small platform |
+| **[extra-weight-plates](extra-weight-plates/)** | The 35 and 5 plates. They stack on the floor's peg, and the 5s also hang on the rack |
 
 In every toy's folder, `parts` has the files to print. If there's a `fit-test` folder, it has a small test to print first. Skip the `assembled` folders. They're only for making the pictures.
 
