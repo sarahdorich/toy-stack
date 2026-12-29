@@ -8,7 +8,7 @@
 
 A mini barbell with weight plates you can swap! Slide on the big, middle and small plates, then pinch on the star clips to hold them.
 
-**In progress.** I've printed the plates and the star clips, and they fit well on my last bar. The bar here is a new, rounder one with the same size ends. I've only printed a short piece of it so far, so its file might change.
+**In progress.** I've printed the plates, the star clips and the whole round bar. The bar looks fantastic, but I couldn't get the supports off! The bar here is the same shape with new supports that should come off a lot easier. I haven't printed those yet, so print the little peel test first.
 
 ## Parts
 
@@ -16,7 +16,7 @@ Click a file name to download it.
 
 | | File | How many | Size |
 |---|---|---|---|
-| <img src="parts/bar.jpg" width="160" alt="Round bar lying corner to corner, with thin supports under it"> | [bar.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/parts/bar.stl) | 1 | 65 x 72 x 15 mm |
+| <img src="parts/bar.jpg" width="160" alt="Round bar lying corner to corner, held up by a row of thin ribs with a tab to pull"> | [bar.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/parts/bar.stl) | 1 | 65 x 72 x 16 mm |
 | <img src="parts/big-plate-2-pack.jpg" width="160" alt="Two big plates"> | [big-plate-2-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/parts/big-plate-2-pack.stl) | 1 | 34 x 71 x 5 mm |
 | <img src="parts/middle-plate-2-pack.jpg" width="160" alt="Two middle plates"> | [middle-plate-2-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/parts/middle-plate-2-pack.stl) | 1 | 31 x 65 x 4.5 mm |
 | <img src="parts/small-plate-2-pack.jpg" width="160" alt="Two small plates"> | [small-plate-2-pack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/parts/small-plate-2-pack.stl) | 1 | 28 x 59 x 4 mm |
@@ -26,7 +26,15 @@ The clip sheet has two to use and two spares.
 
 ### About the bar
 
-It's round all the way, so a toy lifter can hold it at any angle. It pushes straight into the front of her hands. It's 85 mm long, so it loads corner to corner. I've printed a short piece of it to pick the size, but not the whole bar yet.
+It's round all the way, so a toy lifter can hold it at any angle. It pushes straight into the front of her hands. It's 85 mm long, so it loads corner to corner.
+
+### Peel test
+
+| | File | How many | Size |
+|---|---|---|---|
+| <img src="fit-test/support-peel-test.jpg" width="160" alt="Three short pieces of bar on supports, marked with one, two and three dots"> | [support-peel-test.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/fit-test/support-peel-test.stl) | 1 | 19 x 68 x 10 mm |
+
+It's three short pieces of the bar, each on its own supports. One dot should be the easiest to peel, and three dots holds the bar up best. The real bar matches two dots.
 
 ### One at a time
 
@@ -44,9 +52,10 @@ These are the same plates and clip, if you want to try one before a whole sheet.
 1. Import each file at 100% size and keep the direction it loads in.
 2. Set **Support** to **None**. The Toybox app can turn supports on by itself.
 3. Use one color per print.
-4. Print the bar lying down, corner to corner, the way it loads. Don't turn it, or it won't fit. Standing up, it would snap easily. It has thin supports built in, so still leave **Support** set to **None**.
-5. Let the bar cool. A grown-up should pull the tab, peel the supports off and smooth any rough bits. Throw the scraps away.
-6. If your app has a strength or fill setting, use a strong one for the bar and the clips.
+4. Print the peel test first and let it cool. Pull the tab on each piece. The supports should come off by hand, and the round side should still look good. If two dots wins, print the bar. If it doesn't, the bar needs different supports first.
+5. Print the bar lying down, corner to corner, the way it loads. Don't turn it, or it won't fit. Standing up, it would snap easily. It has thin supports built in, so still leave **Support** set to **None**.
+6. Let the bar cool. A grown-up should hold the bar, bend the tab down and away from it, and keep peeling to the other end. The ribs should let go one at a time. Sand any little bumps off the bottom of the bar, so it fits a lifter's hands and the plates. Throw the scraps away.
+7. If your app has a strength or fill setting, use a strong one for the bar and the clips.
 
 More in [printing tips](../../../docs/printing-tips.md).
 
@@ -65,6 +74,8 @@ My first star clip fell off easily. I printed two tighter ones, and both worked 
 The rest was caught before printing. My first bar was 6 mm thick. On paper, a hard push could have snapped it and left a jagged end, so the middle is 10 mm now. The clips started out as solid rings, and those would have come loose because the bar had a flat side then. Now they're split, so they spring open and grip.
 
 My lifter's hands didn't fit between the shoulders of my old bar, and I didn't like its flat side. My first round one fixed both, and it's by far the best one I've printed! The bar here is the next step from it, made for the new girl's hands.
+
+The hard part is the supports. They had wide ribs that followed the curve of the bar, just one layer away from it. The plastic likely sagged onto them and stuck. The new ribs stay two layers away, there are fewer of them, and only tiny teeth touch the bar.
 
 ## Safety
 

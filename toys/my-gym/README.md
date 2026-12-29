@@ -10,9 +10,9 @@ Here's the whole set in the order to print it. Her arms come first, because they
 
 | | Print | Folder | Check this before you go on |
 |---|---|---|---|
-| 1 | **Arms and pin**<br>[arms-and-pin.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/girl-lifter/parts/arms-and-pin.stl) | `girl-lifter/parts` | An arm clicks onto each end of the pin, and the forearms lock on. Then take it all apart |
+| 1 | **Arms and pin**<br>[arms-and-pin.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/girl-lifter/parts/arms-and-pin.stl) | `girl-lifter/parts` | An arm clicks onto each end of the pin, and the forearms lock on. The shoulders are tight, so start at a bit of an angle and wiggle. Then take it all apart |
 | 2 | **Her body, pick one**<br>[braids-body.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/girl-lifter/parts/braids-body.stl)<br>[wavy-hair-body.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/girl-lifter/parts/wavy-hair-body.stl) | `girl-lifter/parts` | The pin slides through her shoulders. Her mat is under 30.4 x 34.4 mm, or sand the edges a bit |
-| 3 | **Round bar**<br>[bar.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/parts/bar.stl) | `mini-barbell-weight-plates/parts` | The supports peel off, and the bar pushes into her hands |
+| 3 | **Round bar**, after its peel test<br>[support-peel-test.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/fit-test/support-peel-test.stl)<br>[bar.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/mini-barbell-weight-plates/parts/bar.stl) | `mini-barbell-weight-plates/fit-test`, then `mini-barbell-weight-plates/parts` | The two dot supports peel off the test by hand. Then they peel off the bar, and it pushes into her hands |
 | 4 | **Left half of the floor**<br>[big-floor-left-half.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/big-floor-left-half.stl) | `squat-rack-lifting-platform/parts` | She fits in the sunken spot |
 | 5 | **Right half of the floor**<br>[big-floor-right-half.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/big-floor-right-half.stl) | `squat-rack-lifting-platform/parts` | It presses straight down over the left half's tabs and sits flat. The peg for spare plates is part of it |
 | 6 | **Squat rack**<br>[rack.stl](https://github.com/sarahdorich/toy-stack/raw/main/toys/my-gym/squat-rack-lifting-platform/parts/rack.stl) | `squat-rack-lifting-platform/parts` | It pushes into the slot, hooks facing the girl |
@@ -23,7 +23,7 @@ Want a smaller floor? Print [platform.stl](https://github.com/sarahdorich/toy-st
 
 How to put it together is on the [Girl Lifter](girl-lifter/#how-to-put-it-together) and [Squat Rack & Lifting Platform](squat-rack-lifting-platform/#how-to-put-it-together) pages. Color the girl before you put her arms on for good.
 
-**In progress.** I printed a small test of how the big floor's halves fit together, and the files here have the size that fit best. I haven't printed the new girl, the whole bar, the big floor, the rack or the 35 and 5 plates yet. A Boy Lifter comes after she prints well.
+**In progress.** I printed a small test of how the big floor's halves fit together, and the files here have the size that fit best. I've printed the round bar, but its supports wouldn't come off, so it has new ones I haven't printed yet. I also haven't printed the big floor, the rack or the 35 and 5 plates. A Boy Lifter comes after the girl prints well.
 
 ## What's in each folder
 
