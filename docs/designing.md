@@ -272,18 +272,19 @@ Not printed yet. The rails are wider at the front, so the sign can't pull off fo
 
 ### Peg that stands in a floor and holds plates
 
-It's on the same big gym floor. I printed a short one, 13 mm above the floor, but haven't tried it in the floor yet. A post that's part of the floor prints standing up, and on paper a 67 N push on the side broke it at about 0.5 times that. Thick walls and holes underneath barely helped, because the layers just pull apart. So the peg is its own piece and prints lying down.
+It's on the same big gym floor, and it's part of the right half, so it prints standing up. My first floor had a post like that, and it was super strong. This one isn't printed yet.
 
 | | Size |
 |---|---|
-| Peg | 8.2 mm across with a flat side, 25 mm above the floor and 8.4 mm in it |
-| Hole | 0.25 mm of room on each side. Loose is fine, because the plates hold it up |
+| Peg | 8.2 mm across at the bottom, about 7.8 mm at the top, and 25 mm tall. The first floor's post was the same, but 21 mm tall |
+| Flare at the bottom | 0.6 mm out and 0.6 mm tall. It fits inside the bevel under a plate's hole, so the plate still sits flat |
+| Room in a plate's 8.7 mm hole | 0.25 mm on each side at the bottom, more at the top |
 
-On paper it takes 2.0 times the 67 N push at 13 mm tall, and 1.4 at 17 mm.
+On paper a 67 N push on the side breaks a standing peg at about 0.5 times that at 21 mm tall, and about 0.4 at 25 mm. Thick walls and holes underneath barely helped, because the layers just pull apart.
 
-**The real post did better than my math.** The one on my first floor was 21 mm tall and printed standing up, and it was super strong. So the peg is 25 mm tall now, even though it's only about 1.0 times the push on paper, and about 0.7 in a light print. Lying down, it should be stronger than that post was. Print it at the strongest setting.
+**The real post did better than my math.** So I went by the print and made the peg part of the floor. For a while it was a loose peg that printed lying down and dropped into a hole. That's stronger on paper, about 1.0 times the push at 25 mm, but it was one more small part to print and lose. If the one-piece peg ever snaps, go back to that. Print it at the strongest setting.
 
-It holds six spares, two each of the 35s, 10s and 5s. They stack 23 mm high. The tall peg isn't printed yet.
+It holds six spares, two each of the 35s, 10s and 5s. They stack 23 mm high.
 
 ### Rack foot that pushes into a platform
 
@@ -621,7 +622,7 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
-| Dec 29, 2026 | House kit | The clips are really hard to push on, especially on the roof pieces | Likely three things. The flat tiles are 2.8 mm and the slot is 2.5, half the ridges sit deep in the slot where the arms can't bend, and the peak clip is solid underneath. I also picked the fit by how well it held, not by how hard it was to push on | Let a kid try the fit test. Grip near the mouth, leave room behind it, and make sure both arms can bend. The new test has all three clips in four sizes |
+| Dec 29, 2026 | My Gym floor | The loose peg for spare plates was an extra part I didn't need. Changed before printing the floor | I went by my math, even after the one-piece post on my first floor was super strong | Build the peg into the floor, with a small flare at the bottom. Split a part only when a real print shows it has to be | The clips are really hard to push on, especially on the roof pieces | Likely three things. The flat tiles are 2.8 mm and the slot is 2.5, half the ridges sit deep in the slot where the arms can't bend, and the peak clip is solid underneath. I also picked the fit by how well it held, not by how hard it was to push on | Let a kid try the fit test. Grip near the mouth, leave room behind it, and make sure both arms can bend. The new test has all three clips in four sizes |
 | Dec 28, 2026 | My Gym floor | The peg only held three spare plates, and I have six. Caught before printing the right half | I made it short because of my math, and never counted the plates. The taller post on my first floor was super strong | Count everything a holder has to hold before picking its size. When a real print holds up better than the math, go by the print |
 | Dec 28, 2026 | My Gym floor | The middle pocket on the fit test, 0.3 mm of room on each side, fit the new tabs best | Likely the springy sides. The old solid tabs had 0.2 mm and needed a hammer | Start at 0.3 mm for a tab with springy sides. The small test picked the size before two long prints |
 | Dec 28, 2026 | Clip-on space hero | All three sizes on the fit test were too tight, for the feet and the neck | Likely the holes print smaller than they're drawn. My sizes were also too close together, with only 0.1 to 0.3 mm of room | For a joint I've never printed, test a wide range of sizes, so one is sure to be too loose. The new test has six, with 0.4 to 0.9 mm of room |
@@ -638,7 +639,7 @@ Newest first. "Likely" means I haven't proved it.
 | Dec 26, 2026 | My Gym lifter | The best shoulder, elbow, pin and hand were all different sizes on the test | Each joint is its own kind of fit | Put every joint on one test plate in 3 sizes, and pick each one by itself |
 | Dec 27, 2026 | My Gym squat rack | The tightest slot on the fit test, 12.3 mm, held the rack's foot best | My guess in the middle, 12.4 mm, likely left the ridges with nothing to press on | Let the ridges press in about 0.1 mm. The small test saved me from printing the wrong floor |
 | Dec 27, 2026 | My Gym floor | The small one-piece platform felt too small after I'd had the big floor | I shrank the floor to get rid of a bad joint | Fix the joint and keep the size. Now there are two floors to pick from |
-| Dec 27, 2026 | My Gym floor | The post for spare plates could have snapped off with a hard push. Caught on paper, after I'd printed the first floor | It was a thin post printed standing up, on top of loose infill | Print a peg lying down and drop it into a hole |
+| Dec 27, 2026 | My Gym floor | The post for spare plates could have snapped off with a hard push. Caught on paper, after I'd printed the first floor | It was a thin post printed standing up, on top of loose infill | I made it a loose peg that printed lying down. It's part of the floor again now, because the real post held up |
 | Dec 27, 2026 | Mini barbell | My lifter's hands didn't fit between the shoulders of the bar | They were 41 mm apart, and I never checked the hands against them | A round bar with 50 mm of room. Check hands against the bar before printing |
 | Dec 26, 2026 | Tree house | The click test took 45 minutes, a long time for a test | It was a big chunk of the tree and the floor | Test only the hole. If the part you'd change is the quick one, skip the test and use the real parts |
 | Dec 26, 2026 | Great white shark | The two front bottom teeth could have snapped off. Caught before printing | They were about 3 mm tall with little gum behind them. My first test pushed on a different tooth, and that one held | A taller gum behind them. Test every different tooth, not just one |
