@@ -363,19 +363,35 @@ These are the numbers from the first girl. She worked, but I had to push an arm 
 
 ### Foot that clips onto a brick, and a head that pops off
 
-No size works yet. I printed the first test for the [clip-on space hero](../toys/brick-figurines/clip-on-space-hero/), and every size was too tight. The new test is looser, and I haven't printed it yet. A brick's studs are 4.8 mm across, about 1.8 mm tall and 8 mm apart.
+The second test for the [clip-on space hero](../toys/brick-figurines/clip-on-space-hero/) has a winner, 5 dots for both. Every size on the first one was too tight. A brick's studs are 4.8 mm across, about 1.8 mm tall and 8 mm apart.
 
 | | Size |
 |---|---|
-| Hole for a stud | Square and 2.4 mm deep. 4.9, 5.0 and 5.1 mm wide were all too tight. The new test has 5.2 to 5.7, in steps of 0.1 |
+| Hole for a stud | Square and 2.4 mm deep. 4.9, 5.0 and 5.1 mm wide were all too tight. **5.6 mm fits real bricks well.** That test went from 5.2 to 5.7 |
 | Neck post | 6.4 mm across, round |
-| Hole for the neck | Square with round corners. 6.5, 6.6 and 6.7 mm wide were all too tight. The new test has 6.8 to 7.3, in steps of 0.1 |
+| Hole for the neck | Square with round corners. 6.5, 6.6 and 6.7 mm wide were all too tight. **7.2 mm fits the post.** That test went from 6.8 to 7.3 |
 | Flare at the bottom of each hole | 0.3 mm on each side, 0.4 mm tall |
 | Foot | Up to 5.2 mm in front of the middle of the stud, so it clears the next row |
 
-The space hero's file still has 5.0 mm feet and a 6.6 mm neck hole, so he needs new sizes before anyone prints him. Past about 5.5 mm, the wall between each foot hole and the gap between his legs gets thin, so close that gap at the bottom.
+The space hero's file still has 5.0 mm feet and a 6.6 mm neck hole, so he needs the new sizes before anyone prints him. At 5.6 mm, the wall between each foot hole and the gap between his legs gets thin, so close that gap at the bottom.
 
 The holes likely print smaller than they're drawn, because even 0.3 mm of room was too tight. I made them square so a round post would only touch in four spots, with less to jam on than a round hole.
+
+The neck is fatter than a stud on purpose, so only his own head fits on it.
+
+### Printed brick with studs
+
+Not printed yet. It's the brick that goes with the clip-on space hero.
+
+| | Size |
+|---|---|
+| Brick | 31.8 x 15.8 mm and 9.6 mm tall, two studs by four, with studs 8 mm apart |
+| Studs | 4.8 mm across and 1.8 mm tall. The test has 5.0 down to 4.5, in steps of 0.1, for 1 to 6 dots |
+| Holes in the bottom corners | 5.6 mm square and 2.4 mm deep, the same as the clip that fits. These do the gripping |
+| Holes in the bottom middle | 5.9 mm, no flare. They only make room for studs, so the brick isn't too hard to pull off |
+| Thinnest wall at the bottom | 0.8 mm. The clip that printed fine had 0.7 |
+
+4.8 is my best guess because the neck and the feet both fit with 0.8 mm of room. One was on a post I printed and the other was on a real stud. So a printed post likely comes out close to the size it's drawn, and it's the holes that shrink.
 
 ### Weight plate that slides on a bar
 
@@ -636,6 +652,7 @@ Newest first. "Likely" means I haven't proved it.
 
 | Date | Toy | What happened | Why | What I do now |
 |---|---|---|---|---|
+| Dec 30, 2026 | Clip-on space hero | The looser fit test worked. 5 dots won for the feet and the neck, 5.6 and 7.2 mm | Both have 0.8 mm of room in all, much more than I first guessed. Likely the holes shrink and the posts don't | Start a small square hole over a round post at 0.8 mm bigger than the post, and test around it |
 | Dec 30, 2026 | Ski pen holder | The points of the sun on the rim were a little weak. Caught before printing | They stand up from a wall that was only 2.4 mm thick, so a push on one bends the whole top edge | A 3.8 mm wall. If a rim has shapes standing on it, check a push on the tallest one, not just the figures |
 | Dec 29, 2026 | Mini barbell | The 45 plates were super tight on the bar and on the floor's peg. The 35s were better | Likely the holes print smaller than they're drawn, like the brick feet did. The 45s had 8.7 mm holes, and an older 35 file had 8.9 | 9.2 mm holes in every plate. A part that should slide on by itself needs about 0.5 mm or more on each side, and the clip does the holding |
 | Dec 29, 2026 | Mini barbell | The new bar looks fantastic, but I couldn't get its stand off at all | Likely the ribs. There were 29 of them, up to 6.8 mm wide, and they followed the bar's curve just one layer away. The bar's plastic likely sagged onto them and stuck. I'd made the stand lighter, but I never printed a small piece to see if it peeled | Keep ribs two layers away and let only small teeth touch. Slice it on paper and add up everything within one layer of the part, not just what touches. There's a peel test now |
