@@ -53,6 +53,7 @@ GROUP = {
     "my-gym/extra-weight-plates": (-60, -385),
     "note-eating-monster-fidget-toy": (425, -310),
     "barbell-to-do-list-fidget-toy": (170, -400),
+    "ski-and-snowboard-pen-holder": (-300, -60),
     "brick-figurines/space-hero-with-ray-blaster": (-395, 125),
     "brick-figurines/clip-on-space-hero": (110, -395),
 }
