@@ -20,7 +20,7 @@ It's all one piece, so there's nothing to put together. The space for pens is 54
 
 ## How to print it
 
-1. Check your roll first. This one nearly fills the printer, and it takes about 90 g of filament on paper. It's a long print, so look at the time in the app before you start.
+1. Check your roll first. This one nearly fills the printer, and it takes about 90 g of filament on paper. A stronger setting takes more, and even a solid one stays under 160 g. It's a long print, so look at the time in the app before you start.
 2. Import the file at 100% size and keep the direction it loads in. It prints standing up.
 3. Set **Support** to **None**. The Toybox app can turn supports on by itself, and they'd be hard to get out from behind the people.
 4. Use one color. White is great if you want to color it in with acrylic markers.
