@@ -1,0 +1,23 @@
+name: Ski & Snowboard Pen Holder
+printed: false
+paid: false
+angle: -22
+tilt: 14
+alt: Aqua pen holder with a skier and a snowboarder popping out of the front, a sun in ski goggles behind them and a sign that says Après Ski Beach Club
+
+# what goes on the Toybox listing
+description: >-
+  A skier and a snowboarder come flying out of this big desk cup! It's half ski mountain and half beach, with snowy peaks, palm trees, a beach umbrella and a smiling sun in ski goggles. The sign says Après Ski Beach Club. Fill it with pens, pencils and markers.
+tags: [ski, snowboard, pen, pencil, holder, desk, winter, beach]
+special_instructions: >-
+  Print it at 100% size, in the direction it loads, with Support set to None. Use one color. It's all one piece, so there's nothing to print first and nothing to put together. White is great if you want to color it in with acrylic markers. It nearly fills the printer and it's a long print, so check your roll before you start. Pick a stronger setting if the app lets you. Let it cool all the way, then hold it by the cup to take it off. Don't pull on the people, the ski pole or the sun. A grown-up should trim any strings or rough edges and gently tug the pieces that stick out. Throw it away if a piece breaks off. Keep it out of hot cars and the dishwasher. Not for children under 3, small parts if it breaks.
+original_source: My own design, https://www.shredstack.net
+license: CC BY-NC 4.0
+toybox_pending_url:
+toybox_url:
+
+parts:
+  - {file: parts/pen-holder.stl, color: "#3fb3cf", angle: 158}
+
+finished:
+  - {file: parts/pen-holder.stl, color: "#3fb3cf"}
